@@ -4,7 +4,7 @@ Bu depo yalnızca program dağıtım dosyalarıdır. Personel bilgileri, kurum k
 
 **V1.0.79 ve sonrası:** Programdaki Yenile düğmesi bu depodan anahtarsız güncelleme alır. Bir kez tam kurulum ZIP'ini indirip ayıklayın. KUTUPHANE_KUR.cmd gerekirse çalışma ortamını kurar; BASLAT.cmd programı açar. Mevcut kayıtlar Windows kullanıcı veri klasöründe korunur.
 
-- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.102.zip)
+- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.103.zip)
 - update.json ve LATEST.txt otomatik güncelleme bilgisidir.
 
 ## Sürüm yayınlama kuralı
@@ -83,3 +83,8 @@ Nöbet Listesi ve Puantajda arşiv uyarısı metin uzunluğuna göre genişleyen
 ### Personel bilgileri — V1.0.102
 - Personel Yönetimi'nde TC No ve Kurum Sicil alanları yerel veritabanına kaydedilir.
 - Ünvan, Mezuniyet, TC No ve Kurum Sicil için bağımsız puantaj yazdırma ve Excel/CSV seçenekleri. TC No ve Kurum Sicil varsayılan gizli; geçmiş arşivler değişmez.
+
+### Personel bilgileri ve gece çalışması — V1.0.103
+- Personel Yönetimi'nde TC No, Kurum Sicil, Emekli Sicil, Statü, Göreve Başlama Tarihi, Doğum Tarihi, Gece Çalışabilir ve Çocuk Sayısı alanları yerel saklanır.
+- Ünvân ve Mezuniyet ayrı; diğer personel bilgileri ve + Sütun Ekle ile oluşturulan tüm özel alanlar kendi bağımsız puantaj raporu onay kutusuna sahiptir. Yeni alanlar başlangıçta gizli. Arşivler değiştirilmez.
+- Gece Çalışabilir işareti kaldırıldığında 20.00–06.00 aralığına otomatik çalışma atanmaz. Manuel giriş uyarı ve onay gerektirir. Mevcut kayıtlar korunur ve uyarılar gösterilir.

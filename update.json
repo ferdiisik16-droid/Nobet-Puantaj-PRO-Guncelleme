@@ -1,13 +1,14 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.102",
+  "version": "1.0.103",
   "release_date": "2026-12-18",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.102.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.102.zip",
-  "sha256": "68d3cf8f8d2ced795998cdcad920ad2bc5ebad3a84806eeb97dfb919c2540967",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.103.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.103.zip",
+  "sha256": "bb61a732b207e9316c0746045e679ea5ba7943781b7da5cbe78f1caddf829bf1",
   "notes": [
-    "Personel Yönetimi alanına TC No ve Kurum Sicil sütunları eklendi.",
-    "Ünvan, mezuniyet, TC No ve Kurum Sicil için dört bağımsız puantaj raporu seçeneği eklendi."
+    "Personel Yönetimi alanına sekiz personel bilgisi ve ayrı rapor seçenekleri tamamlandı.",
+    "Gece çalışma kısıtı: otomatik 20.00–06.00 yasağı, manuel uyarı ve onay.",
+    "Personel Yönetimi tablosunda + Sütun Ekle düğmesi ile özel başlık oluşturulur; her özel sütun için rapor onay kutusu otomatik eklenir."
   ]
 }
