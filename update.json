@@ -1,14 +1,14 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.92",
+  "version": "1.0.93",
   "release_date": "2026-12-17",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.92.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.92.zip",
-  "sha256": "e3133d1ed07a718686cc28ec1124db6fc0982a4fad3e7528c1d5a582eaa7abd5",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.93.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.93.zip",
+  "sha256": "3a00de6b5fbbe20093b160d9e1d7bf8a2127db74914a7047242485480c294510",
   "notes": [
-    "Personel izin tablosunda aynı türden kesintisiz izin günleri başlangıç–bitiş tarihi ve toplam gün sayısı ile tek satırda gösterilir.",
-    "Farklı izin türleri ve aralıklı tarihler ayrı satırlardadır. Mesaiden düşülen toplam saat ve varsa kısmi düşüm gösterilir; Sil seçilen tarih aralığını onayla kaldırır.",
-    "Günlük izin kayıtları, izin bakiyesi, puantaj, istatistikler, ek sütunlar ve bir sonraki ay varsayılanı korunur."
+    "İzin tablosu: Sıra No, Ad Soyad, İzin Türü, İzindeki Tarih Aralığı, İzinli Gün Sayısı, İşlem (Düzenle/Sil). Yalnız kayıtlı izin aralıkları listelenir.",
+    "Düzenle ile kişi, tarih, tür ve mesaiden düşme tercihi tek işlemde güncellenir; çakışan kayıtlar onay ister, izin bakiyesi ve arşivler korunur.",
+    "Personel Yönetimi, Puantaj, İstatistikler ve mesai özetlerinde sıra numaraları var. Personel sıralaması ve resmî çıktı biçimleri korunur."
   ]
 }
