@@ -1,14 +1,14 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.90",
+  "version": "1.0.91",
   "release_date": "2026-12-17",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.90.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.90.zip",
-  "sha256": "356ad3be99827364d138c015b9bd0dee96f6bf10080ca0b50329a44d026bb52d",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.91.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.91.zip",
+  "sha256": "4a6f68f8ec0988b81c285d7b0f5828748d9c2e842ff9dc35c9395c00d51d4795",
   "notes": [
-    "Personel izin bölümünün yıl ve ayı güncel takvim döneminden başlar; manuel seçim nöbet listesi döneminden bağımsızdır.",
-    "Geçmiş izin günleri ilgili ayda kaydedilir, istatistiklerde ay ve gün sayılarına dahil edilir; mevcut net izin bakiyesinden düşme isteğe bağlıdır.",
-    "Otomatik yıllık izin planı seçili izin dönemine uygulanır; mevcut arşivler, kıst ayarları, manuel ardışık nöbet onayı ve güvenli Yenile korunur."
+    "Nöbet Listesi sağındaki + Kişi ile manuel ek personel sütunları eklenebilir; kişi, başlangıç ve çalışma saati girilir, puantaj ve istatistiklere aktarılır.",
+    "İki ana nöbet sütunu otomatik planlama için korunur. Ek sütunlar, saat ve personel kayıtları onayla değiştirilebilir veya silinebilir.",
+    "Personel izin dönemi varsayılanı bir sonraki aydır; Güncel dönem düğmesi de sonraki aya döner. Yıl ve ay manuel seçilebilir."
   ]
 }
