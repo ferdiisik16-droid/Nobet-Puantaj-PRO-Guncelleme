@@ -4,7 +4,7 @@ Bu depo yalnızca program dağıtım dosyalarıdır. Personel bilgileri, kurum k
 
 **V1.0.79 ve sonrası:** Programdaki Yenile düğmesi bu depodan anahtarsız güncelleme alır. Bir kez tam kurulum ZIP'ini indirip ayıklayın. KUTUPHANE_KUR.cmd gerekirse çalışma ortamını kurar; BASLAT.cmd programı açar. Mevcut kayıtlar Windows kullanıcı veri klasöründe korunur.
 
-- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.91.zip)
+- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.92.zip)
 - update.json ve LATEST.txt otomatik güncelleme bilgisidir.
 
 ## Sürüm yayınlama kuralı
@@ -45,3 +45,7 @@ Yeni sohbet veya geliştirme oturumunda önce `LATEST.txt` ve güncel ZIP'i kont
 - Ana iki nöbet yeri korunur. Sağdaki + Kişi düğmesiyle seçili aya manuel ek sütunlar açılır; her satırda personel, başlangıç ve süre (0,5–24 saat) girilir. Boş satırda saatleri kişiden önce seçebilirsiniz. Ek sütunlar ay bazında saklanır; sütun silme açık onay gerektirir. Eski tek ek nöbet sütunu da düzenlenebilir.
 - Ek çalışma puantaj, fazla mesai, istatistikler, arşiv ve yazdırma/Excel raporunda hesaplanır. Gerçek saat çakışması, aynı gün çift görev ve kesintisiz 24 saati aşma engelleri devam eder; ardışık gün ve diğer manuel uyarılar onayla aşılabilir. Otomatik ana dağıtım yeni manuel sütun açmaz, mevcut ek kayıtları korur; otomatik kıstın üçüncü nöbetçi onayı aynen korunur. Geçmiş arşivlerin otomatik değişimi yoktur.
 - Excel içe aktarma iki ana tam nöbet şablonuyla sınırlı kalır; ek kayıtlar ek sütun ekranından veya tam yerel yedekten alınır. Mevcut ek nöbetli liste otomatik yıllık izin planında kendiliğinden yeniden kurulmaz. Çok sütunlu yazdırma için geniş sayfa düzeni, çok fazla sütun için Excel tercih edilir.
+
+### İzin tablosunda tarih aralığı — V1.0.92
+- Aynı personel ve aynı izin türü için kesintisiz takvim günleri tek satırda, başlangıç/bitiş tarihi ve toplam gün sayısıyla gösterilir. Farklı türler ve arada boş tarih bulunan dönemler ayrı satırlardır. Örneğin 7–11 Aralık yıllık izin tek satırda 5 gün, toplam 40 saat (iş günleri 8 saat ise).
+- Mesaiden düşülen saatlerin toplamı gösterilir; aynı aralık içinde farklı düşüm tercihleri varsa kısmi düşüm belirtilir. Satırın Sil düğmesi tüm gösterilen aralığı açık onayla siler; üstteki Aralığı sil alanından kısmi silme yapılabilir. Günlük kaynak verisi ve mevcut bakiye/istatistik/puantaj hesaplamaları değişmez.

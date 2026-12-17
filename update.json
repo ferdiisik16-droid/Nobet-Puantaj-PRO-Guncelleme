@@ -1,14 +1,14 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.91",
+  "version": "1.0.92",
   "release_date": "2026-12-17",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.91.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.91.zip",
-  "sha256": "4a6f68f8ec0988b81c285d7b0f5828748d9c2e842ff9dc35c9395c00d51d4795",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.92.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.92.zip",
+  "sha256": "e3133d1ed07a718686cc28ec1124db6fc0982a4fad3e7528c1d5a582eaa7abd5",
   "notes": [
-    "Nöbet Listesi sağındaki + Kişi ile manuel ek personel sütunları eklenebilir; kişi, başlangıç ve çalışma saati girilir, puantaj ve istatistiklere aktarılır.",
-    "İki ana nöbet sütunu otomatik planlama için korunur. Ek sütunlar, saat ve personel kayıtları onayla değiştirilebilir veya silinebilir.",
-    "Personel izin dönemi varsayılanı bir sonraki aydır; Güncel dönem düğmesi de sonraki aya döner. Yıl ve ay manuel seçilebilir."
+    "Personel izin tablosunda aynı türden kesintisiz izin günleri başlangıç–bitiş tarihi ve toplam gün sayısı ile tek satırda gösterilir.",
+    "Farklı izin türleri ve aralıklı tarihler ayrı satırlardadır. Mesaiden düşülen toplam saat ve varsa kısmi düşüm gösterilir; Sil seçilen tarih aralığını onayla kaldırır.",
+    "Günlük izin kayıtları, izin bakiyesi, puantaj, istatistikler, ek sütunlar ve bir sonraki ay varsayılanı korunur."
   ]
 }
