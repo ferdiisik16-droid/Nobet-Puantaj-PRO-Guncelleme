@@ -4,7 +4,7 @@ Bu depo yalnızca program dağıtım dosyalarıdır. Personel bilgileri, kurum k
 
 **V1.0.79 ve sonrası:** Programdaki Yenile düğmesi bu depodan anahtarsız güncelleme alır. Bir kez tam kurulum ZIP'ini indirip ayıklayın. KUTUPHANE_KUR.cmd gerekirse çalışma ortamını kurar; BASLAT.cmd programı açar. Mevcut kayıtlar Windows kullanıcı veri klasöründe korunur.
 
-- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.99.zip)
+- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.100.zip)
 - update.json ve LATEST.txt otomatik güncelleme bilgisidir.
 
 ## Sürüm yayınlama kuralı
@@ -75,3 +75,7 @@ Gün sayısı önce, eşittir işareti ve saat toplamı sonra gösterilir: 23 g�
 
 ### Kompakt geçmiş ay uyarısı — V1.0.99
 Nöbet Listesi ve Puantajda arşiv uyarısı metin uzunluğuna göre genişleyen, ekranı boydan boya kaplamayan kompakt kutudur. Ünlem simgesi, okunaklı yazı, yavaş kenarlık animasyonu ve Önceki Aylar yönlendirmesi korunur; arşiv ve diğer işlevler değişmez.
+
+### Sürüklenebilir ajanda ve canlı saat — V1.0.100
+- Takvim / Ajanda düğmesi ana fare düğmesiyle sürüklenir; bırakınca yeni konum `AjandaKonumu.json` kullanıcı veri klasöründe kayıtlı kalır. Konum pencere sınırlarına göre oransal saklanır, yeniden açma ve pencere boyutu değişiminde erişilebilir kalır. Tıklama ajandayı açar, sürükleme ajandayı açmaz; açılır kutu taşıdığınız düğmenin yakınına yerleşir. Konum tercihi nöbet/puantaj verisi ve taslak revizyonlarından bağımsızdır.
+- Başlıkta güncel Türkçe tarih, hafta günü ve saat:dakika:saniye bilgisayarın yerel saatine göre her saniye güncellenir; yazdırma çıktısında gösterilmez. Önceki aylar koruması, ajanda notları ve tüm kayıtlar korunur.

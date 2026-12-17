@@ -1,13 +1,14 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.99",
+  "version": "1.0.100",
   "release_date": "2026-12-18",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.99.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.99.zip",
-  "sha256": "18cb11d391886ff4d22bbaea0d780f85b5235adad8e927a8ad3dca9aeea3ffca",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.100.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.100.zip",
+  "sha256": "783ce78176a6e405db1b1a0300345b5597dac5b7be5d7cb0cabcc4462d8e808c",
   "notes": [
-    "Nöbet Listesi ve Puantaj bölümlerinde geçmiş ay uyarısı daha küçük, yazı uzunluğuna göre genişleyen kompakt kutu olarak gösterilir.",
-    "Ünlem simgesi ve yumuşak dikkat animasyonu korunur. Arşiv koruması, Takvim/Ajanda ve diğer mevcut ayarlar değişmedi."
+    "Takvim / Ajanda düğmesi fareyle istenen konuma sürüklenebilir; tıklama normal şekilde ajandayı açar. Konum yerel ayar dosyasında saklanır, pencere boyutuna uyarlanır.",
+    "Üst başlıkta bilgisayarın yerel tarihi (gün/ay/yıl ve hafta günü) ile saat, dakika, saniye canlı olarak gösterilir.",
+    "Günlük notlar, mevcut nöbet, puantaj, izin ve arşiv kayıtları ile güvenli güncelleme korunur."
   ]
 }
