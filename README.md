@@ -4,7 +4,7 @@ Bu depo yalnızca program dağıtım dosyalarıdır. Personel bilgileri, kurum k
 
 **V1.0.79 ve sonrası:** Programdaki Yenile düğmesi bu depodan anahtarsız güncelleme alır. Bir kez tam kurulum ZIP'ini indirip ayıklayın. KUTUPHANE_KUR.cmd gerekirse çalışma ortamını kurar; BASLAT.cmd programı açar. Mevcut kayıtlar Windows kullanıcı veri klasöründe korunur.
 
-- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.96.zip)
+- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.97.zip)
 - update.json ve LATEST.txt otomatik güncelleme bilgisidir.
 
 ## Sürüm yayınlama kuralı
@@ -64,3 +64,6 @@ Aylık Normal Mesai kartı saat toplamının yanında normal mesai saati sıfır
 ### Uzun dönem istatistik ve yerel arşiv — V1.0.96
 - Ana plan, bağımsız izin dönemi ve istatistik tarih seçimleri 1900–2199 arasındadır. Kayıtlı ayların tamamı seçilen aralığa dahil edilir; Önceki Aylar gerçek arşiv yıllarını listeler. Tarih nedeniyle otomatik ay/izin/nöbet/puantaj silinmez.
 - Tüm durum kaydı 256 MB, JSON yedek dosyası 512 MB, SQLite yedeği 1024 MB teknik güvenlik sınırları; otomatik kurtarma listesi yalnız özetleri bellekte tutar. 600 aylık 7 personelli, yaklaşık 47 MB temsili arşivle istatistik, gerçek HTTP/SQLite kayıt, yedek ve geri yükleme doğrulandı. Yoğun kayıtlar ve disk/bellek kapasitesi toplam saklama kapasitesini etkiler; Windows üzerinde ayrıca test edilmelidir. Mevcut kayıt yapısı ve GitHub güncelleme kuralları korunur.
+
+### Normal mesai kartının gösterimi — V1.0.97
+Gün sayısı önce, eşittir işareti ve saat toplamı sonra gösterilir: 23 gün = 184 saat. Yarım/özel gün bilgisi, hesaplama mantığı ve tüm kayıtlar korunur.

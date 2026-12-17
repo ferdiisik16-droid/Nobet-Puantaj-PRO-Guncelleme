@@ -1,14 +1,13 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.96",
-  "release_date": "2026-12-17",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.96.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.96.zip",
-  "sha256": "c4929e16a17bf19274f5b13d1ec6165ba18af637d08e31a4cc12a5fc54f6b4c9",
+  "version": "1.0.97",
+  "release_date": "2026-12-18",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.97.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.97.zip",
+  "sha256": "115f71cfbc359ed469e4ddc9f9bcddced1153633c796293eb38ce53888400de4",
   "notes": [
-    "İstatistik, ana plan ve izin dönemi yıl aralığı 1900–2199 olarak genişletildi. 50 yıl veya daha uzun seçili dönemler raporlanabilir.",
-    "Aylık nöbet, puantaj, izin ve arşivler zaman aşımıyla silinmez. Yerel kayıt kapasitesi 256 MB; JSON yedek dosyası 512 MB, SQLite yedeği 1024 MB.",
-    "600 aylık temsili arşiv istatistiği, kayıt, SQLite/JSON yedekleme ve geri yükleme testleri başarılı. Mevcut kayıtlar ve güvenli güncelleme korunur."
+    "Aylık Normal Mesai kartında önce gün sayısı, sonra eşittir işareti, ardından saat toplamı gösterilir (23 gün = 184 saat).",
+    "Yarım gün, özel süre, tatil, mesai ve mevcut kayıt hesapları değişmedi."
   ]
 }
