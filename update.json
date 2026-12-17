@@ -1,15 +1,15 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.105",
+  "version": "1.0.106",
   "release_date": "2026-12-18",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.105.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.105.zip",
-  "sha256": "a0fe3a3c063703cb0f8db780eed755c92c9918d352dd627e12b1504cd3551455",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.106.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.106.zip",
+  "sha256": "04db6c3c86c4e9f63948f4941c25611e4f6999c8737a676eda2d2a379168652e",
   "notes": [
-    "Personel Yönetimi: + Sütun Ekle, düzenlenebilir başlık ve satır bilgileri; özel sütun başlığında Sil düğmesi. Silmeden önce yedek alınır; ilgili bağımsız rapor onayı da kaldırılır.",
-    "TAT simgesi sağ gri kenarda büyütüldü.",
-    "Takvim/Ajanda paneline ayrı Alarm sekmesi, tarih/saat/açıklama, düzenleme ve silme eklendi.",
-    "Alarm zamanı geldiğinde ekranda uyarı, ses ve izinli masaüstü bildirimi; 5 dakika erteleme veya kapatma. Program kapalıyken çalmaz; geçmiş alarmlar sonraki açılışta gösterilir."
+    "+ Sütun Ekle düğmesi Sıra No başlığının üstüne taşındı; manuel sütun ekleme, düzenleme ve silme korunur.",
+    "Personel Yönetimi: sonradan sabit eklenen alanlardan yalnız T.C. No görünür; diğer sabit alanlar ve rapor kutuları kaldırıldı. Özel sütunlar korunur.",
+    "Puantaj ekranı, yazdırma/PDF, Excel ve CSV: T.C. No girilmişse personel adının altında TC: ile gösterilir; ayrı T.C. sütunu yoktur.",
+    "Ünvan ve Mezuniyet ile elle eklenen her sütun için bağımsız rapor kutuları korunur."
   ]
 }

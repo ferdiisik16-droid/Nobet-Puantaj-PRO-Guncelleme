@@ -4,7 +4,7 @@ Bu depo yalnızca program dağıtım dosyalarıdır. Personel bilgileri, kurum k
 
 **V1.0.79 ve sonrası:** Programdaki Yenile düğmesi bu depodan anahtarsız güncelleme alır. Bir kez tam kurulum ZIP'ini indirip ayıklayın. KUTUPHANE_KUR.cmd gerekirse çalışma ortamını kurar; BASLAT.cmd programı açar. Mevcut kayıtlar Windows kullanıcı veri klasöründe korunur.
 
-- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.105.zip)
+- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.106.zip)
 - update.json ve LATEST.txt otomatik güncelleme bilgisidir.
 
 ## Sürüm yayınlama kuralı
@@ -96,3 +96,8 @@ Nöbet Listesi ve Puantajda arşiv uyarısı metin uzunluğuna göre genişleyen
 
 - Personel Yönetimi: özel sütun ekle, düzenle ve sil; bağımsız rapor onayları, önceki ay raporları korunur, silme öncesi yerel yedek.
 - TAT: sağ gri sütunda daha büyük simge ve ayrı Alarm sekmesi. Alarm kurma, düzenleme, silme, sesli/ekran bildirimi, 5 dakika erteleme. Tarayıcı sayfası açık olmalıdır.
+
+## V1.0.106
+
+- + Sütun Ekle düğmesi Sıra No başlığının üstünde; özel sütunlar düzenlenebilir ve silinebilir.
+- Yalnız T.C. No sabit ek alanı kalır; eski bilgiler ve önceden kaydedilmiş gece kısıtları korunur. T.C. No puantajda adın altında TC: biçiminde, ayrı sütun olmadan gösterilir. Ünvan, Mezuniyet ve özel sütun rapor onayları bağımsızdır.
