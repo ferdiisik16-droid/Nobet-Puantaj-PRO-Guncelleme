@@ -1,0 +1,15 @@
+{
+  "app_name": "Nobet ve Puantaj PRO",
+  "channel": "stable",
+  "version": "1.0.79",
+  "release_date": "2026-12-17",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.79.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.79.zip",
+  "sha256": "a3384e1ca834e621bbd29b8edf206cc0049908f99c6606c331c2f3c56abd394a",
+  "notes": [
+    "Yenile artık ayrı, herkese açık GitHub güncelleme kanalından çalışır. Erişim anahtarı, CMD veya kişisel GitHub oturumu gerekmez.",
+    "Tüm yeni kurulum ve çevrimiçi güncelleme ZIP paketleri KUTUPHANE_KUR.cmd içerir.",
+    "KAYDET, geçmiş ay arşivleri, puantaj uyarısı ve nöbet kuralları korunur. Windows veri klasörü, mevcut personel ve özel imza ayarlarına dokunulmaz.",
+    "Program paketindeki yeni kurulum imza isimleri boş bırakıldı; kayıtlı yerel imzalar korunur."
+  ]
+}
