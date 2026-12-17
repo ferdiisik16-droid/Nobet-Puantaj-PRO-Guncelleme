@@ -4,7 +4,7 @@ Bu depo yalnızca program dağıtım dosyalarıdır. Personel bilgileri, kurum k
 
 **V1.0.79 ve sonrası:** Programdaki Yenile düğmesi bu depodan anahtarsız güncelleme alır. Bir kez tam kurulum ZIP'ini indirip ayıklayın. KUTUPHANE_KUR.cmd gerekirse çalışma ortamını kurar; BASLAT.cmd programı açar. Mevcut kayıtlar Windows kullanıcı veri klasöründe korunur.
 
-- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.86.zip)
+- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.87.zip)
 - update.json ve LATEST.txt otomatik güncelleme bilgisidir.
 
 ## Sürüm yayınlama kuralı
@@ -27,3 +27,8 @@ Son kullanıcı testi (17.12.2026): V1.0.85 → V1.0.86 Yenile ile başarılı. 
 - Tam nöbet süreleri, iki zorunlu nöbet yeri, dinlenme ve çakışma kontrolleri, izin ve fazla mesai kuralları, geçmiş ay ve personel kayıtları korunur. İzin veya başka bir kural nedeniyle çözüm mümkün değilse kural gevşetilmez; kalan eksik/açık süre bildirilir.
 
 Yeni sohbet veya geliştirme oturumunda önce `LATEST.txt` ve güncel ZIP'i kontrol edin, bu kuralları koruyarak değişiklik yapın. Test sonuçlarını gerçek yapılan testler ile benzetimler ayrılmış halde raporlayın.
+
+### Ardışık nöbet kuralı — V1.0.87 (önceki gün aşırı kısıtının yerine geçer)
+- Aynı kişi iki ardışık takvim gününe yazılmaz; 3 ve 5 Aralık gibi arada en az bir boş takvim günü bulunuyorsa nöbet uygundur. Gün aşırı nöbet için uyarı verilmez.
+- Önceki ayın son günü/sonraki ayın ilk günü, Aralık–Ocak ve artık yıl Şubat–Mart sınırları dahil ardışık gün sayılır. Manuel atama, kıst devir, Excel nöbet aktarımı, otomatik tam/kıst nöbet ve otomatik izin planı kurala uyar. Yeni ardışık atamalar engellenir; eski kayıtlar kendiliğinden silinmez.
+- Aynı gün çift nöbet, gerçek saat çakışması ve 24 saatten uzun kesintisiz nöbet engellenmeye devam eder. V1.0.86 başarılı Yenile/TLS mekanizması değiştirilmedi.

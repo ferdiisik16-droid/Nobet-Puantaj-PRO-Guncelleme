@@ -1,14 +1,14 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.86",
+  "version": "1.0.87",
   "release_date": "2026-12-17",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.86.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.86.zip",
-  "sha256": "e6e14c910826a4bebcb05e7d71776c155355eb715ce79e227d9e6277b0d6fad0",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.87.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.87.zip",
+  "sha256": "64eacab173b8e18a401743ec603d1aa0a4ea855e32cd1b7d1ea772cc2dce92a8",
   "notes": [
-    "Yenile: Python TLS hatasında Windows yerleşik güvenli HTTPS aktarımı otomatik denenir.",
-    "Tek GitHub kanalı çalışıyorsa üstte Kontrol tamamlandı gösterilir; bağlantı ayrıntıları isteğe bağlı açılabilir. İki kaynaklı doğrulama varsa Güncel gösterilir.",
-    "TLS ve ZIP doğrulama güvenliği ile kıst nöbet saatleri ve mevcut kayıtlar korunur."
+    "Gün aşırı nöbet serbest: 3 ve 5 Aralık gibi arada bir boş gün varsa uyarı verilmez.",
+    "Ardışık gün nöbeti manuel ve otomatik planlamada engellenir. Ayın son günü/sonraki ayın ilk günü ve yıl geçişleri dahil.",
+    "Aynı gün çift nöbet, saat çakışması ve kesintisiz 24 saati aşan çalışma engeli; kıst ayarları, mevcut veriler ve güvenli Yenile işleyişi korunur."
   ]
 }
