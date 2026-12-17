@@ -1,15 +1,16 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.82",
+  "version": "1.0.83",
   "release_date": "2026-12-17",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.82.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.82.zip",
-  "sha256": "3fca0d2018a040e09255c15a2017e6457b0da04f2da75ba8a1812186b7bb6d00",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.83.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.83.zip",
+  "sha256": "669dcc4d0cbc6d4c0b2b55e1558201a3e48dceb0a8e3ba0121013af0b5253131",
   "notes": [
-    "Fazla mesai isteyenler arasında mümkün olan en dengeli dağıtım yapılır. Önceki kayıtlı aylarda daha az fazla mesai alanlara öncelik verilerek birikmiş saat farkları yeni aylarda azaltılır. Geçmiş hesaplama yıl değişiminde sıfırlanmaz, gelecek aylar dahil edilmez.",
-    "Fazla Mesai Dengesi tablosunda isteyen nöbet usulü personelin önceki aylar, bu ay ve toplam fazla mesai saati gösterilir. İstemeyenlere sıfır fazla mesai kuralı, kişisel/genel sınırlar ve izin/dinlenme kuralları korunur.",
-    "Üst menüye Önceki Aylar'ın hemen yanına Şartlar sekmesi eklendi. Nöbet süreleri, dağıtım öncelikleri, fazla mesai hakkaniyeti, kıst/ek nöbet, izinler, puantaj, arşiv, silme ve güncelleme kuralları maddeler halinde açıklanır. Değiştirilebilir mesai sınırları ve normal saatler mevcut ayarlardan gösterilir.",
-    "Kütüphane kurulum dosyası ve anahtarsız GitHub güncellemesi pakette. Önceden kaydedilmiş nöbetler kendiliğinden değişmez."
+    "Yenile, artık GitHub Raw ve GitHub API kanallarını ayrı, önbellekten kaçınan isteklerle kontrol eder. Bir kanal eski sürüm gösterirse daha yeni doğrulanan sürüm esas alınır. İki kaynak aynı sürümü doğrulamadan Güncel etiketi gösterilmez.",
+    "Her manuel Yenile işleminde yüklü sürüm, GitHub sürümü ve bağlantı sonucu bilgi penceresinde gösterilir. Başlangıçta da bir kez otomatik sürüm kontrolü yapılır; yeni sürüm varsa onay istenir. Sürüm notları gereksiz yere tekrar gösterilmez.",
+    "V1.0.82'de eklenen Şartlar sekmesi ve geçmiş ayların fazla mesai toplamlarını dengeleyen algoritma bu pakette de yer alır. İsteyenlerin birikmiş fazla mesaisi Fazla Mesai Dengesi tablosunda gösterilir.",
+    "V1.0.81'deki Önceki Aylar Sil butonu, silme öncesi yedekleme, KAYDET, kıst/ek nöbet ve izin kuralları korunur. KUTUPHANE_KUR.cmd, BASLAT.cmd ve masaüstü simgesi dosyaları dahildir.",
+    "Eski V1.0.81/82 sürekli eski sürümü gösterirse bir defalığına bu tam ZIP'i İndirilenler klasörüne kaydedin (çıkartmadan), ardından Yenile düğmesine basın. Erişim anahtarı ve komut gerekmez."
   ]
 }
