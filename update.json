@@ -1,12 +1,12 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.110",
+  "version": "1.0.111",
   "release_date": "2026-12-18",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.110.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.110.zip",
-  "sha256": "2b3ab50c7561546968ed1dbe7fcb6bc3b3a620b4a127789352a6bc4d520a5365",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.111.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.111.zip",
+  "sha256": "5777cc84148baf9f83a1299eebec6709c478f54df25522b5620d706dd7e85530",
   "notes": [
-    "TAT yıl bilgi notunda 7 ay, 4 ay ve 1 ay adetleri 16 piksel, kalın ve koyu lacivert renkle belirginleştirildi."
+    "TAT yıl bilgi notundaki ay adetleri 16 pikselden 14 piksele küçültüldü; koyu lacivert ve kalın yazı korundu."
   ]
 }
