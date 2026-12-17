@@ -1,16 +1,15 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.80",
+  "version": "1.0.81",
   "release_date": "2026-12-17",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.80.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.80.zip",
-  "sha256": "1b667385f8327a13b83599f00b0c6b3aea8900d413cb894a7d1252a825d9887c",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.81.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.81.zip",
+  "sha256": "1e722128b30c5a2563ef2b956b8d72c5fb5879e4c447823ed4da524194bcfbd9",
   "notes": [
-    "Fazla Mesai İstiyor işaretli olmayan personelin otomatik fazla mesai sınırı artık 0 saattir. Normal, kıst ve ek nöbet ile yıllık izin planları bu kuralı uygular.",
-    "Ocak 2027 örnek testinde yedi personel, 62 dolu nöbet yeri ve 48 saat fazla mesai: istemeyen dört personelin her biri 160 saat; fazla mesainin tamamı isteyen üç kişiye dağıtıldı. Ay sınırları ve dinlenme kuralları korundu.",
-    "Kayıtlı listeler kendiliğinden değiştirilmez. Mevcut fazla mesai istemeyen personelin aşımı Fazla Mesai Özeti'nde işaretlenir; Yeniden dağıt ile düzeltilebilir. Manuel seçim uyarıyla mümkündür.",
-    "3. kişiye ek nöbet sorusu ortalanmış, açıklamalı Evet / Hayır penceresi olarak düzenlendi.",
-    "KUTUPHANE_KUR.cmd, BASLAT.cmd ve masaüstü simge oluşturma dosyası pakette. Yenile ile anahtarsız GitHub güncellemesi devam eder."
+    "Önceki Aylar tablosunun en sağına her ay için kırmızı Sil butonu eklendi.",
+    "Onay verilirse seçilen ayın nöbet, kıst/ek nöbet, manuel puantaj, fazla mesai ve rapor notları ile iki arşiv kopyası silinir. Personel, izin, takvim ve diğer aylar korunur. Ay yeniden planlandığında listeye geri gelir.",
+    "Silme öncesinde mevcut veri yerel Yedekler klasörüne otomatik kaydedilir; yedek oluşturulamazsa silme gerçekleştirilemez.",
+    "Kütüphane kurulum dosyası pakette; mevcut fazla mesai, ay geçişi, kaydetme ve GitHub güncelleme kuralları korunur."
   ]
 }
