@@ -1,12 +1,13 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.101",
+  "version": "1.0.102",
   "release_date": "2026-12-18",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.101.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.101.zip",
-  "sha256": "35f7dafcda0d9d2c5cc34734e9b98472b39441e8ee8d32941dc9b9ead739f44b",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.102.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.102.zip",
+  "sha256": "68d3cf8f8d2ced795998cdcad920ad2bc5ebad3a84806eeb97dfb919c2540967",
   "notes": [
-    "Takvim / Ajanda simgesi TAT tasarımıyla sağ kenara sabitlendi."
+    "Personel Yönetimi alanına TC No ve Kurum Sicil sütunları eklendi.",
+    "Ünvan, mezuniyet, TC No ve Kurum Sicil için dört bağımsız puantaj raporu seçeneği eklendi."
   ]
 }
