@@ -4,7 +4,7 @@ Bu depo yalnızca program dağıtım dosyalarıdır. Personel bilgileri, kurum k
 
 **V1.0.79 ve sonrası:** Programdaki Yenile düğmesi bu depodan anahtarsız güncelleme alır. Bir kez tam kurulum ZIP'ini indirip ayıklayın. KUTUPHANE_KUR.cmd gerekirse çalışma ortamını kurar; BASLAT.cmd programı açar. Mevcut kayıtlar Windows kullanıcı veri klasöründe korunur.
 
-- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.93.zip)
+- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.94.zip)
 - update.json ve LATEST.txt otomatik güncelleme bilgisidir.
 
 ## Sürüm yayınlama kuralı
@@ -51,6 +51,9 @@ Yeni sohbet veya geliştirme oturumunda önce `LATEST.txt` ve güncel ZIP'i kont
 - Mesaiden düşülen saatlerin toplamı gösterilir; aynı aralık içinde farklı düşüm tercihleri varsa kısmi düşüm belirtilir. Satırın Sil düğmesi tüm gösterilen aralığı açık onayla siler; üstteki Aralığı sil alanından kısmi silme yapılabilir. Günlük kaynak verisi ve mevcut bakiye/istatistik/puantaj hesaplamaları değişmez.
 
 ### İzin tablosu düzenleme ve sıra numaraları — V1.0.93
-- İzin tablosunda yalnızca kayıtlı izin aralıkları gösterilir. Sütun sırası: Sıra No, Ad Soyad, İzin Türü, İzindeki Tarih Aralığı, İzinli Gün Sayısı, İşlem (Düzenle/Sil). Aynı personelin ayrı kayıtları ayrı satır numarası alır.
-- Düzenle penceresinde personel, başlangıç ve bitiş günü, izin türü, aylık mesaiden düşme ve geçmiş yeni yıllık izinlerin bakiyeden düşme tercihi değiştirilebilir. İşlem eski ve yeni aralığı tek kayıtla günceller; başka izinle çakışırsa onay sorulur. Aynı kişi için zaten net bakiyeye dahil edilmiş yıllık izin günlerinin tarih düzeltmesi yeniden bakiye düşürmez. V92 günlük kayıt/gruplama ve onaylı silme kuralları korunur; mesaiden düşüm özeti türün üzerine gelince ve Düzenle penceresinde görünür.
+- İzin tablosunda yalnızca kayıtlı izin aralıkları gösterilir. Sütun sırası: Sıra No, Ad Soyad, İzin Türü, İzindeki Tarih Aralığı, İzinli Gün Sayısı, Aylık Mesaiden Düşülsün, İşlem (Düzenle/Sil). Aynı personelin ayrı kayıtları ayrı satır numarası alır.
+- Düzenle penceresinde personel, başlangıç ve bitiş günü, izin türü, aylık mesaiden düşme ve geçmiş yeni yıllık izinlerin bakiyeden düşme tercihi değiştirilebilir. İşlem eski ve yeni aralığı tek kayıtla günceller; başka izinle çakışırsa onay sorulur. Aynı kişi için zaten net bakiyeye dahil edilmiş yıllık izin günlerinin tarih düzeltmesi yeniden bakiye düşürmez. V92 günlük kayıt/gruplama ve onaylı silme kuralları korunur; mesaiden düşüm özeti ayrı tablo sütununda, türün üzerine gelince ve Düzenle penceresinde görünür.
 - Personel Yönetimi sürükle-bırak tutamacının yanında gerçek sıra numarası, Puantaj, İstatistikler ve mesai özetlerinde görünen sıraya göre numara bulunur. Resmî puantaj/istatistik çıktı biçimleri değiştirilmez.
+
+### İzin tablosunda düşüm tercihi — V1.0.94
+Aylık Mesaiden Düşülsün sütunu, izin aralığının kayıtlı tercihini Evet / Hayır / Kısmen ve düşülen toplam saat olarak doğrudan gösterir. Ekle ve Düzenle ile değişen tercihler anında satıra yansır. Günlük kaynak verisi, gruplama, bakiye ve hesaplar aynen korunur.
