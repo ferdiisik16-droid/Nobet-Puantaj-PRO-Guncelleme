@@ -1,14 +1,13 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.108",
+  "version": "1.0.109",
   "release_date": "2026-12-18",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.108.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.108.zip",
-  "sha256": "dd4aa6b4db5c1a05ac70839390c22f63a9f53ebd4f6285af2d40fa808eb04e79",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.109.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.109.zip",
+  "sha256": "0a94d5c57c4a4f4cf1ba893a1e37cddb9cf851a1a0cd1c51ad6831b4439e433d",
   "notes": [
-    "Yerel uygulama adresi sonraki açılışlarda korunur; tarayıcı bildirim izni aynı adrese bağlı kalır.",
-    "Alarm paneli engelli bildirim izni için doğru Edge/Chrome ayar yolunu ve kopyalanabilir yerel adresi gösterir; izin durumu geri dönüldüğünde yeniden kontrol edilir.",
-    "Bildirim iznini yalnız tarayıcı kullanıcısı değiştirebilir. Kurulu alarmlar ve mevcut veriler korunur."
+    "Takvim · Ajanda · Alarm başlığında Kapat düğmesinin soluna tıklanabilir bilgi (i) simgesi eklendi.",
+    "İçinde bulunulan yılın 31, 30, 28 veya 29 gün süren ayları, ay sayıları ve toplam yıl günü otomatik gösterilir. Artık yıl doğru hesaplanır."
   ]
 }
