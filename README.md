@@ -4,7 +4,7 @@ Bu depo yalnızca program dağıtım dosyalarıdır. Personel bilgileri, kurum k
 
 **V1.0.79 ve sonrası:** Programdaki Yenile düğmesi bu depodan anahtarsız güncelleme alır. Bir kez tam kurulum ZIP'ini indirip ayıklayın. KUTUPHANE_KUR.cmd gerekirse çalışma ortamını kurar; BASLAT.cmd programı açar. Mevcut kayıtlar Windows kullanıcı veri klasöründe korunur.
 
-- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.95.zip)
+- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.96.zip)
 - update.json ve LATEST.txt otomatik güncelleme bilgisidir.
 
 ## Sürüm yayınlama kuralı
@@ -60,3 +60,7 @@ Aylık Mesaiden Düşülsün sütunu, izin aralığının kayıtlı tercihini Ev
 
 ### Aylık normal mesai — V1.0.95
 Aylık Normal Mesai kartı saat toplamının yanında normal mesai saati sıfırdan büyük takvim günlerini gösterir. Örnek: Aralık 2026, 184 saat · 23 gün. Yarım ve özel süreler kendi gerçek saatiyle hesaplanır; kısa gün sayısı ve gerekiyorsa tam gün karşılığı ayrı belirtilir. Mevcut takvim ve mesai hesapları korunur.
+
+### Uzun dönem istatistik ve yerel arşiv — V1.0.96
+- Ana plan, bağımsız izin dönemi ve istatistik tarih seçimleri 1900–2199 arasındadır. Kayıtlı ayların tamamı seçilen aralığa dahil edilir; Önceki Aylar gerçek arşiv yıllarını listeler. Tarih nedeniyle otomatik ay/izin/nöbet/puantaj silinmez.
+- Tüm durum kaydı 256 MB, JSON yedek dosyası 512 MB, SQLite yedeği 1024 MB teknik güvenlik sınırları; otomatik kurtarma listesi yalnız özetleri bellekte tutar. 600 aylık 7 personelli, yaklaşık 47 MB temsili arşivle istatistik, gerçek HTTP/SQLite kayıt, yedek ve geri yükleme doğrulandı. Yoğun kayıtlar ve disk/bellek kapasitesi toplam saklama kapasitesini etkiler; Windows üzerinde ayrıca test edilmelidir. Mevcut kayıt yapısı ve GitHub güncelleme kuralları korunur.
