@@ -4,7 +4,7 @@ Bu depo yalnızca program dağıtım dosyalarıdır. Personel bilgileri, kurum k
 
 **V1.0.79 ve sonrası:** Programdaki Yenile düğmesi bu depodan anahtarsız güncelleme alır. Bir kez tam kurulum ZIP'ini indirip ayıklayın. KUTUPHANE_KUR.cmd gerekirse çalışma ortamını kurar; BASLAT.cmd programı açar. Mevcut kayıtlar Windows kullanıcı veri klasöründe korunur.
 
-- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.89.zip)
+- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.90.zip)
 - update.json ve LATEST.txt otomatik güncelleme bilgisidir.
 
 ## Sürüm yayınlama kuralı
@@ -35,3 +35,8 @@ Yeni sohbet veya geliştirme oturumunda önce `LATEST.txt` ve güncel ZIP'i kont
 
 ### Geçmiş ay uyarısı — V1.0.88
 Önceden liste oluşturulmuş ayın uyarısı büyük, kalın ve ünlem simgeli, yavaşça yanıp sönen çerçeveyle belirgin gösterilir. Yazı sabit ve okunabilir kalır; azaltılmış hareket tercihinde animasyon kapalıdır. Önceki Aylar yönlendirmesi ve kayıt koruması korunur.
+
+### Bağımsız izin dönemi — V1.0.90
+- Personel > İzin, Mazeret Ve Nöbet Yazılmayacak Günler ekranı cihazın güncel takvim yılı ve ayıyla başlar. Yıl, ay ve Güncel dönem düğmesi bulunur; ana nöbet/puantaj dönemi değiştirilmez.
+- Geriye dönük izin kaydı, silme, özel izin türü, gün sayısı ve istatistikler seçilen dönemi kullanır; artık yıllar ve varsa kayıtlı gün türleri korunur. Yeni boş dönemlerde mevcut resmî tatil takvimi uygulanır. Geçmiş yıllık izin girişi mevcut net kalan bakiyeyi varsayılan olarak azaltmaz; kullanıcı ayrıca kutuyu işaretlerse yeni günler bakiyeden düşülür. Aylık mesaiden düşme seçeneği ayrıca korunur. Arşivlenmiş rapor kopyaları kendiliğinden değiştirilmez.
+- Otomatik yıllık izin planı Personel ekranında seçili izin döneminde, nöbet ekranında ana planlama döneminde çalışır. Arşiv koruması ve kullanıcı onayı korunur.
