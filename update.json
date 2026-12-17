@@ -1,13 +1,15 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.104",
+  "version": "1.0.105",
   "release_date": "2026-12-18",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.104.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.104.zip",
-  "sha256": "235a35231a809ebaaee5059973d992c50424f0d25aaf69861bc2ab2ec779785b",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.105.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.105.zip",
+  "sha256": "a0fe3a3c063703cb0f8db780eed755c92c9918d352dd627e12b1504cd3551455",
   "notes": [
-    "Özel personel sütunları doğrudan tabloda eklenebilir ve başlıkları düzenlenebilir.",
-    "Ünvan ve Mezuniyet dahil her özel sütunun bağımsız puantaj raporu onayı korunur."
+    "Personel Yönetimi: + Sütun Ekle, düzenlenebilir başlık ve satır bilgileri; özel sütun başlığında Sil düğmesi. Silmeden önce yedek alınır; ilgili bağımsız rapor onayı da kaldırılır.",
+    "TAT simgesi sağ gri kenarda büyütüldü.",
+    "Takvim/Ajanda paneline ayrı Alarm sekmesi, tarih/saat/açıklama, düzenleme ve silme eklendi.",
+    "Alarm zamanı geldiğinde ekranda uyarı, ses ve izinli masaüstü bildirimi; 5 dakika erteleme veya kapatma. Program kapalıyken çalmaz; geçmiş alarmlar sonraki açılışta gösterilir."
   ]
 }
