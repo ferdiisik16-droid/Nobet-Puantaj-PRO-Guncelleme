@@ -1,14 +1,14 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.88",
+  "version": "1.0.89",
   "release_date": "2026-12-17",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.88.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.88.zip",
-  "sha256": "b879fa49fb6e10705a553ff6153c9e9d76dfaa8209cab18fe32ba6525474a426",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.89.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.89.zip",
+  "sha256": "dbfdeed2b7d106efd7295fe63e4bd21436720f8adf9b811c2d63b0630dc46dfa",
   "notes": [
-    "Önceden nöbet listesi oluşturulmuş ayın DİKKAT uyarısı büyütüldü, kalınlaştırıldı ve ünlem simgesi eklendi.",
-    "Uyarı kutusunun kenarı yavaşça yanıp söner; metin görünür kalır.",
-    "Arşiv kayıtları, ardışık nöbet ve kıst ayarları ile güvenli Yenile mekanizması aynen korundu."
+    "Manuel ardışık nöbet seçiminde tarihli uyarı gösterilir; Tamam ile atama yapılabilir, İptal ile liste korunur.",
+    "Kıst nöbet devrinde ve Excel nöbet aktarımında da uyarı/onay seçeneği vardır. Otomatik planlama ardışık nöbet oluşturmaz.",
+    "Gün aşırı nöbet serbest; gerçek saat çakışması, aynı gün çift nöbet ve kesintisiz 24 saat üstü nöbet engelleri, kıst ayarları ve güvenli Yenile korunur."
   ]
 }
