@@ -1,13 +1,12 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.109",
+  "version": "1.0.110",
   "release_date": "2026-12-18",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.109.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.109.zip",
-  "sha256": "0a94d5c57c4a4f4cf1ba893a1e37cddb9cf851a1a0cd1c51ad6831b4439e433d",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.110.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.110.zip",
+  "sha256": "2b3ab50c7561546968ed1dbe7fcb6bc3b3a620b4a127789352a6bc4d520a5365",
   "notes": [
-    "Takvim · Ajanda · Alarm başlığında Kapat düğmesinin soluna tıklanabilir bilgi (i) simgesi eklendi.",
-    "İçinde bulunulan yılın 31, 30, 28 veya 29 gün süren ayları, ay sayıları ve toplam yıl günü otomatik gösterilir. Artık yıl doğru hesaplanır."
+    "TAT yıl bilgi notunda 7 ay, 4 ay ve 1 ay adetleri 16 piksel, kalın ve koyu lacivert renkle belirginleştirildi."
   ]
 }
