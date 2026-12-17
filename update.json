@@ -1,14 +1,13 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.98",
+  "version": "1.0.99",
   "release_date": "2026-12-18",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.98.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.98.zip",
-  "sha256": "818e4644e60b3fa8668490f5ce54ae998fcaca5c71b637b1c96c17152f3209d8",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.99.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.99.zip",
+  "sha256": "18cb11d391886ff4d22bbaea0d780f85b5235adad8e927a8ad3dca9aeea3ffca",
   "notes": [
-    "Tüm sekmelerde, ekran kaydırıldığında da sağ altta sabit kalan Takvim / Ajanda düğmesi eklendi. Ay/yıl seçimi, önceki/sonraki ay ve Bugün kontrolleri nöbet döneminden bağımsızdır.",
-    "Resmî tatil, yarım gün, hafta sonu, idari izin ve notlu günler işaretlenir. Günün üzerine gelince tatil açıklaması görünür. Dinî bayramlar programdaki mevcut 2026–2035 takviminden, diğer yıllarda kayıtlı manuel tatillerden alınır.",
-    "Her tarih için ayrı günlük not ekleme, düzenleme, onaylı silme ve SQLite/JSON yedekleme desteği. Ajanda kaydı geçmiş ay düzenleme taslağını kaydetmez; mevcut nöbet, izin, puantaj ve arşiv kayıtları korunur."
+    "Nöbet Listesi ve Puantaj bölümlerinde geçmiş ay uyarısı daha küçük, yazı uzunluğuna göre genişleyen kompakt kutu olarak gösterilir.",
+    "Ünlem simgesi ve yumuşak dikkat animasyonu korunur. Arşiv koruması, Takvim/Ajanda ve diğer mevcut ayarlar değişmedi."
   ]
 }

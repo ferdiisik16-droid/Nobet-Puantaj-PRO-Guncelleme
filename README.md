@@ -4,7 +4,7 @@ Bu depo yalnızca program dağıtım dosyalarıdır. Personel bilgileri, kurum k
 
 **V1.0.79 ve sonrası:** Programdaki Yenile düğmesi bu depodan anahtarsız güncelleme alır. Bir kez tam kurulum ZIP'ini indirip ayıklayın. KUTUPHANE_KUR.cmd gerekirse çalışma ortamını kurar; BASLAT.cmd programı açar. Mevcut kayıtlar Windows kullanıcı veri klasöründe korunur.
 
-- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.98.zip)
+- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.99.zip)
 - update.json ve LATEST.txt otomatik güncelleme bilgisidir.
 
 ## Sürüm yayınlama kuralı
@@ -72,3 +72,6 @@ Gün sayısı önce, eşittir işareti ve saat toplamı sonra gösterilir: 23 g�
 - Ekranın sağ altındaki Takvim / Ajanda düğmesi tüm sekmelerde ve dikey kaydırmada sabittir; yazdırma/PDF çıktısında gizlenir. Bağımsız yıl/ay seçimi (1900–2199), önceki/sonraki ay, Bugün ve günlük seçim; ana nöbet ya da izin dönemi değişmez.
 - Mevcut program tatil verisine göre resmî tatil, yarım gün, hafta sonu, idari izin ve not kayıtlı tarihler işaretlenir. Günün üzerine gelince açıklama, seçilince tatil bilgisi ve düzenlenebilir not gösterilir. Dinî tatil ön tanımı 2026–2035 ile sınırlıdır; dışındaki yıllarda manuel kayıtlar gösterilir, nöbet hesaplarına müdahale edilmez.
 - Günlük notlar bağımsız YYYY-MM-DD anahtarıyla SQLite durumunda saklanır (gün başına 10.000 karakter); JSON/SQLite yedek ve kurtarmaya dahildir. Kayıt, geçmiş ay düzenleme taslağını yayımlamaz; taslak iptalinde kaydedilmiş ajanda notu korunur. Silme onayı ve ön yedek, kaydedilmemiş not uyarısı ve revizyon denetimi vardır. Mevcut nöbet, puantaj, izin, arşiv ve güvenli Yenile korunur.
+
+### Kompakt geçmiş ay uyarısı — V1.0.99
+Nöbet Listesi ve Puantajda arşiv uyarısı metin uzunluğuna göre genişleyen, ekranı boydan boya kaplamayan kompakt kutudur. Ünlem simgesi, okunaklı yazı, yavaş kenarlık animasyonu ve Önceki Aylar yönlendirmesi korunur; arşiv ve diğer işlevler değişmez.
