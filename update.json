@@ -1,15 +1,13 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.112",
+  "version": "1.0.113",
   "release_date": "2026-12-18",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.112.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.112.zip",
-  "sha256": "09e2e00eb048ee200cc0c2410e54d9b58f6a10f3fc690d1ae9f3de0721ad72dc",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.113.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.113.zip",
+  "sha256": "c7c07ea4591e9a89bcada00d75b6306eee15a6d3b379e5d8bdf54be7354dde2a",
   "notes": [
-    "Personel · İzin, Mazeret ve Nöbet Yazılmayacak Günler: Bitiş Günü ile Tür arasına Pazartesi–Pazar çoklu hafta günü seçimi eklendi. + Ekle, seçilen personel ve ayın ilgili tüm tarihlerini Nöbet yazılmasın olarak kaydeder; diğer izinleri korur.",
-    "Seçili günler otomatik ve yeni manuel nöbet atamalarına, ek/kıst nöbete ve yeni Excel nöbet atamasına kapalıdır; mevcut nöbetler otomatik silinmez, çakışmalar uyarılır. Yalnız seçilen ay etkilenir.",
-    "Aylık mesaiden düşülsün kutusu yeni manuel izin girişlerinde varsayılan olarak işaretsizdir. Önceden kaydedilmiş mesai düşümleri değiştirilmez.",
-    "İstatistikler: Yedekle, Yazdır / PDF ve Excel İndir düğmeleri CSV dışa aktar düğmesinin bulunduğu başlık satırına taşındı. Diğer ekranlardaki düğmeler korundu."
+    "Nöbet Listesi ve Puantaj: Önceki Aylar düzenleme modunda Yazdır / PDF ve Excel İndir, KAYDET ve Düzenlemeyi kapat düğmelerinin soluna, aynı satıra taşındı. Normal modda mevcut yerlerinde erişilebilir.",
+    "Personel Yönetimi: Yazdır / PDF ve Excel İndir, + Personel ekle düğmesinin soluna taşındı. Yedekle üst bölümde, İstatistikler düğmeleri önceki düzeninde kaldı."
   ]
 }

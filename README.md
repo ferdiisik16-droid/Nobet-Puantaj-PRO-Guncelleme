@@ -4,7 +4,7 @@ Bu depo yalnızca program dağıtım dosyalarıdır. Personel bilgileri, kurum k
 
 **V1.0.79 ve sonrası:** Programdaki Yenile düğmesi bu depodan anahtarsız güncelleme alır. Bir kez tam kurulum ZIP'ini indirip ayıklayın. KUTUPHANE_KUR.cmd gerekirse çalışma ortamını kurar; BASLAT.cmd programı açar. Mevcut kayıtlar Windows kullanıcı veri klasöründe korunur.
 
-- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.112.zip)
+- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.113.zip)
 - update.json ve LATEST.txt otomatik güncelleme bilgisidir.
 
 ## Sürüm yayınlama kuralı
@@ -126,3 +126,8 @@ Nöbet Listesi ve Puantajda arşiv uyarısı metin uzunluğuna göre genişleyen
 
 - Personel izin yönetiminde seçilen ay ve kişi için haftanın günleri çoklu seçilebilir; ilgili tarihlere yeni nöbet yazılmaz. Mevcut izinler ve nöbetler korunur, çakışmalar uyarılır. Aylık mesai düşümü kutusu yeni manuel izin girişlerinde varsayılan boş.
 - İstatistiklerde Yedekle, Yazdır / PDF, Excel İndir ve CSV dışa aktar aynı başlık satırında.
+
+## V1.0.113
+
+- Nöbet Listesi ve Puantaj: önceki ay düzenleme modunda Yazdır / PDF ve Excel İndir, KAYDET düğmesinin solunda. Normal modda önceki konumları korunur.
+- Personel Yönetimi: iki düğme + Personel ekle yanına taşındı. Yedekle ve İstatistikler düzeni korunur.
