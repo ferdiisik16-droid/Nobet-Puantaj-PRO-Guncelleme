@@ -1,13 +1,12 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.115",
+  "version": "1.0.116",
   "release_date": "2026-12-18",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.115.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.115.zip",
-  "sha256": "cc1251491db13bfde7ec08b12b09bf68e28ab111e8ab31275fa135476e2d3573",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.116.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.116.zip",
+  "sha256": "9298f35e7b148809ab7fc65acee5b36beef43e37ec344c07cb59ca922727d1a3",
   "notes": [
-    "Şartlar ve Çalışma Mantığı başlığına Yazdır / PDF ve Word İndir düğmeleri eklendi. Yazdırma için A4 dikey belge görünümü, Word için düzenlenebilir gerçek DOCX (güncel ayarlarla aynı başlıklar ve maddeler).",
-    "Yenile: GitHub Raw ile API sürümleri farklıysa veya Raw erişilemezse alternatif açık Raw ana dal adresi kontrol edilir. Sürüm ve SHA-256 güvenlik kontrolleri korunur. Yüklü sürüm en yeni kaynağa eşit ancak kaynaklar farklıysa Kaynaklar eşitleniyor mesajı gösterilir; kesin Güncel yalnız iki kanal aynı sürüm ve paket özetini doğruladığında verilir."
+    "Şartlar · Word İndir: Word belgesinin her sayfasının sağ alt köşesine otomatik PAGE alanıyla sayfa numarası eklendi. Belge yeniden sayfalandığında numara güncellenir."
   ]
 }
