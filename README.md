@@ -4,7 +4,7 @@ Bu depo yalnızca program dağıtım dosyalarıdır. Personel bilgileri, kurum k
 
 **V1.0.79 ve sonrası:** Programdaki Yenile düğmesi bu depodan anahtarsız güncelleme alır. Bir kez tam kurulum ZIP'ini indirip ayıklayın. KUTUPHANE_KUR.cmd gerekirse çalışma ortamını kurar; BASLAT.cmd programı açar. Mevcut kayıtlar Windows kullanıcı veri klasöründe korunur.
 
-- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.120.zip)
+- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.121.zip)
 - update.json ve LATEST.txt otomatik güncelleme bilgisidir.
 
 ## Sürüm yayınlama kuralı
@@ -164,3 +164,8 @@ Nöbet Listesi ve Puantajda arşiv uyarısı metin uzunluğuna göre genişleyen
 - Personel bölümüne Özellikle Nöbet İstediği Günler paneli eklendi: Ayın Günleri (1–31), Özel Günler (33 seçenek), tekrarlı veya belirli ay, kaydet/düzenle/sil. Otomatik nöbet/kıst nöbet dağıtımında tercih önceliği uygulanır; izin, dinlenme, saat sınırları ve denge kuralları korunur.
 - İzin, Mazeret Ve Nöbet Yazılmayacak Günler bölümünde Tür yanında aynı Özel Günler açılır çoklu seçim kutusu: seçili ayda eşleşen tarihler bulunur, mevcut izin türü uygulanır. Tarih aralığı/hafta günü seçimiyle birlikte kullanılmaz; silme yalnızca seçili türü kaldırır.
 - Dinî özel günler 2026–2035 Diyanet takvimine göre, kandiller ilk akşam tarihiyle eşleştirilir. Özel günler mevcut takvim ve mesai saatlerini değiştirmez.
+
+
+## V1.0.121 — 18.12.2026
+- Personel > Özellikle Nöbet İstediği Günler: Tercih Yılı ve Tercih Ayı, izin panelindeki gibi başlığın sağ üst köşesine taşındı. Güncel dönem düğmesi eklendi; izin paneli ile aynı planlama dönemine gider.
+- Başlangıç Günü ve Bitiş Günü açılır listeleri, Ayın Günleri öncesine ve kayıt tablosuna eklendi. Aralık, belirli ay veya tekrarlı seçimde dahilî olarak uygulanır; aralık, tekil gün ve özel gün seçimleri birleşir. Önceki tercih kayıtları, izin/çakışma ve otomatik nöbet kuralları korunur.
