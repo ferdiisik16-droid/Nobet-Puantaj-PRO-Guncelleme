@@ -1,13 +1,13 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.121",
+  "version": "1.0.122",
   "release_date": "2026-12-18",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.121.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.121.zip",
-  "sha256": "45ef903c337bab63fc51af3d45ef5a4afb3fb977afa9c4f39760eb823e069542",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.122.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.122.zip",
+  "sha256": "44fcb4262c14d5c6d244d8c8bc562a37d8b3e985729d14c9a6c2251176d4183d",
   "notes": [
-    "Personel > Özellikle Nöbet İstediği Günler: Tercih Yılı ve Tercih Ayı, izin panelindeki gibi başlığın sağ üst köşesine taşındı. Güncel dönem düğmesi eklendi; izin paneli ile aynı planlama dönemine gider.",
-    "Başlangıç Günü ve Bitiş Günü açılır listeleri, Ayın Günleri öncesine ve kayıt tablosuna eklendi. Aralık, belirli ay veya tekrarlı seçimde dahilî olarak uygulanır; aralık, tekil gün ve özel gün seçimleri birleşir. Önceki tercih kayıtları, izin/çakışma ve otomatik nöbet kuralları korunur."
+    "Şartlar ve Çalışma Mantığı: Özellikle Nöbet İstediği Günler bölümünün tercih kapsamı, sağ üst dönem seçimi, Güncel dönem, başlangıç/bitiş aralığı, tekil günler, 33 Özel Günler seçeneği ve otomatik dağıtımdaki öncelik kuralları açıklandı.",
+    "İzin/Mazeret bölümündeki özel gün kayıtları ve nöbet yazılmasın kuralının nöbet başlangıç gününe uygulanması, manuel Evet/Hayır istisnası ve gerçek izinlerin tüm nöbet boyunca kontrol edilmesi güncellendi. Şartlar ekranı, Yazdır/PDF ve Word çıktısı aynı güncel maddeleri kullanır."
   ]
 }
