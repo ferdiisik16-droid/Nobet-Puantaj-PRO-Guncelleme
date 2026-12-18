@@ -1,13 +1,13 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.114",
+  "version": "1.0.115",
   "release_date": "2026-12-18",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.114.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.114.zip",
-  "sha256": "da347f57a726a0038e9a8f1f815470492a6e815bff000a67ff6397ea66176720",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.115.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.115.zip",
+  "sha256": "cc1251491db13bfde7ec08b12b09bf68e28ab111e8ab31275fa135476e2d3573",
   "notes": [
-    "Takvim & Ayarlar · Gün Bazında Düzenleme başlığına Ayı sıfırla düğmesi eklendi. Onayla birlikte seçili ayın manuel gün türleri, bayram/tatil kategorileri ve normal saatleri varsayılan takvime döner; hafta sonları ve resmî tatiller yeniden oluşturulur.",
-    "Personel, nöbet atamaları, izinler, manuel puantaj, notlar, diğer aylar ve genel ayarlar korunur. Nöbet zamanını değiştiren uyumsuz özel/kıst/ek nöbetler, yeni çakışmalar veya arşivlenmiş ay nedeniyle güvenli değilse sıfırlama yapılmaz."
+    "Şartlar ve Çalışma Mantığı başlığına Yazdır / PDF ve Word İndir düğmeleri eklendi. Yazdırma için A4 dikey belge görünümü, Word için düzenlenebilir gerçek DOCX (güncel ayarlarla aynı başlıklar ve maddeler).",
+    "Yenile: GitHub Raw ile API sürümleri farklıysa veya Raw erişilemezse alternatif açık Raw ana dal adresi kontrol edilir. Sürüm ve SHA-256 güvenlik kontrolleri korunur. Yüklü sürüm en yeni kaynağa eşit ancak kaynaklar farklıysa Kaynaklar eşitleniyor mesajı gösterilir; kesin Güncel yalnız iki kanal aynı sürüm ve paket özetini doğruladığında verilir."
   ]
 }
