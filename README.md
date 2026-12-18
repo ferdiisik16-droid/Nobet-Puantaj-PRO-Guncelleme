@@ -4,7 +4,7 @@ Bu depo yalnızca program dağıtım dosyalarıdır. Personel bilgileri, kurum k
 
 **V1.0.79 ve sonrası:** Programdaki Yenile düğmesi bu depodan anahtarsız güncelleme alır. Bir kez tam kurulum ZIP'ini indirip ayıklayın. KUTUPHANE_KUR.cmd gerekirse çalışma ortamını kurar; BASLAT.cmd programı açar. Mevcut kayıtlar Windows kullanıcı veri klasöründe korunur.
 
-- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.122.zip)
+- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.123.zip)
 - update.json ve LATEST.txt otomatik güncelleme bilgisidir.
 
 ## Sürüm yayınlama kuralı
@@ -174,3 +174,9 @@ Nöbet Listesi ve Puantajda arşiv uyarısı metin uzunluğuna göre genişleyen
 ## V1.0.122 — 18.12.2026
 - Şartlar ve Çalışma Mantığı: Özellikle Nöbet İstediği Günler bölümünün tercih kapsamı, sağ üst dönem seçimi, Güncel dönem, başlangıç/bitiş aralığı, tekil günler, 33 Özel Günler seçeneği ve otomatik dağıtımdaki öncelik kuralları açıklandı.
 - İzin/Mazeret bölümündeki özel gün kayıtları ve nöbet yazılmasın kuralının nöbet başlangıç gününe uygulanması, manuel Evet/Hayır istisnası ve gerçek izinlerin tüm nöbet boyunca kontrol edilmesi güncellendi. Şartlar ekranı, Yazdır/PDF ve Word çıktısı aynı güncel maddeleri kullanır.
+
+
+## V1.0.123 — 18.12.2026
+- Takvim / Ajanda / Alarm: Tarihe tıklanınca o güne ait kurulu, süresi geçmiş, kapatılmış, ertelenmiş, düzenlenmiş veya silinmiş geçmiş alarmlar saat ve açıklamalarıyla listelenir. Takvimde alarm sayısı gösterilir. Geçmiş alarm olayları SQLite alarm_history tablosunda saklanır, tekrar çalmaz ve 1.000 aktif alarm sınırına dahil değildir.
+- 100 yıllık saklama hedefi: yerel veriler ve geçmiş alarmlar yaşa bağlı otomatik silinmez. Takvim 1900–2199 arasıdır. Program açılışında yılda bir kez tüm SQLite tablolarını kapsayan Yillik_Arsivler/veri_YIL.sqlite3 yedeği oluşturulur. Önceki yıllık arşivler ve mevcut yedekler korunur. Açık kullanıcı silme işlemleri devam eder; ajanda notu değişmeden önce önceki kayıt yedeklenir.
+- Büyüyen kayıtlar için yerel teknik boyut sınırları artırıldı (state 768 MB, JSON geri yükleme 896 MB, SQLite 2 GB). 100 yıllık kayıt süresi fiziksel disk sağlığı, kapasite ve bağımsız yedeklerin korunmasına bağlıdır. Önceden kapatılıp veri tabanından silinmiş alarmlar bu sürümle kendiliğinden geri gelmez. Tam SQLite arşivleri alarm tablolarını içerir; mevcut JSON/SQLite personel ve puantaj geri yükleme ekranı alarm tablolarını aktarmamaktadır. Tam veritabanı yedeğini ayrıca koruyun.

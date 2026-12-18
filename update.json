@@ -1,13 +1,14 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.122",
+  "version": "1.0.123",
   "release_date": "2026-12-18",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.122.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.122.zip",
-  "sha256": "44fcb4262c14d5c6d244d8c8bc562a37d8b3e985729d14c9a6c2251176d4183d",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.123.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.123.zip",
+  "sha256": "0958c366dafae21d1ec4291b5e35b5eaa78993a0248892910d3a2a0e9983d86c",
   "notes": [
-    "Şartlar ve Çalışma Mantığı: Özellikle Nöbet İstediği Günler bölümünün tercih kapsamı, sağ üst dönem seçimi, Güncel dönem, başlangıç/bitiş aralığı, tekil günler, 33 Özel Günler seçeneği ve otomatik dağıtımdaki öncelik kuralları açıklandı.",
-    "İzin/Mazeret bölümündeki özel gün kayıtları ve nöbet yazılmasın kuralının nöbet başlangıç gününe uygulanması, manuel Evet/Hayır istisnası ve gerçek izinlerin tüm nöbet boyunca kontrol edilmesi güncellendi. Şartlar ekranı, Yazdır/PDF ve Word çıktısı aynı güncel maddeleri kullanır."
+    "Takvim / Ajanda / Alarm: Tarihe tıklanınca o güne ait kurulu, süresi geçmiş, kapatılmış, ertelenmiş, düzenlenmiş veya silinmiş geçmiş alarmlar saat ve açıklamalarıyla listelenir. Takvimde alarm sayısı gösterilir. Geçmiş alarm olayları SQLite alarm_history tablosunda saklanır, tekrar çalmaz ve 1.000 aktif alarm sınırına dahil değildir.",
+    "100 yıllık saklama hedefi: yerel veriler ve geçmiş alarmlar yaşa bağlı otomatik silinmez. Takvim 1900–2199 arasıdır. Program açılışında yılda bir kez tüm SQLite tablolarını kapsayan Yillik_Arsivler/veri_YIL.sqlite3 yedeği oluşturulur. Önceki yıllık arşivler ve mevcut yedekler korunur. Açık kullanıcı silme işlemleri devam eder; ajanda notu değişmeden önce önceki kayıt yedeklenir.",
+    "Büyüyen kayıtlar için yerel teknik boyut sınırları artırıldı (state 768 MB, JSON geri yükleme 896 MB, SQLite 2 GB). 100 yıllık kayıt süresi fiziksel disk sağlığı, kapasite ve bağımsız yedeklerin korunmasına bağlıdır. Önceden kapatılıp veri tabanından silinmiş alarmlar bu sürümle kendiliğinden geri gelmez. Tam SQLite arşivleri alarm tablolarını içerir; mevcut JSON/SQLite personel ve puantaj geri yükleme ekranı alarm tablolarını aktarmamaktadır. Tam veritabanı yedeğini ayrıca koruyun."
   ]
 }
