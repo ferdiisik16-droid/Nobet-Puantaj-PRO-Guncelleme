@@ -1,13 +1,14 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.119",
+  "version": "1.0.120",
   "release_date": "2026-12-18",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.119.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.119.zip",
-  "sha256": "0de9cfd4748b79461dfc119821fb3a8c7f2200b2ff01c60c5ed9ac447e7922c2",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.120.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.120.zip",
+  "sha256": "d79f7f745151da905e8b85541f1097ca3cd5b542b08cc432d926400a65215474",
   "notes": [
-    "Nöbet yazılmasın kaydı, nöbetin yazıldığı veya fiilen başladığı tarihe uygulanır; bir önceki gün başlayıp ertesi sabah biten nöbeti engellemez. Örneğin 27 Ocak kısıtı 26 Ocak 16.30–27 Ocak 08.30 normal nöbetini engellemez.",
-    "Manuel Evet/Hayır onayı kısıtlı başlangıç gününde devam eder; otomatik dağıtımda kısıtlı başlangıç günleri dışlanır. Yıllık izin, mazeret, rapor, çakışma ve 24 saat denetimleri korunur."
+    "Personel bölümüne Özellikle Nöbet İstediği Günler paneli eklendi: Ayın Günleri (1–31), Özel Günler (33 seçenek), tekrarlı veya belirli ay, kaydet/düzenle/sil. Otomatik nöbet/kıst nöbet dağıtımında tercih önceliği uygulanır; izin, dinlenme, saat sınırları ve denge kuralları korunur.",
+    "İzin, Mazeret Ve Nöbet Yazılmayacak Günler bölümünde Tür yanında aynı Özel Günler açılır çoklu seçim kutusu: seçili ayda eşleşen tarihler bulunur, mevcut izin türü uygulanır. Tarih aralığı/hafta günü seçimiyle birlikte kullanılmaz; silme yalnızca seçili türü kaldırır.",
+    "Dinî özel günler 2026–2035 Diyanet takvimine göre, kandiller ilk akşam tarihiyle eşleştirilir. Özel günler mevcut takvim ve mesai saatlerini değiştirmez."
   ]
 }

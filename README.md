@@ -158,3 +158,9 @@ Nöbet Listesi ve Puantajda arşiv uyarısı metin uzunluğuna göre genişleyen
 
 - Nöbet yazılmasın kaydı, nöbetin yazıldığı veya fiilen başladığı tarihe uygulanır; bir önceki gün başlayıp ertesi sabah biten nöbeti engellemez. Örneğin 27 Ocak kısıtı 26 Ocak 16.30–27 Ocak 08.30 normal nöbetini engellemez.
 - Manuel Evet/Hayır onayı kısıtlı başlangıç gününde devam eder; otomatik dağıtımda kısıtlı başlangıç günleri dışlanır. Yıllık izin, mazeret, rapor, çakışma ve 24 saat denetimleri korunur.
+
+
+## V1.0.120 — 18.12.2026
+- Personel bölümüne Özellikle Nöbet İstediği Günler paneli eklendi: Ayın Günleri (1–31), Özel Günler (33 seçenek), tekrarlı veya belirli ay, kaydet/düzenle/sil. Otomatik nöbet/kıst nöbet dağıtımında tercih önceliği uygulanır; izin, dinlenme, saat sınırları ve denge kuralları korunur.
+- İzin, Mazeret Ve Nöbet Yazılmayacak Günler bölümünde Tür yanında aynı Özel Günler açılır çoklu seçim kutusu: seçili ayda eşleşen tarihler bulunur, mevcut izin türü uygulanır. Tarih aralığı/hafta günü seçimiyle birlikte kullanılmaz; silme yalnızca seçili türü kaldırır.
+- Dinî özel günler 2026–2035 Diyanet takvimine göre, kandiller ilk akşam tarihiyle eşleştirilir. Özel günler mevcut takvim ve mesai saatlerini değiştirmez.
