@@ -153,3 +153,8 @@ Nöbet Listesi ve Puantajda arşiv uyarısı metin uzunluğuna göre genişleyen
 
 - Nöbet yazılmasın kaydı olan tarihte manuel ana veya ek nöbet seçilirse tarihli uyarının altında “Yine de manuel eklensin mi?” sorusu ve Evet/Hayır düğmeleri gösterilir. Evet seçilirse diğer mevcut kontrollerden geçerek nöbet yazılır; Hayır veya Escape ile önceki kayıt korunur.
 - Otomatik nöbet engelleri, izin kayıtları, gerçek saat çakışması ve 24 saati aşan kesintisiz çalışma kontrolleri değişmedi.
+
+## V1.0.119
+
+- Nöbet yazılmasın kaydı, nöbetin yazıldığı veya fiilen başladığı tarihe uygulanır; bir önceki gün başlayıp ertesi sabah biten nöbeti engellemez. Örneğin 27 Ocak kısıtı 26 Ocak 16.30–27 Ocak 08.30 normal nöbetini engellemez.
+- Manuel Evet/Hayır onayı kısıtlı başlangıç gününde devam eder; otomatik dağıtımda kısıtlı başlangıç günleri dışlanır. Yıllık izin, mazeret, rapor, çakışma ve 24 saat denetimleri korunur.
