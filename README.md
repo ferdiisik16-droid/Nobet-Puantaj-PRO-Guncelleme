@@ -148,3 +148,8 @@ Nöbet Listesi ve Puantajda arşiv uyarısı metin uzunluğuna göre genişleyen
 ## V1.0.117
 
 - İzin tablosunda tek günlük kayıtlarda tarihin yanında haftanın Türkçe günü gösterilir; çok günlük aralıklar değişmez.
+
+## V1.0.118
+
+- Nöbet yazılmasın kaydı olan tarihte manuel ana veya ek nöbet seçilirse tarihli uyarının altında “Yine de manuel eklensin mi?” sorusu ve Evet/Hayır düğmeleri gösterilir. Evet seçilirse diğer mevcut kontrollerden geçerek nöbet yazılır; Hayır veya Escape ile önceki kayıt korunur.
+- Otomatik nöbet engelleri, izin kayıtları, gerçek saat çakışması ve 24 saati aşan kesintisiz çalışma kontrolleri değişmedi.

@@ -1,12 +1,13 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.117",
+  "version": "1.0.118",
   "release_date": "2026-12-18",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.117.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.117.zip",
-  "sha256": "0f3d6c977443f91f5e438fa8fd2ee4ad7f450fc781533b2ad36796259cf68316",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.118.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.118.zip",
+  "sha256": "ed2900b477ef05488a1c5e7f7e29fccca73fc72c7323374423a01e9c5da3d9de",
   "notes": [
-    "İzin, Mazeret ve Nöbet Yazılmayacak Günler tablosunda tek günlük izinlerin tarihine Türkçe haftanın günü eklendi (06.01.2027 Çarşamba). Birden çok günlük izin tarih aralıkları ve kayıtlar değişmedi."
+    "Nöbet yazılmasın kaydı olan tarihte manuel ana veya ek nöbet seçilirse tarihli uyarının altında “Yine de manuel eklensin mi?” sorusu ve Evet/Hayır düğmeleri gösterilir. Evet seçilirse diğer mevcut kontrollerden geçerek nöbet yazılır; Hayır veya Escape ile önceki kayıt korunur.",
+    "Otomatik nöbet engelleri, izin kayıtları, gerçek saat çakışması ve 24 saati aşan kesintisiz çalışma kontrolleri değişmedi."
   ]
 }
