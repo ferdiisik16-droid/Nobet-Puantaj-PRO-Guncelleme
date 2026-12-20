@@ -1,14 +1,13 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.144",
+  "version": "1.0.145",
   "release_date": "2026-12-21",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.144.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.144.zip",
-  "sha256": "5d9e059129c54857361466df77ac54fe5f96c8fcab917399ce7f143c3378d792",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.145.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.145.zip",
+  "sha256": "728721728f78b0665028b6d4660912826401f7469695801643fb7c012ab6ceef",
   "notes": [
-    "Personel bölümündeki mevcut tablo Birlikte Nöbet Tutmak İstemeyen Personeller olarak adlandırıldı. Altına Birlikte Nöbet Tutmak İsteyen Personeller tablosu eklendi: çoklu personel seçimi, varsayılan Belirli ay, Her ay (tekrarlı), yıl/ay, Güncel dönem, Ekle/Kaydet, Düzenle ve Sil.",
-    "Zorunlu eşleşme karşılıklıdır. Bir personel nöbete yazıldığında seçilmiş eşlerinden en az biri aynı gün görevde olmalıdır. Otomatik nöbet, kıst/devir, ek nöbet, yeniden dağıtma ve otomatik izin planında uygulanır; diğer nöbet kuralları korunur. Uygun eşleşme yoksa atama boş bırakılabilir veya kurala aykırı plan kaydedilmez.",
-    "Manuel atama/değiştirme/kaldırmada yeni eşleşme ihlali için Evet/Hayır onayı verilir. Nöbet Uyarıları alanı ve Excel aktarım önizlemesi eksik eşleşmeleri gösterir. Aynı çift çakışan dönemde iki tabloda birden kaydedilemez. Mevcut nöbetler kendiliğinden değişmez; Şartlar bölümü güncellendi."
+    "Nöbet Listesi Yazdır/PDF çıktısında, seçilen ayın iki ana Kıst Süre sütunu tamamen boşsa ikisi de kaldırılır. Ayın herhangi bir gününde tek bir kıst süre bilgisi bile varsa iki sütun da gösterilir.",
+    "Önceki Aylar arşivinden yazdırılan nöbet listelerinde de aynı kural uygulanır. Kıst/devir satırları, ek personelin Çalışma Saati sütunu, notlar, imzalar ve tek sayfa A4 düzeni korunur. Değişiklik yalnız yazdırma kopyasına uygulanır; Excel, Puantaj, mevcut kayıtlar ve hesaplamalar değişmez. Şartlar bölümü güncellendi."
   ]
 }
