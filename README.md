@@ -4,7 +4,7 @@ Bu depo yalnızca program dağıtım dosyalarıdır. Personel bilgileri, kurum k
 
 **V1.0.79 ve sonrası:** Programdaki Yenile düğmesi bu depodan anahtarsız güncelleme alır. Bir kez tam kurulum ZIP'ini indirip ayıklayın. KUTUPHANE_KUR.cmd gerekirse çalışma ortamını kurar; BASLAT.cmd programı açar. Mevcut kayıtlar Windows kullanıcı veri klasöründe korunur.
 
-- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.140.zip)
+- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.141.zip)
 - update.json ve LATEST.txt otomatik güncelleme bilgisidir.
 
 ## Sürüm yayınlama kuralı
@@ -273,3 +273,8 @@ Nöbet Listesi ve Puantajda arşiv uyarısı metin uzunluğuna göre genişleyen
 - Nöbet Listesi ve Puantaj Yazdır/PDF çıktılarında isimlerin üstünde 25 mm (2,5 cm) imza atma alanı ayrıldı. Rapor gövdesi imza bölümünden bağımsız sığdırılır; imza alanı gövdenin küçülmesiyle küçülmez.
 - Excel çıktılarında da imza boşluğu sayfanın tahminî yazdırma ölçeğine göre büyütülür; uzun raporlarda birden çok boş satır ile oluşturulur. A4 tek sayfa ayarı, imza isim ve unvanları korunur.
 - Önceki Aylar raporlarına da uygulanır. Kayıtlar, hesaplamalar ve diğer raporlar korunur; Şartlar bölümü güncellendi.
+
+### V1.0.141 — PDF yazı boyutu, mesai vurguları ve imza boşluğu
+- Nöbet Listesi ve Puantaj Yazdır/PDF çıktılarında imza isim ve unvanları aynı 11 piksel boyutuna yükseltildi; imza alanı 30 mm (3 cm) yapıldı. Tek A4 sayfaya sığdırma korunur.
+- Puantaj PDF İzin & Notlar başlığı ve açıklama içeriği 9 piksele büyütüldü. Fiilî ve Aylık Mesai sayıları normal, Gündüz ve Gece fazla mesai sütunlarında yalnız sıfırdan büyük sayılar kalın gösterilir.
+- Önceki Aylar PDF çıktıları da güncellendi. Ekran, Excel, mevcut hesaplamalar, kayıtlar ve diğer raporlar değişmedi; Şartlar bölümü güncellendi.
