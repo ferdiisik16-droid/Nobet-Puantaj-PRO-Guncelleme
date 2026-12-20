@@ -1,14 +1,14 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.127",
+  "version": "1.0.128",
   "release_date": "2026-12-20",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.127.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.127.zip",
-  "sha256": "53223e9ed43d7f8261bfaf191dedc97636f37142328321c81abe31fc86b481b9",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.128.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.128.zip",
+  "sha256": "6c77481bf0fadc01e19c88481c73e5359057323299a6e4e89be79a22414aff5e",
   "notes": [
-    "Takvim & Ayarlar > Gün Bazında Düzenleme paneline KAYDET, Yıl, Ay ve Güncel dönem kontrolleri eklendi. Panelin yıl/ay seçimi ana nöbet listesinin yıl ve ayını değiştirmez.",
-    "Seçilen dönemin gün türleri, bayram/tatil türleri ve normal saatleri görüntülenir ve mevcut otomatik kayıt davranışıyla saklanır. KAYDET ayrıca açık kayıt işlemini yapar; Ayı sıfırla yalnız paneldeki seçili aya uygulanır. Arşivlenmiş aylar salt okunur gösterilir.",
-    "Mevcut nöbet, puantaj, izin, personel, birlikte nöbet kısıtları, ajanda ve alarm verileri ile diğer aylar korunur. Şartlar bölümü güncellendi."
+    "Fazla Mesai İstiyor işareti olmayan personele manuel nöbet/fazla çalışma eklenirken mevcut ve işlem sonrası fazla mesai saatleri ile Evet/Hayır onayı gösterilir. Evet yalnız sınır dahilinde ekler; Hayır mevcut kayıtları korur. Otomatik fazla mesai yasağı değişmedi.",
+    "Aylık normal mesai hedefi üzerindeki manuel fazla mesai en fazla 130 saat; varsa daha düşük kişisel veya etkin genel sınır uygulanır. Ana nöbet, saat/süre düzenleme, devir, ek çalışma ve Excel aktarımı kontrol edilir.",
+    "Geçmişteki ilgisiz nöbet çakışmaları yeni ve bağımsız manuel atamayı engellemez. Gerçek çakışma ve kesintisiz 24 saat sınırı korunur. Personel sütunu ve Şartlar açıklaması güncellendi; mevcut veriler silinmez."
   ]
 }

@@ -4,7 +4,7 @@ Bu depo yalnızca program dağıtım dosyalarıdır. Personel bilgileri, kurum k
 
 **V1.0.79 ve sonrası:** Programdaki Yenile düğmesi bu depodan anahtarsız güncelleme alır. Bir kez tam kurulum ZIP'ini indirip ayıklayın. KUTUPHANE_KUR.cmd gerekirse çalışma ortamını kurar; BASLAT.cmd programı açar. Mevcut kayıtlar Windows kullanıcı veri klasöründe korunur.
 
-- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.127.zip)
+- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.128.zip)
 - update.json ve LATEST.txt otomatik güncelleme bilgisidir.
 
 ## Sürüm yayınlama kuralı
@@ -203,3 +203,9 @@ Nöbet Listesi ve Puantajda arşiv uyarısı metin uzunluğuna göre genişleyen
 - Takvim & Ayarlar > Gün Bazında Düzenleme paneline KAYDET, Yıl, Ay ve Güncel dönem kontrolleri eklendi. Panelin yıl/ay seçimi ana nöbet listesinin yıl ve ayını değiştirmez.
 - Seçilen dönemin gün türleri, bayram/tatil türleri ve normal saatleri görüntülenir ve mevcut otomatik kayıt davranışıyla saklanır. KAYDET ayrıca açık kayıt işlemini yapar; Ayı sıfırla yalnız paneldeki seçili aya uygulanır. Arşivlenmiş aylar salt okunur gösterilir.
 - Mevcut nöbet, puantaj, izin, personel, birlikte nöbet kısıtları, ajanda ve alarm verileri ile diğer aylar korunur. Şartlar bölümü güncellendi.
+
+
+## V1.0.128 — 20.12.2026
+- Fazla Mesai İstiyor işareti olmayan personele manuel nöbet/fazla çalışma eklenirken mevcut ve işlem sonrası fazla mesai saatleri ile Evet/Hayır onayı gösterilir. Evet yalnız sınır dahilinde ekler; Hayır mevcut kayıtları korur. Otomatik fazla mesai yasağı değişmedi.
+- Aylık normal mesai hedefi üzerindeki manuel fazla mesai en fazla 130 saat; varsa daha düşük kişisel veya etkin genel sınır uygulanır. Ana nöbet, saat/süre düzenleme, devir, ek çalışma ve Excel aktarımı kontrol edilir.
+- Geçmişteki ilgisiz nöbet çakışmaları yeni ve bağımsız manuel atamayı engellemez. Gerçek çakışma ve kesintisiz 24 saat sınırı korunur. Personel sütunu ve Şartlar açıklaması güncellendi; mevcut veriler silinmez.
