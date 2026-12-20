@@ -1,14 +1,14 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.135",
+  "version": "1.0.136",
   "release_date": "2026-12-20",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.135.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.135.zip",
-  "sha256": "c5d17bc90b17d4bb434995027ed9341e0bf05ce9a42e4d3d29a8f8315bad6a53",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.136.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.136.zip",
+  "sha256": "c73b73001634e4781275084891f6f39a41b9bd206b42d664ed2d806c4982bb47",
   "notes": [
-    "Personel > İzin, Mazeret ve Nöbet Yazılmayacak Günler alanında Nöbet yazılmasın seçildiğinde Aylık mesaiden düşülsün kutusu boş ve pasif gelir; yıllık, mazeret, sağlık raporu, diğer ve özel izinlerde varsayılan işaretlidir.",
-    "Diğer izin türlerinde işareti elle kaldırabilirsiniz. Aynı türde seçim işlemleri manuel tercihi bozmaz; tür değişince varsayılan durum uygulanır. Düzenle aynı izin türünde mevcut tercihi korur.",
-    "Mevcut izin, puantaj, bakiye ve arşiv kayıtları kendiliğinden değiştirilmez. Şartlar bölümü güncellendi."
+    "Puantaj İzin & Notlar: izin, mazeret ve rapor açıklamalarında aralığın başlangıç ve bitiş dahil takvim günü sayısı (örneğin 5 gün) gösterilir. Mesaiden düşülen saat bilgisi korunur.",
+    "Hafta sonu, tatil, idari izin ve yarım gün sütunlarının başlık ve personel hücreleri ekran, yazdırma/PDF ve Excel çıktısında açık gri renklendirilir; izin hücrelerinde mevcut koyu gri ayrım korunur.",
+    "Önceki Aylar puantaj kopyalarında da görünüm iyileştirildi; eski sayısal değerler ve arşiv dosyaları değiştirilmez. Şartlar bölümü güncellendi."
   ]
 }
