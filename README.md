@@ -4,7 +4,7 @@ Bu depo yalnızca program dağıtım dosyalarıdır. Personel bilgileri, kurum k
 
 **V1.0.79 ve sonrası:** Programdaki Yenile düğmesi bu depodan anahtarsız güncelleme alır. Bir kez tam kurulum ZIP'ini indirip ayıklayın. KUTUPHANE_KUR.cmd gerekirse çalışma ortamını kurar; BASLAT.cmd programı açar. Mevcut kayıtlar Windows kullanıcı veri klasöründe korunur.
 
-- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.142.zip)
+- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.143.zip)
 - update.json ve LATEST.txt otomatik güncelleme bilgisidir.
 
 ## Sürüm yayınlama kuralı
@@ -283,3 +283,8 @@ Nöbet Listesi ve Puantajda arşiv uyarısı metin uzunluğuna göre genişleyen
 - Nöbet Listesi > Nöbet Uyarıları bölümüne aylık minimum fazla mesai uyarısı eklendi. Ayarlanan alt sınırın altında kalan pozitif gerçek fazla mesai, personel adı, gerçekleşen saat, alt sınır ve aradaki fark ile gösterilir.
 - Örneğin 6 saatlik sınırda +3 saat fazla mesai uyarılır; fazla mesai istemeyen personel de dahildir. Sıfır, negatif veya sınırı karşılayan fazla mesai minimum uyarısı oluşturmaz. Ayar kapalıysa minimum uyarısı gösterilmez.
 - Günlük nöbet uyarıları korunur, aylık uyarılar aynı listede bir kez gösterilir. Otomatik nöbet/kıst dağıtım algoritmaları, kayıtlar, Excel ve PDF çıktıları değişmedi; Şartlar bölümü güncellendi.
+
+### V1.0.143 — Puantaj Notları, ekran ve çıktı ayrımı
+- Puantaj Yazdır/PDF ve Excel çıktılarındaki otomatik Manuel fark açıklamaları kaldırıldı. Manuel girilen mesai/fark değerleri, kullanıcı açıklamaları ve izin/mazeret notları çıktıda korunur.
+- Puantaj ekranının sağındaki boşluğa Puantaj Notları paneli eklendi. Manuel fark açıklamaları burada gösterilir; ekran dar ise panel tablonun altında görünür. Panel hiçbir PDF/Excel çıktısına eklenmez.
+- Önceki Aylar ekranında da otomatik eski manuel fark satırları çıktıdan ayrılır; yeni arşiv kopyalarında manuel notlar ayrı saklanır. Tek A4 sayfa, veri ve hesaplamalar korunur; Şartlar bölümü güncellendi.
