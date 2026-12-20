@@ -4,7 +4,7 @@ Bu depo yalnızca program dağıtım dosyalarıdır. Personel bilgileri, kurum k
 
 **V1.0.79 ve sonrası:** Programdaki Yenile düğmesi bu depodan anahtarsız güncelleme alır. Bir kez tam kurulum ZIP'ini indirip ayıklayın. KUTUPHANE_KUR.cmd gerekirse çalışma ortamını kurar; BASLAT.cmd programı açar. Mevcut kayıtlar Windows kullanıcı veri klasöründe korunur.
 
-- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.145.zip)
+- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.146.zip)
 - update.json ve LATEST.txt otomatik güncelleme bilgisidir.
 
 ## Sürüm yayınlama kuralı
@@ -297,3 +297,6 @@ Nöbet Listesi ve Puantajda arşiv uyarısı metin uzunluğuna göre genişleyen
 ### V1.0.145 — Koşullu Kıst Süre sütunları
 - Nöbet Listesi Yazdır/PDF çıktısında, seçilen ayın iki ana Kıst Süre sütunu tamamen boşsa ikisi de kaldırılır. Ayın herhangi bir gününde tek bir kıst süre bilgisi bile varsa iki sütun da gösterilir.
 - Önceki Aylar arşivinden yazdırılan nöbet listelerinde de aynı kural uygulanır. Kıst/devir satırları, ek personelin Çalışma Saati sütunu, notlar, imzalar ve tek sayfa A4 düzeni korunur. Değişiklik yalnız yazdırma kopyasına uygulanır; Excel, Puantaj, mevcut kayıtlar ve hesaplamalar değişmez. Şartlar bölümü güncellendi.
+
+### V1.0.146 — Puantaj PDF personel adı
+- Puantaj Yazdır/PDF çıktısındaki personel Ad Soyad yazıları 8 pikselden 9 piksele yükseltildi. Önceki Aylar puantaj kopyalarına da uygulanır. T.C. numarası, sayılar, diğer yazı boyutları, imza alanı ve tek A4 sayfaya sığdırma yöntemi korunur. Excel ve ekran görünümü değişmez; Şartlar bölümü güncellendi.

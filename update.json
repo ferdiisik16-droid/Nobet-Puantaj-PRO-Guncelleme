@@ -1,13 +1,12 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.145",
+  "version": "1.0.146",
   "release_date": "2026-12-21",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.145.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.145.zip",
-  "sha256": "728721728f78b0665028b6d4660912826401f7469695801643fb7c012ab6ceef",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.146.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.146.zip",
+  "sha256": "f3cc43ee7b318257c808bccae4a6b79fec4e94beec451006187b17909e0159de",
   "notes": [
-    "Nöbet Listesi Yazdır/PDF çıktısında, seçilen ayın iki ana Kıst Süre sütunu tamamen boşsa ikisi de kaldırılır. Ayın herhangi bir gününde tek bir kıst süre bilgisi bile varsa iki sütun da gösterilir.",
-    "Önceki Aylar arşivinden yazdırılan nöbet listelerinde de aynı kural uygulanır. Kıst/devir satırları, ek personelin Çalışma Saati sütunu, notlar, imzalar ve tek sayfa A4 düzeni korunur. Değişiklik yalnız yazdırma kopyasına uygulanır; Excel, Puantaj, mevcut kayıtlar ve hesaplamalar değişmez. Şartlar bölümü güncellendi."
+    "Puantaj Yazdır/PDF çıktısındaki personel Ad Soyad yazıları 8 pikselden 9 piksele yükseltildi. Önceki Aylar puantaj kopyalarına da uygulanır. T.C. numarası, sayılar, diğer yazı boyutları, imza alanı ve tek A4 sayfaya sığdırma yöntemi korunur. Excel ve ekran görünümü değişmez; Şartlar bölümü güncellendi."
   ]
 }
