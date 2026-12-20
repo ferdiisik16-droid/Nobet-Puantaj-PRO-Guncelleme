@@ -1,13 +1,14 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.125",
+  "version": "1.0.126",
   "release_date": "2026-12-20",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.125.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.125.zip",
-  "sha256": "3fcde67051b21c6c912f08ccddb605cf9f969a51de50f337a31489e34f273b81",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.126.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.126.zip",
+  "sha256": "8f422725d8214c32b49b58ee5cc5bf7e4033b3eb5a48e682de00ec38a26e2f37",
   "notes": [
-    "Personel > Özellikle Nöbet İstediği Günler: Kapsam seçim kutusu artık program açılışında varsayılan olarak Belirli ay seçili gelir. Tercih yılı ve ayı mevcut kurala göre bir sonraki planlama dönemidir.",
-    "Her ay (tekrarlı) seçeneği, Düzenle ve İptal işlemleri ve önceden kaydedilmiş tercihler aynen korunur. Şartlar bölümü güncellendi."
+    "Personel ekranının en altına Birlikte Nöbet Tutamayacak Personeller tablosu eklendi. Yıl ve ay seçilebilir; bir personel için aynı anda birden fazla başka personel seçilip kaydedilebilir. Kısıtlar karşılıklıdır, yalnız seçilen ayda uygulanır. Düzenle/Sil ve Güncel dönem düğmeleri vardır.",
+    "Otomatik nöbet, yeniden dağıtma, kıst/devir ve ek nöbet ile otomatik izin planlaması aynı gün eşleştirme kısıtını dikkate alır. Manuel ana, devir ve ek nöbet atamalarında Evet/Hayır onayı istenir. Uygun kişi yoksa otomatik atama boş kalabilir; kural ihlal edilmez.",
+    "Mevcut nöbetler kısıt eklenince kendiliğinden değişmez. Aykırı eşleşmeler Nöbet Uyarıları alanında gösterilir. Excel nöbet aktarımında onay önizlemesinde uyarı verilir. Kısıtlar SQLite ve yedeklerde saklanır, mevcut veriler korunur. Şartlar bölümü güncellendi."
   ]
 }

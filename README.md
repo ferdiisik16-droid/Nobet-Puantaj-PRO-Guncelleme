@@ -4,7 +4,7 @@ Bu depo yalnızca program dağıtım dosyalarıdır. Personel bilgileri, kurum k
 
 **V1.0.79 ve sonrası:** Programdaki Yenile düğmesi bu depodan anahtarsız güncelleme alır. Bir kez tam kurulum ZIP'ini indirip ayıklayın. KUTUPHANE_KUR.cmd gerekirse çalışma ortamını kurar; BASLAT.cmd programı açar. Mevcut kayıtlar Windows kullanıcı veri klasöründe korunur.
 
-- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.125.zip)
+- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.126.zip)
 - update.json ve LATEST.txt otomatik güncelleme bilgisidir.
 
 ## Sürüm yayınlama kuralı
@@ -191,3 +191,9 @@ Nöbet Listesi ve Puantajda arşiv uyarısı metin uzunluğuna göre genişleyen
 ## V1.0.125 — 20.12.2026
 - Personel > Özellikle Nöbet İstediği Günler: Kapsam seçim kutusu artık program açılışında varsayılan olarak Belirli ay seçili gelir. Tercih yılı ve ayı mevcut kurala göre bir sonraki planlama dönemidir.
 - Her ay (tekrarlı) seçeneği, Düzenle ve İptal işlemleri ve önceden kaydedilmiş tercihler aynen korunur. Şartlar bölümü güncellendi.
+
+
+## V1.0.126 — 20.12.2026
+- Personel ekranının en altına Birlikte Nöbet Tutamayacak Personeller tablosu eklendi. Yıl ve ay seçilebilir; bir personel için aynı anda birden fazla başka personel seçilip kaydedilebilir. Kısıtlar karşılıklıdır, yalnız seçilen ayda uygulanır. Düzenle/Sil ve Güncel dönem düğmeleri vardır.
+- Otomatik nöbet, yeniden dağıtma, kıst/devir ve ek nöbet ile otomatik izin planlaması aynı gün eşleştirme kısıtını dikkate alır. Manuel ana, devir ve ek nöbet atamalarında Evet/Hayır onayı istenir. Uygun kişi yoksa otomatik atama boş kalabilir; kural ihlal edilmez.
+- Mevcut nöbetler kısıt eklenince kendiliğinden değişmez. Aykırı eşleşmeler Nöbet Uyarıları alanında gösterilir. Excel nöbet aktarımında onay önizlemesinde uyarı verilir. Kısıtlar SQLite ve yedeklerde saklanır, mevcut veriler korunur. Şartlar bölümü güncellendi.
