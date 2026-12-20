@@ -1,14 +1,14 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.123",
-  "release_date": "2026-12-18",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.123.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.123.zip",
-  "sha256": "0958c366dafae21d1ec4291b5e35b5eaa78993a0248892910d3a2a0e9983d86c",
+  "version": "1.0.124",
+  "release_date": "2026-12-20",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.124.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.124.zip",
+  "sha256": "58ca116b11075634615d106cdf9e864356248b9e81ae9b6722bcfe477ad1a6a6",
   "notes": [
-    "Takvim / Ajanda / Alarm: Tarihe tıklanınca o güne ait kurulu, süresi geçmiş, kapatılmış, ertelenmiş, düzenlenmiş veya silinmiş geçmiş alarmlar saat ve açıklamalarıyla listelenir. Takvimde alarm sayısı gösterilir. Geçmiş alarm olayları SQLite alarm_history tablosunda saklanır, tekrar çalmaz ve 1.000 aktif alarm sınırına dahil değildir.",
-    "100 yıllık saklama hedefi: yerel veriler ve geçmiş alarmlar yaşa bağlı otomatik silinmez. Takvim 1900–2199 arasıdır. Program açılışında yılda bir kez tüm SQLite tablolarını kapsayan Yillik_Arsivler/veri_YIL.sqlite3 yedeği oluşturulur. Önceki yıllık arşivler ve mevcut yedekler korunur. Açık kullanıcı silme işlemleri devam eder; ajanda notu değişmeden önce önceki kayıt yedeklenir.",
-    "Büyüyen kayıtlar için yerel teknik boyut sınırları artırıldı (state 768 MB, JSON geri yükleme 896 MB, SQLite 2 GB). 100 yıllık kayıt süresi fiziksel disk sağlığı, kapasite ve bağımsız yedeklerin korunmasına bağlıdır. Önceden kapatılıp veri tabanından silinmiş alarmlar bu sürümle kendiliğinden geri gelmez. Tam SQLite arşivleri alarm tablolarını içerir; mevcut JSON/SQLite personel ve puantaj geri yükleme ekranı alarm tablolarını aktarmamaktadır. Tam veritabanı yedeğini ayrıca koruyun."
+    "Personel > Özellikle Nöbet İstediği Günler: Düzenle ile kapsam, yıl veya ay değiştirildiğinde eski tercih yeni kapsama taşınır. Ayın günleri, tarih aralığı ve özel gün seçimleri korunur; eski kapsamda mükerrer kayıt kalmaz.",
+    "Düzenleme sırasında Değişiklikleri Kaydet ve İptal düğmeleri gösterilir. Hedef kapsamda ayrı tercih varsa üzerine yazmadan önce onay istenir; kısa aylarda bulunmayan günler için uyarı gösterilir. Kayıt başarısız olursa eski tercih korunur.",
+    "Şartlar ve Çalışma Mantığı güncellendi. Mevcut personel, izin, nöbet, puantaj, istatistik, ajanda ve alarm verileri ile otomatik dağıtım kuralları değiştirilmedi."
   ]
 }
