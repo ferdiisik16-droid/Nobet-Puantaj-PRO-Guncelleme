@@ -4,7 +4,7 @@ Bu depo yalnızca program dağıtım dosyalarıdır. Personel bilgileri, kurum k
 
 **V1.0.79 ve sonrası:** Programdaki Yenile düğmesi bu depodan anahtarsız güncelleme alır. Bir kez tam kurulum ZIP'ini indirip ayıklayın. KUTUPHANE_KUR.cmd gerekirse çalışma ortamını kurar; BASLAT.cmd programı açar. Mevcut kayıtlar Windows kullanıcı veri klasöründe korunur.
 
-- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.128.zip)
+- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.129.zip)
 - update.json ve LATEST.txt otomatik güncelleme bilgisidir.
 
 ## Sürüm yayınlama kuralı
@@ -209,3 +209,9 @@ Nöbet Listesi ve Puantajda arşiv uyarısı metin uzunluğuna göre genişleyen
 - Fazla Mesai İstiyor işareti olmayan personele manuel nöbet/fazla çalışma eklenirken mevcut ve işlem sonrası fazla mesai saatleri ile Evet/Hayır onayı gösterilir. Evet yalnız sınır dahilinde ekler; Hayır mevcut kayıtları korur. Otomatik fazla mesai yasağı değişmedi.
 - Aylık normal mesai hedefi üzerindeki manuel fazla mesai en fazla 130 saat; varsa daha düşük kişisel veya etkin genel sınır uygulanır. Ana nöbet, saat/süre düzenleme, devir, ek çalışma ve Excel aktarımı kontrol edilir.
 - Geçmişteki ilgisiz nöbet çakışmaları yeni ve bağımsız manuel atamayı engellemez. Gerçek çakışma ve kesintisiz 24 saat sınırı korunur. Personel sütunu ve Şartlar açıklaması güncellendi; mevcut veriler silinmez.
+
+
+## V1.0.129 — 20.12.2026
+- Yenile düğmesine basıldığında GitHub ve yerel güncelleme kaynakları kontrol edilir; yeni sürüm otomatik yüklenir, arayüz kendiliğinden yenilenir ve etkin sürümün değişiklikleri Tamam düğmesiyle kapatılır. Açılış kontrolü varsa önce onay ister.
+- V1.0.129 ve sonrasında güncel sunucu kodu mevcut yerel dinleme bağlantısı korunarak etkinleştirilir. Geçici bağlantı hatalarında otomatik yeniden deneme yapılır. Yükleme yanıtı kaybolursa tekrar kurmak yerine etkin sürüm doğrulanır.
+- Yeni sunucu kodu etkinleşemezse önceki program dosyaları geri alınır. SQLite yedeği ve mevcut kayıtlar korunur; sürüm etiketi yalnız doğrulanmış yeni sürüm yüklendiğinde değişir. Şartlar bölümü güncellendi.
