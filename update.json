@@ -1,14 +1,14 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.131",
+  "version": "1.0.132",
   "release_date": "2026-12-20",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.131.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.131.zip",
-  "sha256": "0c9e71016882c39efdf14df87629a18041b78b948fe7ad5315a9e78b919d21aa",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.132.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.132.zip",
+  "sha256": "d3ebfb6f53a025d75dfcbcfcea8776f4517c35ae3e7e6a43de7f1210c062e384",
   "notes": [
-    "Personel Yönetimi tablosuna Ünvan ile Çalışma Tipi arasına sabit Kurum Sicil sütunu eklendi. Alan boş bırakılabilir; baştaki sıfırlar, harfler ve diğer sicil karakterleri korunur. Önceki sürümlerde kaydedilmiş Kurum Sicil bilgileri tekrar görünür.",
-    "Personel Yönetimi Yazdır/PDF ve Excel İndir düğmeleri personel tablosunun raporunu oluşturur; Kurum Sicil sütunu raporlara da eklenir. Takvim & Ayarlar'da Kurum Sicil bilgisini puantaj raporunda göstermek için ayrı seçenek bulunur (varsayılan kapalı).",
-    "Mevcut personel, izin, nöbet, puantaj ve birlikte nöbet kısıtları korunur; sicil bilgisi nöbet hesaplamasını etkilemez. Şartlar bölümü güncellendi."
+    "Personel > Birlikte Nöbet Tutamayacak Personeller alanına Kapsam seçimi ve tablo sütunu eklendi. Varsayılan Belirli ay seçili gelir; Her ay (tekrarlı) tüm yıl ve aylarda geçerli olur.",
+    "Düzenle ile bir kısıt belirli ay ile tekrarlı kapsam arasında veya farklı yıl/aya taşınabilir. Tekrarlı kayıtlar seçili ayın kayıtlarıyla birlikte gösterilir; aynı çiftin iki kapsama denk gelmesi yalnız bir nöbet uyarısı/engeli oluşturur.",
+    "Otomatik nöbet, yeniden dağıtma, kıst/devir ve ek nöbetlerde karşılıklı kısıt uygulanır. Manuel atamada Evet/Hayır onayı korunur. Önceki aylık kayıtlar ve mevcut nöbetler değişmez. Şartlar bölümü güncellendi."
   ]
 }
