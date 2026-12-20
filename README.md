@@ -4,7 +4,7 @@ Bu depo yalnızca program dağıtım dosyalarıdır. Personel bilgileri, kurum k
 
 **V1.0.79 ve sonrası:** Programdaki Yenile düğmesi bu depodan anahtarsız güncelleme alır. Bir kez tam kurulum ZIP'ini indirip ayıklayın. KUTUPHANE_KUR.cmd gerekirse çalışma ortamını kurar; BASLAT.cmd programı açar. Mevcut kayıtlar Windows kullanıcı veri klasöründe korunur.
 
-- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.132.zip)
+- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.133.zip)
 - update.json ve LATEST.txt otomatik güncelleme bilgisidir.
 
 ## Sürüm yayınlama kuralı
@@ -233,3 +233,8 @@ Nöbet Listesi ve Puantajda arşiv uyarısı metin uzunluğuna göre genişleyen
 - Personel > Birlikte Nöbet Tutamayacak Personeller alanına Kapsam seçimi ve tablo sütunu eklendi. Varsayılan Belirli ay seçili gelir; Her ay (tekrarlı) tüm yıl ve aylarda geçerli olur.
 - Düzenle ile bir kısıt belirli ay ile tekrarlı kapsam arasında veya farklı yıl/aya taşınabilir. Tekrarlı kayıtlar seçili ayın kayıtlarıyla birlikte gösterilir; aynı çiftin iki kapsama denk gelmesi yalnız bir nöbet uyarısı/engeli oluşturur.
 - Otomatik nöbet, yeniden dağıtma, kıst/devir ve ek nöbetlerde karşılıklı kısıt uygulanır. Manuel atamada Evet/Hayır onayı korunur. Önceki aylık kayıtlar ve mevcut nöbetler değişmez. Şartlar bölümü güncellendi.
+
+### V1.0.133 — Gün Bazında Manuel Mesai
+- Takvim & Ayarlar > Gün Bazında Düzenleme tablosu genişletildi. Bayram / Tatil Türü sonrasında Manuel Mesai (saat) alanı görünür; 0–24 saat girilebilir, boş bırakılırsa varsayılan değer geri gelir.
+- Manuel mesai seçilen yıl ve ayın normal mesai hedefi ve kişisel puantaj hesabına yansır. Aylık normal mesai toplamı panelde gösterilir; nöbet süresi değişmez.
+- Arşivlenmiş dönemlerin salt okunur koruması, kayıt, sıfırlama ve diğer veriler korunur. Şartlar bölümü güncellendi.

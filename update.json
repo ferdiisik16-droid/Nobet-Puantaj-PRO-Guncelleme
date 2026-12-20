@@ -1,14 +1,14 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.132",
+  "version": "1.0.133",
   "release_date": "2026-12-20",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.132.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.132.zip",
-  "sha256": "d3ebfb6f53a025d75dfcbcfcea8776f4517c35ae3e7e6a43de7f1210c062e384",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.133.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.133.zip",
+  "sha256": "bcc3cab32df4bee4d073da46c0e53fc83c39dfd73c9e42dcd53574111c731fbe",
   "notes": [
-    "Personel > Birlikte Nöbet Tutamayacak Personeller alanına Kapsam seçimi ve tablo sütunu eklendi. Varsayılan Belirli ay seçili gelir; Her ay (tekrarlı) tüm yıl ve aylarda geçerli olur.",
-    "Düzenle ile bir kısıt belirli ay ile tekrarlı kapsam arasında veya farklı yıl/aya taşınabilir. Tekrarlı kayıtlar seçili ayın kayıtlarıyla birlikte gösterilir; aynı çiftin iki kapsama denk gelmesi yalnız bir nöbet uyarısı/engeli oluşturur.",
-    "Otomatik nöbet, yeniden dağıtma, kıst/devir ve ek nöbetlerde karşılıklı kısıt uygulanır. Manuel atamada Evet/Hayır onayı korunur. Önceki aylık kayıtlar ve mevcut nöbetler değişmez. Şartlar bölümü güncellendi."
+    "Takvim & Ayarlar > Gün Bazında Düzenleme tablosu genişletildi. Bayram / Tatil Türü sonrasında Manuel Mesai (saat) alanı görünür; 0–24 saat girilebilir, boş bırakılırsa varsayılan değer geri gelir.",
+    "Manuel mesai seçilen yıl ve ayın normal mesai hedefi ve kişisel puantaj hesabına yansır. Aylık normal mesai toplamı panelde gösterilir; nöbet süresi değişmez.",
+    "Arşivlenmiş dönemlerin salt okunur koruması, kayıt, sıfırlama ve diğer veriler korunur. Şartlar bölümü güncellendi."
   ]
 }
