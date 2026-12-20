@@ -1,14 +1,14 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.139",
+  "version": "1.0.140",
   "release_date": "2026-12-20",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.139.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.139.zip",
-  "sha256": "cd8179b60394f3ee43293ce19914f8ca00a6bfbe73745ca2191085d38f173440",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.140.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.140.zip",
+  "sha256": "e7f90a2882d3191f225687d26f1e6d1005f27dc0f95595df5ca65b9fa30a73cd",
   "notes": [
-    "Nöbet Listesi ve Puantaj Excel (.xlsx) çıktılarının A4 yazdırma alanı başlıktan son imzaya kadar tanımlandı; genişlik ve yükseklik 1 sayfa olarak ayarlanır.",
-    "Puantaj ve geniş nöbet listesi yatay, normal nöbet listesi dikey yazdırılır. Satır, sütun, kenar boşluğu ve imza alanı tek sayfada okunabilirliği artıracak şekilde düzenlendi; uzun notlar gerektiğinde devam satırlarına bölünür.",
-    "Önceki Aylar arşivinden Excel indirme de aynı ayarları kullanır. Hesaplamalar, kayıtlar, Yazdır/PDF düzeni, diğer Excel raporları ve Şartlar dışındaki ekranlar korunur. Şartlar bölümü güncellendi."
+    "Nöbet Listesi ve Puantaj Yazdır/PDF çıktılarında isimlerin üstünde 25 mm (2,5 cm) imza atma alanı ayrıldı. Rapor gövdesi imza bölümünden bağımsız sığdırılır; imza alanı gövdenin küçülmesiyle küçülmez.",
+    "Excel çıktılarında da imza boşluğu sayfanın tahminî yazdırma ölçeğine göre büyütülür; uzun raporlarda birden çok boş satır ile oluşturulur. A4 tek sayfa ayarı, imza isim ve unvanları korunur.",
+    "Önceki Aylar raporlarına da uygulanır. Kayıtlar, hesaplamalar ve diğer raporlar korunur; Şartlar bölümü güncellendi."
   ]
 }

@@ -4,7 +4,7 @@ Bu depo yalnızca program dağıtım dosyalarıdır. Personel bilgileri, kurum k
 
 **V1.0.79 ve sonrası:** Programdaki Yenile düğmesi bu depodan anahtarsız güncelleme alır. Bir kez tam kurulum ZIP'ini indirip ayıklayın. KUTUPHANE_KUR.cmd gerekirse çalışma ortamını kurar; BASLAT.cmd programı açar. Mevcut kayıtlar Windows kullanıcı veri klasöründe korunur.
 
-- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.139.zip)
+- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.140.zip)
 - update.json ve LATEST.txt otomatik güncelleme bilgisidir.
 
 ## Sürüm yayınlama kuralı
@@ -268,3 +268,8 @@ Nöbet Listesi ve Puantajda arşiv uyarısı metin uzunluğuna göre genişleyen
 - Nöbet Listesi ve Puantaj Excel (.xlsx) çıktılarının A4 yazdırma alanı başlıktan son imzaya kadar tanımlandı; genişlik ve yükseklik 1 sayfa olarak ayarlanır.
 - Puantaj ve geniş nöbet listesi yatay, normal nöbet listesi dikey yazdırılır. Satır, sütun, kenar boşluğu ve imza alanı tek sayfada okunabilirliği artıracak şekilde düzenlendi; uzun notlar gerektiğinde devam satırlarına bölünür.
 - Önceki Aylar arşivinden Excel indirme de aynı ayarları kullanır. Hesaplamalar, kayıtlar, Yazdır/PDF düzeni, diğer Excel raporları ve Şartlar dışındaki ekranlar korunur. Şartlar bölümü güncellendi.
+
+### V1.0.140 — İmza boşluğu (25 mm)
+- Nöbet Listesi ve Puantaj Yazdır/PDF çıktılarında isimlerin üstünde 25 mm (2,5 cm) imza atma alanı ayrıldı. Rapor gövdesi imza bölümünden bağımsız sığdırılır; imza alanı gövdenin küçülmesiyle küçülmez.
+- Excel çıktılarında da imza boşluğu sayfanın tahminî yazdırma ölçeğine göre büyütülür; uzun raporlarda birden çok boş satır ile oluşturulur. A4 tek sayfa ayarı, imza isim ve unvanları korunur.
+- Önceki Aylar raporlarına da uygulanır. Kayıtlar, hesaplamalar ve diğer raporlar korunur; Şartlar bölümü güncellendi.
