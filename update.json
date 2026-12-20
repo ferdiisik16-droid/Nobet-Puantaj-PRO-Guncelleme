@@ -1,14 +1,14 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.130",
+  "version": "1.0.131",
   "release_date": "2026-12-20",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.130.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.130.zip",
-  "sha256": "e23fbfa42a7f4085d672bef3a4d9a4e5bc3d76072ba68dbeef628d1377a248ff",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.131.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.131.zip",
+  "sha256": "0c9e71016882c39efdf14df87629a18041b78b948fe7ad5315a9e78b919d21aa",
   "notes": [
-    "Personel > Birlikte Nöbet Tutamayacak Personeller tablosunda ana personel artık seçildiği sırayla sol sütunda, birlikte nöbet tutamayacağı kişi sağ sütunda gösterilir; personel kimliğine göre ters çevirme kaldırıldı.",
-    "Önceden ters görünen bir çift, doğru ana personel ve diğer kişi yeniden seçilip kaydedildiğinde mevcut satırda düzeltilir. Düzenle sırasında iki kişi yer değiştirebilir; aynı çift için mükerrer kısıt oluşmaz.",
-    "Kısıtın iki yönlü uygulanması, yıl/ay seçimi, otomatik nöbet/kıst kuralları, manuel Evet/Hayır ve mevcut nöbet/puantaj kayıtları korunur. Şartlar bölümü güncellendi."
+    "Personel Yönetimi tablosuna Ünvan ile Çalışma Tipi arasına sabit Kurum Sicil sütunu eklendi. Alan boş bırakılabilir; baştaki sıfırlar, harfler ve diğer sicil karakterleri korunur. Önceki sürümlerde kaydedilmiş Kurum Sicil bilgileri tekrar görünür.",
+    "Personel Yönetimi Yazdır/PDF ve Excel İndir düğmeleri personel tablosunun raporunu oluşturur; Kurum Sicil sütunu raporlara da eklenir. Takvim & Ayarlar'da Kurum Sicil bilgisini puantaj raporunda göstermek için ayrı seçenek bulunur (varsayılan kapalı).",
+    "Mevcut personel, izin, nöbet, puantaj ve birlikte nöbet kısıtları korunur; sicil bilgisi nöbet hesaplamasını etkilemez. Şartlar bölümü güncellendi."
   ]
 }

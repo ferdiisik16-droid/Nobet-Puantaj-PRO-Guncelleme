@@ -4,7 +4,7 @@ Bu depo yalnızca program dağıtım dosyalarıdır. Personel bilgileri, kurum k
 
 **V1.0.79 ve sonrası:** Programdaki Yenile düğmesi bu depodan anahtarsız güncelleme alır. Bir kez tam kurulum ZIP'ini indirip ayıklayın. KUTUPHANE_KUR.cmd gerekirse çalışma ortamını kurar; BASLAT.cmd programı açar. Mevcut kayıtlar Windows kullanıcı veri klasöründe korunur.
 
-- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.130.zip)
+- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.131.zip)
 - update.json ve LATEST.txt otomatik güncelleme bilgisidir.
 
 ## Sürüm yayınlama kuralı
@@ -221,3 +221,9 @@ Nöbet Listesi ve Puantajda arşiv uyarısı metin uzunluğuna göre genişleyen
 - Personel > Birlikte Nöbet Tutamayacak Personeller tablosunda ana personel artık seçildiği sırayla sol sütunda, birlikte nöbet tutamayacağı kişi sağ sütunda gösterilir; personel kimliğine göre ters çevirme kaldırıldı.
 - Önceden ters görünen bir çift, doğru ana personel ve diğer kişi yeniden seçilip kaydedildiğinde mevcut satırda düzeltilir. Düzenle sırasında iki kişi yer değiştirebilir; aynı çift için mükerrer kısıt oluşmaz.
 - Kısıtın iki yönlü uygulanması, yıl/ay seçimi, otomatik nöbet/kıst kuralları, manuel Evet/Hayır ve mevcut nöbet/puantaj kayıtları korunur. Şartlar bölümü güncellendi.
+
+
+## V1.0.131 — 20.12.2026
+- Personel Yönetimi tablosuna Ünvan ile Çalışma Tipi arasına sabit Kurum Sicil sütunu eklendi. Alan boş bırakılabilir; baştaki sıfırlar, harfler ve diğer sicil karakterleri korunur. Önceki sürümlerde kaydedilmiş Kurum Sicil bilgileri tekrar görünür.
+- Personel Yönetimi Yazdır/PDF ve Excel İndir düğmeleri personel tablosunun raporunu oluşturur; Kurum Sicil sütunu raporlara da eklenir. Takvim & Ayarlar'da Kurum Sicil bilgisini puantaj raporunda göstermek için ayrı seçenek bulunur (varsayılan kapalı).
+- Mevcut personel, izin, nöbet, puantaj ve birlikte nöbet kısıtları korunur; sicil bilgisi nöbet hesaplamasını etkilemez. Şartlar bölümü güncellendi.
