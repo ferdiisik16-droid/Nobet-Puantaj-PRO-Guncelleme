@@ -4,7 +4,7 @@ Bu depo yalnızca program dağıtım dosyalarıdır. Personel bilgileri, kurum k
 
 **V1.0.79 ve sonrası:** Programdaki Yenile düğmesi bu depodan anahtarsız güncelleme alır. Bir kez tam kurulum ZIP'ini indirip ayıklayın. KUTUPHANE_KUR.cmd gerekirse çalışma ortamını kurar; BASLAT.cmd programı açar. Mevcut kayıtlar Windows kullanıcı veri klasöründe korunur.
 
-- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.133.zip)
+- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.134.zip)
 - update.json ve LATEST.txt otomatik güncelleme bilgisidir.
 
 ## Sürüm yayınlama kuralı
@@ -238,3 +238,8 @@ Nöbet Listesi ve Puantajda arşiv uyarısı metin uzunluğuna göre genişleyen
 - Takvim & Ayarlar > Gün Bazında Düzenleme tablosu genişletildi. Bayram / Tatil Türü sonrasında Manuel Mesai (saat) alanı görünür; 0–24 saat girilebilir, boş bırakılırsa varsayılan değer geri gelir.
 - Manuel mesai seçilen yıl ve ayın normal mesai hedefi ve kişisel puantaj hesabına yansır. Aylık normal mesai toplamı panelde gösterilir; nöbet süresi değişmez.
 - Arşivlenmiş dönemlerin salt okunur koruması, kayıt, sıfırlama ve diğer veriler korunur. Şartlar bölümü güncellendi.
+
+### V1.0.134 — 31 Aralık nöbet saati
+- 31 Aralık günü her yıl varsayılan olarak 13.30–ertesi gün 08.30 (19 saat) nöbet süresiyle gelir; Takvim & Ayarlar ekranında 31 Aralık (19 saat) gün türü bulunur.
+- 19 saatlik süre nöbet listesi, puantaj, otomatik dağıtım ve çakışma kontrolünde kullanılır. 31 Aralık resmî tatil olarak işaretlenmez; normal mesai hesabı değiştirilmemiştir ve Manuel Mesai alanında düzenlenebilir.
+- Mevcut manuel gün türleri, özel çalışma süreleri, izin ve arşiv korumaları korunur. Ayı sıfırla varsayılan 31 Aralık ayarını geri getirir. Şartlar bölümü güncellendi.
