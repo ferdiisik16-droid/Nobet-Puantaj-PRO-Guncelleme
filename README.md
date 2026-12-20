@@ -4,7 +4,7 @@ Bu depo yalnızca program dağıtım dosyalarıdır. Personel bilgileri, kurum k
 
 **V1.0.79 ve sonrası:** Programdaki Yenile düğmesi bu depodan anahtarsız güncelleme alır. Bir kez tam kurulum ZIP'ini indirip ayıklayın. KUTUPHANE_KUR.cmd gerekirse çalışma ortamını kurar; BASLAT.cmd programı açar. Mevcut kayıtlar Windows kullanıcı veri klasöründe korunur.
 
-- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.136.zip)
+- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.137.zip)
 - update.json ve LATEST.txt otomatik güncelleme bilgisidir.
 
 ## Sürüm yayınlama kuralı
@@ -253,3 +253,8 @@ Nöbet Listesi ve Puantajda arşiv uyarısı metin uzunluğuna göre genişleyen
 - Puantaj İzin & Notlar: izin, mazeret ve rapor açıklamalarında aralığın başlangıç ve bitiş dahil takvim günü sayısı (örneğin 5 gün) gösterilir. Mesaiden düşülen saat bilgisi korunur.
 - Hafta sonu, tatil, idari izin ve yarım gün sütunlarının başlık ve personel hücreleri ekran, yazdırma/PDF ve Excel çıktısında açık gri renklendirilir; izin hücrelerinde mevcut koyu gri ayrım korunur.
 - Önceki Aylar puantaj kopyalarında da görünüm iyileştirildi; eski sayısal değerler ve arşiv dosyaları değiştirilmez. Şartlar bölümü güncellendi.
+
+### V1.0.137 — Manuel puantaj farkı
+- Puantaj Fark sütununa manuel saat giriş alanı eklendi. Pozitif, negatif ve sıfır değer girilebilir; alan temizlenince fiilî mesai eksi aylık normal mesai olan otomatik hesap geri gelir.
+- Manuel fark yalnızca seçili ay ve kişi için saklanır; puantaj farkı, Durum, Gündüz/Gece fazla mesai toplamı ve yazdırma/PDF, Excel, CSV çıktıları güncellenir. Manuel fark ve hesaplanan fark rapor notlarında belirtilir; fiilî mesai, aylık hedef, çalışma istatistikleri ve nöbet kuralları korunur.
+- Excel'den açıkça belirtilen Fark değeri önizleme/onay ile alınabilir. Mevcut arşiv ve SQLite verileri korunur, Şartlar bölümü güncellendi.

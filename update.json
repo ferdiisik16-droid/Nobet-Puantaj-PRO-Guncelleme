@@ -1,14 +1,14 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.136",
+  "version": "1.0.137",
   "release_date": "2026-12-20",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.136.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.136.zip",
-  "sha256": "c73b73001634e4781275084891f6f39a41b9bd206b42d664ed2d806c4982bb47",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.137.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.137.zip",
+  "sha256": "f3741e69f25416d74c56681a15786e39a2a9dff165ab8a708089027c6d8f6fc9",
   "notes": [
-    "Puantaj İzin & Notlar: izin, mazeret ve rapor açıklamalarında aralığın başlangıç ve bitiş dahil takvim günü sayısı (örneğin 5 gün) gösterilir. Mesaiden düşülen saat bilgisi korunur.",
-    "Hafta sonu, tatil, idari izin ve yarım gün sütunlarının başlık ve personel hücreleri ekran, yazdırma/PDF ve Excel çıktısında açık gri renklendirilir; izin hücrelerinde mevcut koyu gri ayrım korunur.",
-    "Önceki Aylar puantaj kopyalarında da görünüm iyileştirildi; eski sayısal değerler ve arşiv dosyaları değiştirilmez. Şartlar bölümü güncellendi."
+    "Puantaj Fark sütununa manuel saat giriş alanı eklendi. Pozitif, negatif ve sıfır değer girilebilir; alan temizlenince fiilî mesai eksi aylık normal mesai olan otomatik hesap geri gelir.",
+    "Manuel fark yalnızca seçili ay ve kişi için saklanır; puantaj farkı, Durum, Gündüz/Gece fazla mesai toplamı ve yazdırma/PDF, Excel, CSV çıktıları güncellenir. Manuel fark ve hesaplanan fark rapor notlarında belirtilir; fiilî mesai, aylık hedef, çalışma istatistikleri ve nöbet kuralları korunur.",
+    "Excel'den açıkça belirtilen Fark değeri önizleme/onay ile alınabilir. Mevcut arşiv ve SQLite verileri korunur, Şartlar bölümü güncellendi."
   ]
 }
