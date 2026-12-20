@@ -4,7 +4,7 @@ Bu depo yalnızca program dağıtım dosyalarıdır. Personel bilgileri, kurum k
 
 **V1.0.79 ve sonrası:** Programdaki Yenile düğmesi bu depodan anahtarsız güncelleme alır. Bir kez tam kurulum ZIP'ini indirip ayıklayın. KUTUPHANE_KUR.cmd gerekirse çalışma ortamını kurar; BASLAT.cmd programı açar. Mevcut kayıtlar Windows kullanıcı veri klasöründe korunur.
 
-- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.143.zip)
+- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.144.zip)
 - update.json ve LATEST.txt otomatik güncelleme bilgisidir.
 
 ## Sürüm yayınlama kuralı
@@ -288,3 +288,8 @@ Nöbet Listesi ve Puantajda arşiv uyarısı metin uzunluğuna göre genişleyen
 - Puantaj Yazdır/PDF ve Excel çıktılarındaki otomatik Manuel fark açıklamaları kaldırıldı. Manuel girilen mesai/fark değerleri, kullanıcı açıklamaları ve izin/mazeret notları çıktıda korunur.
 - Puantaj ekranının sağındaki boşluğa Puantaj Notları paneli eklendi. Manuel fark açıklamaları burada gösterilir; ekran dar ise panel tablonun altında görünür. Panel hiçbir PDF/Excel çıktısına eklenmez.
 - Önceki Aylar ekranında da otomatik eski manuel fark satırları çıktıdan ayrılır; yeni arşiv kopyalarında manuel notlar ayrı saklanır. Tek A4 sayfa, veri ve hesaplamalar korunur; Şartlar bölümü güncellendi.
+
+### V1.0.144 — Birlikte nöbet eşleşmeleri
+- Personel bölümündeki mevcut tablo Birlikte Nöbet Tutmak İstemeyen Personeller olarak adlandırıldı. Altına Birlikte Nöbet Tutmak İsteyen Personeller tablosu eklendi: çoklu personel seçimi, varsayılan Belirli ay, Her ay (tekrarlı), yıl/ay, Güncel dönem, Ekle/Kaydet, Düzenle ve Sil.
+- Zorunlu eşleşme karşılıklıdır. Bir personel nöbete yazıldığında seçilmiş eşlerinden en az biri aynı gün görevde olmalıdır. Otomatik nöbet, kıst/devir, ek nöbet, yeniden dağıtma ve otomatik izin planında uygulanır; diğer nöbet kuralları korunur. Uygun eşleşme yoksa atama boş bırakılabilir veya kurala aykırı plan kaydedilmez.
+- Manuel atama/değiştirme/kaldırmada yeni eşleşme ihlali için Evet/Hayır onayı verilir. Nöbet Uyarıları alanı ve Excel aktarım önizlemesi eksik eşleşmeleri gösterir. Aynı çift çakışan dönemde iki tabloda birden kaydedilemez. Mevcut nöbetler kendiliğinden değişmez; Şartlar bölümü güncellendi.

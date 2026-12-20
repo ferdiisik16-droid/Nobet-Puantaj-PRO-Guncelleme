@@ -1,14 +1,14 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.143",
+  "version": "1.0.144",
   "release_date": "2026-12-21",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.143.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.143.zip",
-  "sha256": "e29caa6f46ba29ccae6ad12d1736847cc925b7f9cd46f73d3d855f20af2ece6a",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.144.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.144.zip",
+  "sha256": "5d9e059129c54857361466df77ac54fe5f96c8fcab917399ce7f143c3378d792",
   "notes": [
-    "Puantaj Yazdır/PDF ve Excel çıktılarındaki otomatik Manuel fark açıklamaları kaldırıldı. Manuel girilen mesai/fark değerleri, kullanıcı açıklamaları ve izin/mazeret notları çıktıda korunur.",
-    "Puantaj ekranının sağındaki boşluğa Puantaj Notları paneli eklendi. Manuel fark açıklamaları burada gösterilir; ekran dar ise panel tablonun altında görünür. Panel hiçbir PDF/Excel çıktısına eklenmez.",
-    "Önceki Aylar ekranında da otomatik eski manuel fark satırları çıktıdan ayrılır; yeni arşiv kopyalarında manuel notlar ayrı saklanır. Tek A4 sayfa, veri ve hesaplamalar korunur; Şartlar bölümü güncellendi."
+    "Personel bölümündeki mevcut tablo Birlikte Nöbet Tutmak İstemeyen Personeller olarak adlandırıldı. Altına Birlikte Nöbet Tutmak İsteyen Personeller tablosu eklendi: çoklu personel seçimi, varsayılan Belirli ay, Her ay (tekrarlı), yıl/ay, Güncel dönem, Ekle/Kaydet, Düzenle ve Sil.",
+    "Zorunlu eşleşme karşılıklıdır. Bir personel nöbete yazıldığında seçilmiş eşlerinden en az biri aynı gün görevde olmalıdır. Otomatik nöbet, kıst/devir, ek nöbet, yeniden dağıtma ve otomatik izin planında uygulanır; diğer nöbet kuralları korunur. Uygun eşleşme yoksa atama boş bırakılabilir veya kurala aykırı plan kaydedilmez.",
+    "Manuel atama/değiştirme/kaldırmada yeni eşleşme ihlali için Evet/Hayır onayı verilir. Nöbet Uyarıları alanı ve Excel aktarım önizlemesi eksik eşleşmeleri gösterir. Aynı çift çakışan dönemde iki tabloda birden kaydedilemez. Mevcut nöbetler kendiliğinden değişmez; Şartlar bölümü güncellendi."
   ]
 }
