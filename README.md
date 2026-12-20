@@ -4,7 +4,7 @@ Bu depo yalnızca program dağıtım dosyalarıdır. Personel bilgileri, kurum k
 
 **V1.0.79 ve sonrası:** Programdaki Yenile düğmesi bu depodan anahtarsız güncelleme alır. Bir kez tam kurulum ZIP'ini indirip ayıklayın. KUTUPHANE_KUR.cmd gerekirse çalışma ortamını kurar; BASLAT.cmd programı açar. Mevcut kayıtlar Windows kullanıcı veri klasöründe korunur.
 
-- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.146.zip)
+- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.147.zip)
 - update.json ve LATEST.txt otomatik güncelleme bilgisidir.
 
 ## Sürüm yayınlama kuralı
@@ -300,3 +300,7 @@ Nöbet Listesi ve Puantajda arşiv uyarısı metin uzunluğuna göre genişleyen
 
 ### V1.0.146 — Puantaj PDF personel adı
 - Puantaj Yazdır/PDF çıktısındaki personel Ad Soyad yazıları 8 pikselden 9 piksele yükseltildi. Önceki Aylar puantaj kopyalarına da uygulanır. T.C. numarası, sayılar, diğer yazı boyutları, imza alanı ve tek A4 sayfaya sığdırma yöntemi korunur. Excel ve ekran görünümü değişmez; Şartlar bölümü güncellendi.
+
+### V1.0.147 — 31 Aralık özel varsayılanını kaldır
+- 31 Aralık için 13.30–ertesi gün 08.30 (19 saat) özel varsayılan nöbet kuralı kaldırıldı. 31 Aralık artık normal hafta içi ise 16 saat (16.30–08.30), hafta sonu veya tam gün tatil ise 24 saat (08.30–08.30), yarım gün olarak tanımlanmışsa 19 saat uygulanır.
+- Önceki sürümden kalan kullanılmamış 31 Aralık varsayılan ayarları normal takvime döndürülür. Nöbet yazılmış, manuel puantaj girilmiş, özel/ek nöbetli veya arşivlenmiş günlerin eski 19 saatlik kayıtları geriye dönük saatleri değiştirmemek için korunur. Gerekirse gün türü Takvim & Ayarlar bölümünde (arşivli ayda Önceki Aylar > Düzenle) elle değiştirilebilir. Diğer günler ve veriler korunur; Şartlar bölümü güncellendi.

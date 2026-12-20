@@ -1,12 +1,13 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.146",
+  "version": "1.0.147",
   "release_date": "2026-12-21",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.146.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.146.zip",
-  "sha256": "f3cc43ee7b318257c808bccae4a6b79fec4e94beec451006187b17909e0159de",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.147.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.147.zip",
+  "sha256": "87d7e9bd1407c269223a3e52c9be9e475e9cb731628e8c5c70597b48bc4afed9",
   "notes": [
-    "Puantaj Yazdır/PDF çıktısındaki personel Ad Soyad yazıları 8 pikselden 9 piksele yükseltildi. Önceki Aylar puantaj kopyalarına da uygulanır. T.C. numarası, sayılar, diğer yazı boyutları, imza alanı ve tek A4 sayfaya sığdırma yöntemi korunur. Excel ve ekran görünümü değişmez; Şartlar bölümü güncellendi."
+    "31 Aralık için 13.30–ertesi gün 08.30 (19 saat) özel varsayılan nöbet kuralı kaldırıldı. 31 Aralık artık normal hafta içi ise 16 saat (16.30–08.30), hafta sonu veya tam gün tatil ise 24 saat (08.30–08.30), yarım gün olarak tanımlanmışsa 19 saat uygulanır.",
+    "Önceki sürümden kalan kullanılmamış 31 Aralık varsayılan ayarları normal takvime döndürülür. Nöbet yazılmış, manuel puantaj girilmiş, özel/ek nöbetli veya arşivlenmiş günlerin eski 19 saatlik kayıtları geriye dönük saatleri değiştirmemek için korunur. Gerekirse gün türü Takvim & Ayarlar bölümünde (arşivli ayda Önceki Aylar > Düzenle) elle değiştirilebilir. Diğer günler ve veriler korunur; Şartlar bölümü güncellendi."
   ]
 }
