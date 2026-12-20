@@ -4,7 +4,7 @@ Bu depo yalnızca program dağıtım dosyalarıdır. Personel bilgileri, kurum k
 
 **V1.0.79 ve sonrası:** Programdaki Yenile düğmesi bu depodan anahtarsız güncelleme alır. Bir kez tam kurulum ZIP'ini indirip ayıklayın. KUTUPHANE_KUR.cmd gerekirse çalışma ortamını kurar; BASLAT.cmd programı açar. Mevcut kayıtlar Windows kullanıcı veri klasöründe korunur.
 
-- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.129.zip)
+- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.130.zip)
 - update.json ve LATEST.txt otomatik güncelleme bilgisidir.
 
 ## Sürüm yayınlama kuralı
@@ -215,3 +215,9 @@ Nöbet Listesi ve Puantajda arşiv uyarısı metin uzunluğuna göre genişleyen
 - Yenile düğmesine basıldığında GitHub ve yerel güncelleme kaynakları kontrol edilir; yeni sürüm otomatik yüklenir, arayüz kendiliğinden yenilenir ve etkin sürümün değişiklikleri Tamam düğmesiyle kapatılır. Açılış kontrolü varsa önce onay ister.
 - V1.0.129 ve sonrasında güncel sunucu kodu mevcut yerel dinleme bağlantısı korunarak etkinleştirilir. Geçici bağlantı hatalarında otomatik yeniden deneme yapılır. Yükleme yanıtı kaybolursa tekrar kurmak yerine etkin sürüm doğrulanır.
 - Yeni sunucu kodu etkinleşemezse önceki program dosyaları geri alınır. SQLite yedeği ve mevcut kayıtlar korunur; sürüm etiketi yalnız doğrulanmış yeni sürüm yüklendiğinde değişir. Şartlar bölümü güncellendi.
+
+
+## V1.0.130 — 20.12.2026
+- Personel > Birlikte Nöbet Tutamayacak Personeller tablosunda ana personel artık seçildiği sırayla sol sütunda, birlikte nöbet tutamayacağı kişi sağ sütunda gösterilir; personel kimliğine göre ters çevirme kaldırıldı.
+- Önceden ters görünen bir çift, doğru ana personel ve diğer kişi yeniden seçilip kaydedildiğinde mevcut satırda düzeltilir. Düzenle sırasında iki kişi yer değiştirebilir; aynı çift için mükerrer kısıt oluşmaz.
+- Kısıtın iki yönlü uygulanması, yıl/ay seçimi, otomatik nöbet/kıst kuralları, manuel Evet/Hayır ve mevcut nöbet/puantaj kayıtları korunur. Şartlar bölümü güncellendi.

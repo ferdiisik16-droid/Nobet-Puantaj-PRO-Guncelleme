@@ -1,14 +1,14 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.129",
+  "version": "1.0.130",
   "release_date": "2026-12-20",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.129.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.129.zip",
-  "sha256": "a2da10ec20a9535f04b18f53ead733d55b88582018fc54dac2e69c7b903bb37c",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.130.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.130.zip",
+  "sha256": "e23fbfa42a7f4085d672bef3a4d9a4e5bc3d76072ba68dbeef628d1377a248ff",
   "notes": [
-    "Yenile düğmesine basıldığında GitHub ve yerel güncelleme kaynakları kontrol edilir; yeni sürüm otomatik yüklenir, arayüz kendiliğinden yenilenir ve etkin sürümün değişiklikleri Tamam düğmesiyle kapatılır. Açılış kontrolü varsa önce onay ister.",
-    "V1.0.129 ve sonrasında güncel sunucu kodu mevcut yerel dinleme bağlantısı korunarak etkinleştirilir. Geçici bağlantı hatalarında otomatik yeniden deneme yapılır. Yükleme yanıtı kaybolursa tekrar kurmak yerine etkin sürüm doğrulanır.",
-    "Yeni sunucu kodu etkinleşemezse önceki program dosyaları geri alınır. SQLite yedeği ve mevcut kayıtlar korunur; sürüm etiketi yalnız doğrulanmış yeni sürüm yüklendiğinde değişir. Şartlar bölümü güncellendi."
+    "Personel > Birlikte Nöbet Tutamayacak Personeller tablosunda ana personel artık seçildiği sırayla sol sütunda, birlikte nöbet tutamayacağı kişi sağ sütunda gösterilir; personel kimliğine göre ters çevirme kaldırıldı.",
+    "Önceden ters görünen bir çift, doğru ana personel ve diğer kişi yeniden seçilip kaydedildiğinde mevcut satırda düzeltilir. Düzenle sırasında iki kişi yer değiştirebilir; aynı çift için mükerrer kısıt oluşmaz.",
+    "Kısıtın iki yönlü uygulanması, yıl/ay seçimi, otomatik nöbet/kıst kuralları, manuel Evet/Hayır ve mevcut nöbet/puantaj kayıtları korunur. Şartlar bölümü güncellendi."
   ]
 }
