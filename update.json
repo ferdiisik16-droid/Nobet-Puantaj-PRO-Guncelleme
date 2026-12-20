@@ -1,14 +1,14 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.126",
+  "version": "1.0.127",
   "release_date": "2026-12-20",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.126.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.126.zip",
-  "sha256": "8f422725d8214c32b49b58ee5cc5bf7e4033b3eb5a48e682de00ec38a26e2f37",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.127.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.127.zip",
+  "sha256": "53223e9ed43d7f8261bfaf191dedc97636f37142328321c81abe31fc86b481b9",
   "notes": [
-    "Personel ekranının en altına Birlikte Nöbet Tutamayacak Personeller tablosu eklendi. Yıl ve ay seçilebilir; bir personel için aynı anda birden fazla başka personel seçilip kaydedilebilir. Kısıtlar karşılıklıdır, yalnız seçilen ayda uygulanır. Düzenle/Sil ve Güncel dönem düğmeleri vardır.",
-    "Otomatik nöbet, yeniden dağıtma, kıst/devir ve ek nöbet ile otomatik izin planlaması aynı gün eşleştirme kısıtını dikkate alır. Manuel ana, devir ve ek nöbet atamalarında Evet/Hayır onayı istenir. Uygun kişi yoksa otomatik atama boş kalabilir; kural ihlal edilmez.",
-    "Mevcut nöbetler kısıt eklenince kendiliğinden değişmez. Aykırı eşleşmeler Nöbet Uyarıları alanında gösterilir. Excel nöbet aktarımında onay önizlemesinde uyarı verilir. Kısıtlar SQLite ve yedeklerde saklanır, mevcut veriler korunur. Şartlar bölümü güncellendi."
+    "Takvim & Ayarlar > Gün Bazında Düzenleme paneline KAYDET, Yıl, Ay ve Güncel dönem kontrolleri eklendi. Panelin yıl/ay seçimi ana nöbet listesinin yıl ve ayını değiştirmez.",
+    "Seçilen dönemin gün türleri, bayram/tatil türleri ve normal saatleri görüntülenir ve mevcut otomatik kayıt davranışıyla saklanır. KAYDET ayrıca açık kayıt işlemini yapar; Ayı sıfırla yalnız paneldeki seçili aya uygulanır. Arşivlenmiş aylar salt okunur gösterilir.",
+    "Mevcut nöbet, puantaj, izin, personel, birlikte nöbet kısıtları, ajanda ve alarm verileri ile diğer aylar korunur. Şartlar bölümü güncellendi."
   ]
 }
