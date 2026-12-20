@@ -4,7 +4,7 @@ Bu depo yalnızca program dağıtım dosyalarıdır. Personel bilgileri, kurum k
 
 **V1.0.79 ve sonrası:** Programdaki Yenile düğmesi bu depodan anahtarsız güncelleme alır. Bir kez tam kurulum ZIP'ini indirip ayıklayın. KUTUPHANE_KUR.cmd gerekirse çalışma ortamını kurar; BASLAT.cmd programı açar. Mevcut kayıtlar Windows kullanıcı veri klasöründe korunur.
 
-- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.138.zip)
+- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.139.zip)
 - update.json ve LATEST.txt otomatik güncelleme bilgisidir.
 
 ## Sürüm yayınlama kuralı
@@ -263,3 +263,8 @@ Nöbet Listesi ve Puantajda arşiv uyarısı metin uzunluğuna göre genişleyen
 - Nöbet Listesi ve Puantaj Yazdır / PDF çıktısı tek A4 sayfaya sığdırılacak şekilde yeniden düzenlendi. Başlık, tablo, notlar ve tüm imzalar birlikte ölçülerek gerektiğinde yazdırma kopyası orantılı küçültülür.
 - Puantaj yatay, normal nöbet listesi dikey, geniş nöbet listesi yatay A4 düzenini korur. Personel/satır ve not miktarına göre satır yükseklikleri düzenlenir; imza alanındaki gereksiz boşluk azaltıldı.
 - Önceki Aylar arşivinden Yazdır / PDF için aynı tek sayfa yöntemi uygulanır. Ekran, Excel, puantaj ve arşiv verileri değişmez; Şartlar bölümü güncellendi.
+
+### V1.0.139 — Nöbet Listesi ve Puantaj Excel tek sayfa
+- Nöbet Listesi ve Puantaj Excel (.xlsx) çıktılarının A4 yazdırma alanı başlıktan son imzaya kadar tanımlandı; genişlik ve yükseklik 1 sayfa olarak ayarlanır.
+- Puantaj ve geniş nöbet listesi yatay, normal nöbet listesi dikey yazdırılır. Satır, sütun, kenar boşluğu ve imza alanı tek sayfada okunabilirliği artıracak şekilde düzenlendi; uzun notlar gerektiğinde devam satırlarına bölünür.
+- Önceki Aylar arşivinden Excel indirme de aynı ayarları kullanır. Hesaplamalar, kayıtlar, Yazdır/PDF düzeni, diğer Excel raporları ve Şartlar dışındaki ekranlar korunur. Şartlar bölümü güncellendi.
