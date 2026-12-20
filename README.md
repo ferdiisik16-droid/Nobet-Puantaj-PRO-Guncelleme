@@ -4,7 +4,7 @@ Bu depo yalnızca program dağıtım dosyalarıdır. Personel bilgileri, kurum k
 
 **V1.0.79 ve sonrası:** Programdaki Yenile düğmesi bu depodan anahtarsız güncelleme alır. Bir kez tam kurulum ZIP'ini indirip ayıklayın. KUTUPHANE_KUR.cmd gerekirse çalışma ortamını kurar; BASLAT.cmd programı açar. Mevcut kayıtlar Windows kullanıcı veri klasöründe korunur.
 
-- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.148.zip)
+- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.149.zip)
 - update.json ve LATEST.txt otomatik güncelleme bilgisidir.
 
 ## Sürüm yayınlama kuralı
@@ -308,3 +308,7 @@ Nöbet Listesi ve Puantajda arşiv uyarısı metin uzunluğuna göre genişleyen
 ### V1.0.148 — Kayıtlı 31.12.2026 gününü düzelt
 - 31.12.2026 Perşembe gününün önceki sürümden kalan kayıtlı özel 19 saatlik takvim türü, ay arşivlenmiş olsa bile Normal olarak düzeltildi. Nöbet Listesi tarih satırında standart süre 16 saat ve saat aralığı 16.30–08.30 olarak görünür.
 - Önceden 16.30–08.30 / 16 saat olarak elle ayarlanan ve artık varsayılanla aynı olan gereksiz özel süre işareti temizlenir. Manuel puantaj, gerçek özel/kıst/devir/ek çalışma saatleri, personel atamaları, izinler ve diğer tarihler korunur. Önceki Aylar'daki eski arşiv kopyasını yenilemek için Düzenle > KAYDET kullanılabilir; eski arşiv raporları sessizce değiştirilmez. Şartlar bölümü güncellendi.
+
+### V1.0.149 — 21.12.2026
+- Mesai başlangıcı 08.30 olduğundan bütün izin türleri (yıllık izin, mazeret, sağlık raporu, diğer ve özel izinler) 08.30–ertesi gün 08.30 aralığına göre kontrol edilir. Önceki gün başlayıp izin başlangıcında tam 08.30’da biten nöbet artık yanlış izin çakışması uyarısı üretmez. İzin aralığına taşan nöbetler uyarılmaya devam eder. Ay/yıl geçişleri dahil.
+- Nöbet yazılmasın başlangıç günü kuralı, ardışık nöbet ve diğer çalışma kısıtları korunur. Otomatik nöbet, kıst/devir ve otomatik yıllık izin planı ile manuel nöbet kontrolleri aynı izin sınırını kullanır. Mevcut kayıtlar ve puantaj saatleri değiştirilmez. Şartlar ve izin ekranı açıklamaları güncellendi. Nöbet listesinde eski 31 Aralık 19 saat etiketi de kaldırıldı.
