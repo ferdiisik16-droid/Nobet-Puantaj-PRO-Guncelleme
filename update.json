@@ -1,14 +1,14 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.137",
+  "version": "1.0.138",
   "release_date": "2026-12-20",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.137.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.137.zip",
-  "sha256": "f3741e69f25416d74c56681a15786e39a2a9dff165ab8a708089027c6d8f6fc9",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.138.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.138.zip",
+  "sha256": "4088a214bec6df04e8088bd07c87e7257afc50f5053d95a51a0dd3528bb7be5f",
   "notes": [
-    "Puantaj Fark sütununa manuel saat giriş alanı eklendi. Pozitif, negatif ve sıfır değer girilebilir; alan temizlenince fiilî mesai eksi aylık normal mesai olan otomatik hesap geri gelir.",
-    "Manuel fark yalnızca seçili ay ve kişi için saklanır; puantaj farkı, Durum, Gündüz/Gece fazla mesai toplamı ve yazdırma/PDF, Excel, CSV çıktıları güncellenir. Manuel fark ve hesaplanan fark rapor notlarında belirtilir; fiilî mesai, aylık hedef, çalışma istatistikleri ve nöbet kuralları korunur.",
-    "Excel'den açıkça belirtilen Fark değeri önizleme/onay ile alınabilir. Mevcut arşiv ve SQLite verileri korunur, Şartlar bölümü güncellendi."
+    "Nöbet Listesi ve Puantaj Yazdır / PDF çıktısı tek A4 sayfaya sığdırılacak şekilde yeniden düzenlendi. Başlık, tablo, notlar ve tüm imzalar birlikte ölçülerek gerektiğinde yazdırma kopyası orantılı küçültülür.",
+    "Puantaj yatay, normal nöbet listesi dikey, geniş nöbet listesi yatay A4 düzenini korur. Personel/satır ve not miktarına göre satır yükseklikleri düzenlenir; imza alanındaki gereksiz boşluk azaltıldı.",
+    "Önceki Aylar arşivinden Yazdır / PDF için aynı tek sayfa yöntemi uygulanır. Ekran, Excel, puantaj ve arşiv verileri değişmez; Şartlar bölümü güncellendi."
   ]
 }

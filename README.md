@@ -4,7 +4,7 @@ Bu depo yalnızca program dağıtım dosyalarıdır. Personel bilgileri, kurum k
 
 **V1.0.79 ve sonrası:** Programdaki Yenile düğmesi bu depodan anahtarsız güncelleme alır. Bir kez tam kurulum ZIP'ini indirip ayıklayın. KUTUPHANE_KUR.cmd gerekirse çalışma ortamını kurar; BASLAT.cmd programı açar. Mevcut kayıtlar Windows kullanıcı veri klasöründe korunur.
 
-- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.137.zip)
+- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.138.zip)
 - update.json ve LATEST.txt otomatik güncelleme bilgisidir.
 
 ## Sürüm yayınlama kuralı
@@ -258,3 +258,8 @@ Nöbet Listesi ve Puantajda arşiv uyarısı metin uzunluğuna göre genişleyen
 - Puantaj Fark sütununa manuel saat giriş alanı eklendi. Pozitif, negatif ve sıfır değer girilebilir; alan temizlenince fiilî mesai eksi aylık normal mesai olan otomatik hesap geri gelir.
 - Manuel fark yalnızca seçili ay ve kişi için saklanır; puantaj farkı, Durum, Gündüz/Gece fazla mesai toplamı ve yazdırma/PDF, Excel, CSV çıktıları güncellenir. Manuel fark ve hesaplanan fark rapor notlarında belirtilir; fiilî mesai, aylık hedef, çalışma istatistikleri ve nöbet kuralları korunur.
 - Excel'den açıkça belirtilen Fark değeri önizleme/onay ile alınabilir. Mevcut arşiv ve SQLite verileri korunur, Şartlar bölümü güncellendi.
+
+### V1.0.138 — Nöbet Listesi ve Puantaj tek sayfa Yazdır/PDF
+- Nöbet Listesi ve Puantaj Yazdır / PDF çıktısı tek A4 sayfaya sığdırılacak şekilde yeniden düzenlendi. Başlık, tablo, notlar ve tüm imzalar birlikte ölçülerek gerektiğinde yazdırma kopyası orantılı küçültülür.
+- Puantaj yatay, normal nöbet listesi dikey, geniş nöbet listesi yatay A4 düzenini korur. Personel/satır ve not miktarına göre satır yükseklikleri düzenlenir; imza alanındaki gereksiz boşluk azaltıldı.
+- Önceki Aylar arşivinden Yazdır / PDF için aynı tek sayfa yöntemi uygulanır. Ekran, Excel, puantaj ve arşiv verileri değişmez; Şartlar bölümü güncellendi.
