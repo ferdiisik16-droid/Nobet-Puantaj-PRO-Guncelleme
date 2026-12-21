@@ -1,13 +1,13 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.156",
+  "version": "1.0.157",
   "release_date": "2026-12-21",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.156.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.156.zip",
-  "sha256": "2af81f262e8efc57aeba2275f2c42fea6ada9e0b422ed6fa376405f5773c8c91",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.157.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.157.zip",
+  "sha256": "947b78d5184bfe1179a71aa6956d0d576ddc7788817ed98fc7c9c85318b8d140",
   "notes": [
-    "İstatistik tablosunda Hafta Sonu öncesine Hafta İçi (Gün/Saat) eklendi. Pazartesi–Cuma nöbet süreleri gece yarısı sınırında bölünerek benzersiz gün ve fiilî saatler hesaplanır; ay/yıl geçişleri dahil. Hafta içi ve hafta sonu saatleri toplamı fiilî nöbet saatidir. Bayram/tatil sütunları ayrı kalır.",
-    "Hafta İçi verileri sıralama seçeneğinde ve Yazdır/PDF, Excel, CSV raporlarında da gösterilir. Üst menüde İstatistikler adı İstatistik olarak değiştirildi."
+    "İstatistik bölümünde nöbet gün ve saatleri artık fiilî nöbet başlangıç gününe göre hesaplanır. Cuma 16.30–cumartesi 08.30 nöbeti 1 hafta içi günü ve 16 saate, cumartesi 08.30–pazar 08.30 nöbeti 1 hafta sonu günü ve 24 saate yazılır. Nöbet gece yarısında bölünmez; ay/yıl geçişinde tamamı başlangıç dönemine girer.",
+    "Bayram, yılbaşı, diğer resmi tatil ve kıst nöbet istatistiklerinde de başlangıç günü esas alınır; aynı hesaplama Yazdır/PDF, Excel ve CSV raporlarında kullanılır. Puantaj, izin, fazla mesai ve otomatik nöbet oluşturma kuralları değişmez."
   ]
 }
