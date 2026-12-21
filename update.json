@@ -1,12 +1,13 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.163",
+  "version": "1.0.164",
   "release_date": "2026-12-21",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.163.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.163.zip",
-  "sha256": "2ea860072d4f540a7ecfc448fe5b239cf026844ac13bc1e38fd0aecbfc918dd6",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.164.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.164.zip",
+  "sha256": "8e3845154b3999679acb71fcd06a21aae2eca3c645a59bd9b1e7547246170c56",
   "notes": [
-    "Önceki Aylar bölümünde Yıl seçiminin hemen sağına Ay açılır listesi eklendi. Tüm aylar veya Ocak–Aralık arasından tek bir ay seçilebilir. Kurum, Birim, Yıl ve Ay filtreleri birlikte çalışır. İlgili geçmiş aya yönlendirmede yıl ve ay otomatik seçilir. Arşiv kayıtları ve hesaplamalar değişmez."
+    "Program açılışında varsayılan kurum BALIKESİR ATATÜRK ŞEHİR HASTANESİ, birim NÖBETÇİ MEMURLUK olarak seçilir. Standart üst başlık T.C. olarak korunur. Nöbet Listesi, Puantaj, Personel, Takvim & Ayarlar ve İstatistik aynı aktif kurum/birimi gösterir; Önceki Aylar ilk açıldığında aktif kurum ve birimin filtreleri seçili gelir.",
+    "Diğer kurum ve birimler seçilebilir ve kayıtları bağımsız korunur. Varsayılan birim yoksa yeni boş çalışma alanı oluşturulur; mevcut farklı kurum/birimin kayıtları taşınmaz veya silinmez. Özel olarak değiştirilen üst başlıklar korunur."
   ]
 }
