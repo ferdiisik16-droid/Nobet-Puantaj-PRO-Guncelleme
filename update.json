@@ -1,13 +1,14 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.171",
+  "version": "1.0.172",
   "release_date": "2026-12-21",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.171.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.171.zip",
-  "sha256": "1e686946836904ecee4dcb80a3a66f230f47989667f598d0a3b8223dee5ed13b",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.172.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.172.zip",
+  "sha256": "f8799bfacd422f4c3462cb2dbaf1c420dd97d8da6cb8d7bb23e2bbf4c65150ee",
   "notes": [
-    "Nöbet Listesi ve Puantaj Excel çıktılarında imza yerleşimi düzeltildi. İmzalar tablonun gerçek genişliğine göre eşit bölümlerde, ad soyad ve unvan ayrı hizalı satırlarda ortalanır. Uzun metinlerde satır yüksekliği ayrılır. Dikey raporlarda üç, yatay raporlarda dört imzacıya kadar yan yana; fazlası alt sırada gösterilir. Önceki Aylar Excel çıktıları da aynı kuralı kullanır.",
-    "Kıst sütunu gizleme, görünen nöbet tablosu, koyu kenarlıklar, tatil renkleri, notlar ve A4 tek sayfaya sığdırma korunur. Excel içe aktarmada tablonun altındaki imzalar başlıksız nöbet verisi olarak değerlendirilmez; veri satırlarındaki kontroller korunur. Arşiv, imzacı kayıtları ve hesaplamalar değişmez. Şartlar bölümü güncellendi."
+    "Kaydedilmiş ayın nöbet listesi, manuel puantajı, kıst/ek nöbetleri, fazla mesai ve arşiv kopyaları veri katmanında korunur. Değişiklik yalnız seçili ayda Önceki Aylar > Düzenle > KAYDET veya açık silme/kurtarma işlemi ile yapılabilir. Eski sürümden ve eski kayıt revizyonundan gelen kayıt istekleri reddedilir.",
+    "Her içerik değişikliğinden önce önceki tüm kurum/birim verileri tarih-saatli yerel yedeğe alınır. Personel alanı, izin, birlikte nöbet kısıtı, manuel kayıt silinmesi ve birden fazla nöbet ataması değişikliği için ek onay gösterilir. Açılışta mevcut kurum/birim kendiliğinden değiştirilmez. Eski ayların kayıtları açılışta otomatik değiştirilmez.",
+    "Üst bölümde Yedekten Geri Yükle düğmesi: yedekler salt okunur karşılaştırılabilir. Bir dönemin nöbet/puantaj ve arşivi tek başına kurtarılabilir; mevcut personel, izinler, şartlar ve diğer aylar korunur. Boş T.C. No, Kurum Sicil ve Birime Başlama Tarihi alanları eşleşen personellerde ayrı bir onayla doldurulabilir. Gerçek bilgisayar verileri otomatik geri yüklenmez."
   ]
 }
