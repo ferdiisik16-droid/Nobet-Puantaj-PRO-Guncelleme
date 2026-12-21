@@ -1,12 +1,13 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.167",
+  "version": "1.0.168",
   "release_date": "2026-12-21",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.167.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.167.zip",
-  "sha256": "59fa75f1c318fa5362e88fc372fe7ccb853f98e7de7dda3bf87c31e559159d2b",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.168.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.168.zip",
+  "sha256": "1edd8397e47ea87aa9a0bc357735fe06ae0470e32326a41db59ae8342a14162c",
   "notes": [
-    "Karşılanamayan Nöbet Tercihleri bölümündeki tarih açıklamasında 'karşılanmadı' ifadesi 'karşılanamadı' olarak düzeltildi. Hesaplama ve diğer kontroller değişmedi."
+    "Nöbet Listesi, Puantaj, Personel, Takvim & Ayarlar, İstatistik, Önceki Aylar ve Şartlar ekranlarında Kurum / Birim seç düğmesinin hemen sağına BUL eklendi. Kurum ve birim, yıl/ay veya istatistik tarih aralığı seçimleri artık BUL ile uygulanır. Seçilen kuruma bağlı birimler listelenir; seçim beklerken açık kayıt değişmez.",
+    "Önceki Aylar bölümünde Kurum, Birim, Yıl ve Ay filtreleri BUL ile uygulanır. Kurum / Birim seç düğmesi korunur. Ana Nöbet Listesi veya Puantaj ekranında BUL ile kayıtlı arşiv dönemi seçildiğinde ilgili arşiv kopyası salt okunur açılır; düzenleme, silme ve KAYDET kuralları korunur. Üst Başlık değişiklikleri de BUL ile seçilen çalışma alanına uygulanır. Arşivlenmiş eski raporlar değişmez. Şartlar güncellendi."
   ]
 }
