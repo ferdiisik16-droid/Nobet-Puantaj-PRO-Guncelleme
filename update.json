@@ -1,13 +1,12 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.149",
+  "version": "1.0.150",
   "release_date": "2026-12-21",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.149.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.149.zip",
-  "sha256": "c362e4c47e7bdf379051bd92eb1174497f459da96211bff0dd9914007a423cc9",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.150.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.150.zip",
+  "sha256": "88aa664cc3f45c1571439616851b61a8af2ace84f009a0b5beea0e34fc094250",
   "notes": [
-    "Mesai başlangıcı 08.30 olduğundan bütün izin türleri (yıllık izin, mazeret, sağlık raporu, diğer ve özel izinler) 08.30–ertesi gün 08.30 aralığına göre kontrol edilir. Önceki gün başlayıp izin başlangıcında tam 08.30’da biten nöbet artık yanlış izin çakışması uyarısı üretmez. İzin aralığına taşan nöbetler uyarılmaya devam eder. Ay/yıl geçişleri dahil.",
-    "Nöbet yazılmasın başlangıç günü kuralı, ardışık nöbet ve diğer çalışma kısıtları korunur. Otomatik nöbet, kıst/devir ve otomatik yıllık izin planı ile manuel nöbet kontrolleri aynı izin sınırını kullanır. Mevcut kayıtlar ve puantaj saatleri değiştirilmez. Şartlar ve izin ekranı açıklamaları güncellendi. Nöbet listesinde eski 31 Aralık 19 saat etiketi de kaldırıldı."
+    "Puantaj Yazdır/PDF çıktısında İzin & Notlar bölümündeki aylık mesaiden düşülen saat açıklamaları kaldırıldı. İzin tarihleri, gün sayıları, izin türleri ve manuel notlar korunur. Mesai hesaplamaları değişmez."
   ]
 }
