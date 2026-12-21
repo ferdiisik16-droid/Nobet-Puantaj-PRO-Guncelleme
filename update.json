@@ -1,14 +1,14 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.172",
+  "version": "1.0.173",
   "release_date": "2026-12-21",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.172.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.172.zip",
-  "sha256": "f8799bfacd422f4c3462cb2dbaf1c420dd97d8da6cb8d7bb23e2bbf4c65150ee",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.173.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.173.zip",
+  "sha256": "3ec25cdc1a19b3b7f31538970a80f43f681c5217b6523d4cff368846e66c6bf9",
   "notes": [
-    "Kaydedilmiş ayın nöbet listesi, manuel puantajı, kıst/ek nöbetleri, fazla mesai ve arşiv kopyaları veri katmanında korunur. Değişiklik yalnız seçili ayda Önceki Aylar > Düzenle > KAYDET veya açık silme/kurtarma işlemi ile yapılabilir. Eski sürümden ve eski kayıt revizyonundan gelen kayıt istekleri reddedilir.",
-    "Her içerik değişikliğinden önce önceki tüm kurum/birim verileri tarih-saatli yerel yedeğe alınır. Personel alanı, izin, birlikte nöbet kısıtı, manuel kayıt silinmesi ve birden fazla nöbet ataması değişikliği için ek onay gösterilir. Açılışta mevcut kurum/birim kendiliğinden değiştirilmez. Eski ayların kayıtları açılışta otomatik değiştirilmez.",
-    "Üst bölümde Yedekten Geri Yükle düğmesi: yedekler salt okunur karşılaştırılabilir. Bir dönemin nöbet/puantaj ve arşivi tek başına kurtarılabilir; mevcut personel, izinler, şartlar ve diğer aylar korunur. Boş T.C. No, Kurum Sicil ve Birime Başlama Tarihi alanları eşleşen personellerde ayrı bir onayla doldurulabilir. Gerçek bilgisayar verileri otomatik geri yüklenmez."
+    "Yedekten Geri Yükle bölümünde İmzalı Nöbet Listesini Geri Getir özelliği eklendi. Yerel kurtarma JSON dosyasındaki kurum/birim, yıl/ay, tüm tarihler ve iki nöbetçi adı kontrol edilir; mevcut personelle tam eşleşme zorunludur. Aynı sıra korunur, otomatik nöbet dağıtımı yapılmaz. Başka aylar, birimler, personeller, izinler ve şartlar korunur.",
+    "Kurtarma öncesinde bütün nöbetler, şart uyarıları ve hesaplanan puantaj özeti gösterilir. Açık onayla seçili ayın önceki kıst/ek nöbetleri kaldırılır; manuel saat, puantaj farkı ve fazla mesai ayarları temizlenerek otomatik hesaplanabilir veya istenirse mevcut manuel kayıtlar korunur. Dosyadaki gün türleri yalnız seçili aya uygulanır. Nöbet ve puantaj arşivi aynı kayıt işleminde kaydedilir.",
+    "Her açık arşiv KAYDET işlemi, mevcut koruma ve önceki kayıt yedeğine ilave olarak ArsivKaydi_YIL-AY_TARIH-SAAT.json adıyla ayrı, tarihli tam kayıt yedeği oluşturur. Ayrı arşiv yedeği oluşturulamıyorsa kalıcı kayıt durdurulur. Eski yedekler otomatik silinmez. Program paketine hiçbir kullanıcı nöbet listesi veya kişisel veri eklenmemiştir."
   ]
 }
