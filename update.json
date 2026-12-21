@@ -1,13 +1,13 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.159",
+  "version": "1.0.160",
   "release_date": "2026-12-21",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.159.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.159.zip",
-  "sha256": "ddc14bbb49713fc7ec24f76ab366cdd784bc7949775519dc28ed35f04c40a889",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.160.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.160.zip",
+  "sha256": "cf026c006023ae95e11d3b5fbbd01d2f5c75a5e6d63497f968bd999c1d9320d6",
   "notes": [
-    "İstatistik ekranında 1580 piksel genişlik sınırı kaldırıldı. Tablo, filtreler ve özet kartları yanlardaki boşlukları kullanarak pencerenin kullanılabilir genişliğine yayılır; TAT simgesi için sağ alan korunur. Geniş ekranda son sütunlar yatay kaydırma ihtiyacı azaltılarak görünür; dar pencerelerde tablo kaydırılabilir kalır.",
-    "Yazdır/PDF, Excel, CSV, diğer ekranların boyutu ve istatistik hesaplamaları değişmedi."
+    "Personel bölümünde Personel Yönetimi ekranının genişlik sınırı kaldırıldı. Tablo sol ve sağ boşlukları kullanır; sıra numarası, sütun ekleme, ad soyad, birime başlama tarihi, renk ve işlem sütunları geniş pencere üzerinde birlikte görünür olacak şekilde alan artırıldı. Mezuniyet ve Ünvan kutularına okunabilir asgari genişlik ve uzun değerler için ipucu eklendi; uzun sütun başlıkları gerektiğinde alt satıra iner. Dar pencerelerde ve çok sayıda özel sütun eklendiğinde kaydırma kullanılabilir.",
+    "İstatistik ekranının geniş düzeni, TAT simgesinin sağ alanı, personel sıralaması, kaydetme, dengeleme kuralları, PDF/Excel çıktıları ve diğer ekranlar korunur."
   ]
 }
