@@ -1,14 +1,12 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.162",
+  "version": "1.0.163",
   "release_date": "2026-12-21",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.162.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.162.zip",
-  "sha256": "a836f1dc43284690b0fef4955feb341bde76e59059e0bfffcafab946485a83a5",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.163.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.163.zip",
+  "sha256": "2ea860072d4f540a7ecfc448fe5b239cf026844ac13bc1e38fd0aecbfc918dd6",
   "notes": [
-    "Önceki Aylar bölümüne Kurum ve Birim sütunları ile birbirine bağlı Kurum, Birim ve Yıl açılır filtreleri eklendi. Tüm kurumları/birimleri veya seçilen kurum ve birimin kayıtlarını görüntüleyebilirsiniz. Görüntüle, Düzenle ve Sil işlemleri doğru birimin ilgili ayına uygulanır.",
-    "İstatistik bölümünde Kurum ve Birim alanları açılır listeye dönüştürüldü. Kurum seçilince o kuruma bağlı birimler listelenir; birim seçildiğinde yalnız o birimin personeli, nöbet ve puantaj verileri, fazla mesai istatistikleri ile PDF/Excel/CSV çıktıları kullanılır. Tarih aralığı ve mevcut hesaplama kuralları korunur.",
-    "Kurum / Birim seç düğmesiyle yeni kurum/birim oluşturulabilir veya kayıtlı olan açılabilir. Her birim için personel, nöbet, puantaj, izin, ayarlar ve arşiv ayrı tutulur; aynı yıl/ay başka birimle çakışmaz. Yeni birim boş başlar. Ajanda ve alarmlar genel kalır. Eski arşivler okunabilen özgün rapor başlıklarına göre ayrılır; başlığı bilinmeyen kayıtlar mevcut birimde korunur. Şartlar bölümü güncellendi."
+    "Önceki Aylar bölümünde Yıl seçiminin hemen sağına Ay açılır listesi eklendi. Tüm aylar veya Ocak–Aralık arasından tek bir ay seçilebilir. Kurum, Birim, Yıl ve Ay filtreleri birlikte çalışır. İlgili geçmiş aya yönlendirmede yıl ve ay otomatik seçilir. Arşiv kayıtları ve hesaplamalar değişmez."
   ]
 }
