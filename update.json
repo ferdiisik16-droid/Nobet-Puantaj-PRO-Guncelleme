@@ -1,12 +1,12 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.184",
+  "version": "1.0.185",
   "release_date": "2026-12-21",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.184.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.184.zip",
-  "sha256": "c410f83a9b89921849bb4cf534abef04fd4c9d0e1dc1a2df2676c1b37440385e",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.185.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.185.zip",
+  "sha256": "16d77622c20f8eafad9683f74ad7e279ee1aaf52615e39d76c455fd8edcfa067",
   "notes": [
-    "Puantaj PDF ve Excel çıktılarında Fiilî Mesai, Aylık Mesai ve Fark normal yazı ağırlığında. İzin & Notlar başlığı biraz daha büyük ve beyaz zeminde. Günlük saatler, gün numaraları ve iki mesai toplamının sayıları büyütüldü; Fazla Mesai sütunları değişmedi."
+    "Puantaj ekranında otomatik hesapla aynı olan manuel Fark, günlük saat ve Gündüz/Gece girişleri turuncu renkle işaretlenmez. Yalnız farklı değerler vurgulanır; kayıtlar ve hesaplamalar korunur."
   ]
 }
