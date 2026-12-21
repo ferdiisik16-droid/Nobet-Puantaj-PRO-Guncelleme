@@ -1,12 +1,12 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.178",
+  "version": "1.0.179",
   "release_date": "2026-12-21",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.178.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.178.zip",
-  "sha256": "1a6183a9cf67c1b4da06051942c815ef5a866cb256cc867b4acf38e9db82f595",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.179.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.179.zip",
+  "sha256": "c40cb4dceb80692e781e414cc47ce354a103bc06e92fe4fa6118049cdbca073d",
   "notes": [
-    "Kaydedilmemiş değişiklikler uyarısına İptal düğmesi eklendi. İptal (veya Esc) yalnızca uyarıyı kapatır; aynı sayfa ve kaydedilmemiş düzenlemeler korunur. Evet kaydeder, Hayır değişiklikleri geri alır."
+    "Otomatik Kıst Nöbet Oluştur, kapasite yetersizse artık kendiliğinden yıllık izin önerisine geçmez. Yıllık izin planlama ayrı bir kullanıcı isteği ve gerçek izin tarihlerinin açık onayını gerektirir. Bu güncelleme mevcut notları, izinleri ve nöbet kayıtlarını değiştirmez."
   ]
 }
