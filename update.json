@@ -1,12 +1,12 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.153",
+  "version": "1.0.154",
   "release_date": "2026-12-21",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.153.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.153.zip",
-  "sha256": "353d4bb27d5d630d0ef36c5638d1b3319740dd8a844b1bc03260cec7074f28a8",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.154.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.154.zip",
+  "sha256": "e177238b79640231bfb4d9da5eb4bbc1d953bd4668370b5e592568e087c80d98",
   "notes": [
-    "Personel Yönetimi tablosunda Ad Soyad kutuları en az 200 piksele genişletildi. Sütun, en uzun personel adına göre otomatik genişler; düzenleme sırasında da isim okunabilir kalır. Diğer sütunlar ve yatay kaydırma korunur."
+    "Birlikte Nöbet Tutmak İstemeyen Personeller tablosundaki Kısıt Dönemi sütun başlığı İstenmeyen Dönem olarak değiştirildi. Dönem kapsamı ve nöbet planlama kuralları korunur."
   ]
 }
