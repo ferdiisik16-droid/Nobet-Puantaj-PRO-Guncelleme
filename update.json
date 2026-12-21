@@ -1,12 +1,12 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.177",
+  "version": "1.0.178",
   "release_date": "2026-12-21",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.177.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.177.zip",
-  "sha256": "97df6d54b89d61a535b1d4175dd602c7c3bf89e6a088a5fd00960e824c4baf7d",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.178.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.178.zip",
+  "sha256": "1a6183a9cf67c1b4da06051942c815ef5a866cb256cc867b4acf38e9db82f595",
   "notes": [
-    "Puantaj ekranındaki dış aktarım düğmesinin adı Dış Puantaj Ekle, Nöbet Listesi ekranındaki karşılığının adı Dış Nöbet Listesi Ekle oldu. Sekme adları, Excel aktarımı ve düğmelerin işleyişi değişmedi."
+    "Kaydedilmemiş değişiklikler uyarısına İptal düğmesi eklendi. İptal (veya Esc) yalnızca uyarıyı kapatır; aynı sayfa ve kaydedilmemiş düzenlemeler korunur. Evet kaydeder, Hayır değişiklikleri geri alır."
   ]
 }
