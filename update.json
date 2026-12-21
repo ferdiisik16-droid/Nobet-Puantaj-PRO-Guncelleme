@@ -1,12 +1,13 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.154",
+  "version": "1.0.155",
   "release_date": "2026-12-21",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.154.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.154.zip",
-  "sha256": "e177238b79640231bfb4d9da5eb4bbc1d953bd4668370b5e592568e087c80d98",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.155.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.155.zip",
+  "sha256": "198eb49f959f0c876b6f5577bab20490f9f6a9928b94a1e429649898253f6ac2",
   "notes": [
-    "Birlikte Nöbet Tutmak İstemeyen Personeller tablosundaki Kısıt Dönemi sütun başlığı İstenmeyen Dönem olarak değiştirildi. Dönem kapsamı ve nöbet planlama kuralları korunur."
+    "Nöbet Listesinde manuel ardışık nöbet veya kesintisiz 24 saati aşan çalışma girildiğinde kişi, tarih ve saat bilgili Evet/Hayır onayı gösterilir. Evet ile manuel istisna eklenir, Hayır ile eski kayıt korunur. Nöbet Uyarıları bölümünde ardışık nöbet ve kesintisiz çalışma saati gösterilir.",
+    "Otomatik nöbet ve otomatik kıst nöbet oluşturma kurallarındaki ardışık gün yasağı aynen korunur. Gerçek nöbet saat çakışması, aynı gün çift nöbet ve mevcut fazla mesai kontrolleri değişmez; Önceki Aylar düzenleme modunda da manuel onay geçerlidir."
   ]
 }
