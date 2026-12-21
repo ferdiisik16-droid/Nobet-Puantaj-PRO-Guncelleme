@@ -1,13 +1,12 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.151",
+  "version": "1.0.152",
   "release_date": "2026-12-21",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.151.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.151.zip",
-  "sha256": "45a053bfbf44b56e3a0fd4098fa6b371fcfd3ac86fd48db035d4675ae834b487",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.152.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.152.zip",
+  "sha256": "f17241afca5733e2a63a401dd60840bad538abdf194ba04773676bc4343eb562",
   "notes": [
-    "Nöbet Listesi ve Puantaj Yazdır/PDF çıktılarının altındaki imza ad soyadları 11 pikselden 12 piksele büyütüldü. Unvanlar ve imza boşluğu korunur.",
-    "Puantaj tablosundaki personel ad soyadları 9 pikselden 10 piksele, Nöbet Listesi tablosundaki personel adları 10 pikselden 11 piksele büyütüldü. Diğer tablo değerleri, T.C. numarası, ekran ve Excel görünümü korunur. Önceki Aylar raporlarının yazdırma kopyalarına da uygulanır."
+    "Nöbet Listesi Yazdır/PDF tablosunun dört dış kenarı Puantaj tablosuyla aynı 2 piksel koyu çerçeveye getirildi. NOT satırı da çerçeveye dahildir; iç çizgiler, yazılar ve sayfa düzeni korunur. Önceki Aylar raporlarına da uygulanır."
   ]
 }
