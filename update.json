@@ -1,12 +1,12 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.180",
+  "version": "1.0.181",
   "release_date": "2026-12-21",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.180.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.180.zip",
-  "sha256": "1d98de7cee426fec7e78706845e73b7e1a5488ef0d2c3ad8ee90cd60badab54b",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.181.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.181.zip",
+  "sha256": "9d18658e770134786fde7cd7a8ad08690473fd01a2be2c1b1ee538a219c74865",
   "notes": [
-    "Personel ekranında aylık mesaiden düşülmeyen izin günleri ve nedenleri renkli gösterilir. İzin kayıtları, mesai saatleri ve hesaplama kuralları değişmez."
+    "Personel ekranındaki Aylık Mesaiden Düşülsün sütununda Hayır satırları, gerekçeleri korunarak normal yazı rengiyle gösterilir."
   ]
 }
