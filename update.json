@@ -1,14 +1,14 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.173",
+  "version": "1.0.174",
   "release_date": "2026-12-21",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.173.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.173.zip",
-  "sha256": "3ec25cdc1a19b3b7f31538970a80f43f681c5217b6523d4cff368846e66c6bf9",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.174.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.174.zip",
+  "sha256": "df64c4df3f1bf99d41af6b32954fdd6178488dd2209d160431dd0009e32f1b2c",
   "notes": [
-    "Yedekten Geri Yükle bölümünde İmzalı Nöbet Listesini Geri Getir özelliği eklendi. Yerel kurtarma JSON dosyasındaki kurum/birim, yıl/ay, tüm tarihler ve iki nöbetçi adı kontrol edilir; mevcut personelle tam eşleşme zorunludur. Aynı sıra korunur, otomatik nöbet dağıtımı yapılmaz. Başka aylar, birimler, personeller, izinler ve şartlar korunur.",
-    "Kurtarma öncesinde bütün nöbetler, şart uyarıları ve hesaplanan puantaj özeti gösterilir. Açık onayla seçili ayın önceki kıst/ek nöbetleri kaldırılır; manuel saat, puantaj farkı ve fazla mesai ayarları temizlenerek otomatik hesaplanabilir veya istenirse mevcut manuel kayıtlar korunur. Dosyadaki gün türleri yalnız seçili aya uygulanır. Nöbet ve puantaj arşivi aynı kayıt işleminde kaydedilir.",
-    "Her açık arşiv KAYDET işlemi, mevcut koruma ve önceki kayıt yedeğine ilave olarak ArsivKaydi_YIL-AY_TARIH-SAAT.json adıyla ayrı, tarihli tam kayıt yedeği oluşturur. Ayrı arşiv yedeği oluşturulamıyorsa kalıcı kayıt durdurulur. Eski yedekler otomatik silinmez. Program paketine hiçbir kullanıcı nöbet listesi veya kişisel veri eklenmemiştir."
+    "Nöbet Listesi ve Puantaj ekranlarına Nöbet Listesi Ekle düğmesi eklendi. Açılır pencereden nöbet listesi veya puantaj seçilebilir; Excel, PDF, DOCX, TXT, CSV, TSV, JSON, Python sabit tablo ve resim dosyaları yerel olarak okunur. JPEG/JPG, PNG, BMP, TIFF, HEIC/HEIF ve WebP için OCR desteği; XLS ve eski DOC için uygun okuyucu gerekir.",
+    "Okunan kaynak tablo düzenlenebilir; önizleme ile tarihler, iki nöbetçi sütunu, personel isimleri ve puantaj saatleri kontrol edilir. Türkçe karakterleri eksik okunmuş isimler mevcut personelle tekil eşleştirilerek gösterilir; bilinmeyen/mükerrer eşleşme engellenir. Python kodu çalıştırılmaz. Boş hücreler ve diğer ay/birim kayıtları korunur.",
+    "Kesinleşmiş tam ay seçeneği mevcut şart çakışmalarını göstererek imzalı listeyi birebir aktarır; yalnız eksiksiz iki tam nöbetçi sütunu için geçerlidir. Önizleme sonrası açık onay, revizyon kontrolü, eski kayıt yedeği ve KAYDET ile arşiv koruması devam eder. Okuma işlemleri arka planda çalışır. Dosya okuma desteği eksikse kullanıcı onayıyla KUTUPHANE_KUR.cmd açılabilir. OCR doğrulandığında kaydedilmelidir."
   ]
 }
