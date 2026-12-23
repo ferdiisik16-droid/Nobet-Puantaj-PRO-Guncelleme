@@ -4,7 +4,7 @@ Bu depo yalnızca program dağıtım dosyalarıdır. Personel bilgileri, kurum k
 
 **V1.0.79 ve sonrası:** Programdaki Yenile düğmesi bu depodan anahtarsız güncelleme alır. Bir kez tam kurulum ZIP'ini indirip ayıklayın. KUTUPHANE_KUR.cmd gerekirse çalışma ortamını kurar; BASLAT.cmd programı açar. Mevcut kayıtlar Windows kullanıcı veri klasöründe korunur.
 
-- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.187.zip)
+- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.188.zip)
 - update.json ve LATEST.txt otomatik güncelleme bilgisidir.
 
 ## Sürüm yayınlama kuralı
@@ -315,3 +315,6 @@ Nöbet Listesi ve Puantajda arşiv uyarısı metin uzunluğuna göre genişleyen
 
 ### V1.0.187 — Haftanın günlerine göre birlikte nöbet kuralları
 - Günler alanı her iki personel eşleşme tablosunda Tüm Günler veya haftanın birden fazla günü olarak seçilebilir. Haftanın günü nöbet listesi tarihine göre uygulanır. Önceki kayıtlar tüm günler geçerlidir; mevcut atamalar değişmez.
+
+### V1.0.188 — Sabit Ad Soyad sütunları
+- Otomatik Nöbet Oluştur, Otomatik Kıst Nöbet Oluştur ve Yeniden dağıt her personeli ay boyunca aynı ana sütunda tutar. Kıst/devir aynı sütundadır. Mevcut kayıtlar kendiliğinden değişmez; koşullar sağlanamazsa eksik süre veya çakışma bildirilir.

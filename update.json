@@ -1,12 +1,12 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.187",
-  "release_date": "2026-12-23",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.187.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.187.zip",
-  "sha256": "a603e7aad8a6ebe69b742212d58a8be024688a1255d5d99445439d56e9b31b50",
+  "version": "1.0.188",
+  "release_date": "2026-12-24",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.188.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.188.zip",
+  "sha256": "a5376931046d5a4b4d157fee2905a449733966dd7ee6cd597b52097a1b159bf5",
   "notes": [
-    "Personel bölümünde birlikte nöbet tutmak isteyen ve istemeyenler tablolarına Günler açılır listesi eklendi. Tüm Günler veya haftanın birden fazla günü seçilebilir. Gün seçimi manuel ve otomatik nöbet kontrollerinde uygulanır. Eski kurallar tüm günler geçerlidir; mevcut nöbetler ve kişisel kayıtlar değişmez."
+    "Otomatik Nöbet Oluştur, Otomatik Kıst Nöbet Oluştur ve Yeniden dağıt işlemlerinde her personel aynı ay boyunca ilk atandığı Ad Soyad sütununda kalır. Kıst/devir aynı sütunda uygulanır. Mevcut kayıtlar kendiliğinden değiştirilmez; tüm koşullar karşılanamıyorsa eksik süre veya çakışma bildirilir."
   ]
 }
