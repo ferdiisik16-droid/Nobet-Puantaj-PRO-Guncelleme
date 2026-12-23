@@ -1,12 +1,13 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.190",
+  "version": "1.0.191",
   "release_date": "2026-12-24",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.190.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.190.zip",
-  "sha256": "570f68245178d6db97da669c4c5c2f60d799f879db48916d7c061e6ef24ef0c3",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.191.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.191.zip",
+  "sha256": "dd6204dd750cb5bcb641bc7a5b7da008711679fa84672cb535680389f96b76b7",
   "notes": [
-    "Aşamalı nöbet çözüm önerilerinden Ad Soyad sütun esnekliği seçeneği kaldırıldı. Otomatik nöbet, kıst nöbet ve yeniden dağıtma işlemlerinde sabit sütun kuralı her denemede korunur. Diğer çözüm seçeneklerinin sırası, açık onaylar ve son kayıt onayı değişmedi; mevcut kayıtlar aynen korunur."
+    "Puantaj Excel yazdırma/baskı önizlemesi iyileştirildi: sayfayı gereksiz küçülten sütun genişlikleri düzeltildi, Ad Soyad, mesai sayıları ve notlar daha okunaklı, Fiilî/Aylık Mesai başlıkları iki satır, imzalar sayfanın altına dengeli yerleşir. A4 tek yatay sayfa korunur.",
+    "Nöbet Listesi Excel: siyah ve tutarlı tablo kenarlıkları, standart iki personel sütununda gereksiz hücre bölmelerinin kaldırılması ve eşit imza alanları. Kıst/ek nöbet biçimleri, tek A4 sayfa ve eski arşivler korunur. Programın Yazdır/PDF düzeni ve kayıtları değişmez."
   ]
 }
