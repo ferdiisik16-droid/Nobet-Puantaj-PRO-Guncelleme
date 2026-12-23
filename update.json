@@ -1,12 +1,13 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.188",
+  "version": "1.0.189",
   "release_date": "2026-12-24",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.188.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.188.zip",
-  "sha256": "a5376931046d5a4b4d157fee2905a449733966dd7ee6cd597b52097a1b159bf5",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.189.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.189.zip",
+  "sha256": "540a84664fc6faf060d7ee0f95ab740ed5540e9573403e691413ca08b06f9660",
   "notes": [
-    "Otomatik Nöbet Oluştur, Otomatik Kıst Nöbet Oluştur ve Yeniden dağıt işlemlerinde her personel aynı ay boyunca ilk atandığı Ad Soyad sütununda kalır. Kıst/devir aynı sütunda uygulanır. Mevcut kayıtlar kendiliğinden değiştirilmez; tüm koşullar karşılanamıyorsa eksik süre veya çakışma bildirilir."
+    "Otomatik Nöbet Oluştur, Otomatik Kıst Nöbet Oluştur ve Yeniden dağıt uygun plan bulamazsa sırayla aylık mesaiden düşülmeyen izinler, özellikle istenen günler, birlikte nöbet tutmak isteyenler, diğer çözüm yolları (kıst/devir, sütun esnekliği, açık onayla ek nöbet) ve en son birlikte nöbet tutmak istemeyenler için tek tek seçenek gösterir.",
+    "Evet yalnız deneme, Hayır geç, İptal tüm denemeleri durdurur. Uygun plan bulununca ayrıntılı son Kaydet onayı istenir. Gerçek izinler dışında mesai düşümü oluşturulmaz; tercihler ve eşleşme kayıtları silinmez."
   ]
 }
