@@ -1,12 +1,12 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.192",
+  "version": "1.0.193",
   "release_date": "2026-12-24",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.192.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.192.zip",
-  "sha256": "db6ddcfce133fe2fa94559809c1897f7ddbdb252151c88cd96d970fa7e9e3814",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.193.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.193.zip",
+  "sha256": "6eab03628e72e81d3ec2ad8c79b0a3af3be2206c4e06c69e35a5cbce3a936563",
   "notes": [
-    "Önceki Aylar > Puantaj > Görüntüle ekranında tablonun dört kenarı, özellikle eksik görünen üst ve sol dış çizgiler, koyu ve kesintisiz gösterilecek şekilde düzeltildi. Arşiv verileri ve raporun Excel/Yazdır-PDF çıktıları değişmez."
+    "Önceki Aylar > Nöbet Listesi > Görüntüle ekranında tablonun dört kenarı, özellikle eksik görünen üst ve sol çizgiler, koyu ve kesintisiz gösterilecek şekilde düzeltildi. Önceki Puantaj düzeltmesi korunur. Arşiv verileri ve Excel/Yazdır-PDF çıktıları değişmez."
   ]
 }
