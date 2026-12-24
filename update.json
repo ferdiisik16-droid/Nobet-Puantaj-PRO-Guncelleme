@@ -1,12 +1,12 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.194",
+  "version": "1.0.195",
   "release_date": "2026-12-24",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.194.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.194.zip",
-  "sha256": "485d8d6f0d36c82b13aa0bdb1fff36346d8bc11e11687bb971a00ac33e283f31",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.195.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.195.zip",
+  "sha256": "d116d2443bf5068c2a26eac996bf6c0a9e5d970c6e04bccfa22ff139fe873655",
   "notes": [
-    "Önceki Aylar > Nöbet Listesi > Görüntüle ekranında her iki ana Kıst Süre sütunu tamamen boşsa ikisi de gizlenir. Ayın herhangi bir gününde kıst/devir süresi varsa iki sütun korunur; Ek Nöbetçi/Çalışma Saati sütunları ve notlar değişmez. Arşiv verileri ile Excel/Yazdır-PDF çıktıları korunur."
+    "Nöbet Listesi ve Puantaj Excel indirme dosya adları rapor başlığıyla aynı, Türkçe büyük harfli ay/yıl düzeninde oluşturulur: OCAK 2027 NÖBET LİSTESİ.xlsx, ARALIK 2026 NÖBET PUANTAJI.xlsx. Güncel ve arşiv raporları için geçerlidir; Excel içeriği, PDF ve kayıtlar değişmez."
   ]
 }
