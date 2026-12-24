@@ -4,7 +4,7 @@ Bu depo yalnızca program dağıtım dosyalarıdır. Personel bilgileri, kurum k
 
 **V1.0.79 ve sonrası:** Programdaki Yenile düğmesi bu depodan anahtarsız güncelleme alır. Bir kez tam kurulum ZIP'ini indirip ayıklayın. KUTUPHANE_KUR.cmd gerekirse çalışma ortamını kurar; BASLAT.cmd programı açar. Mevcut kayıtlar Windows kullanıcı veri klasöründe korunur.
 
-- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.195.zip)
+- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.196.zip)
 - update.json ve LATEST.txt otomatik güncelleme bilgisidir.
 
 ## Sürüm yayınlama kuralı
@@ -339,3 +339,6 @@ Nöbet Listesi ve Puantajda arşiv uyarısı metin uzunluğuna göre genişleyen
 
 ### V1.0.195 — Excel dosya adları
 - Güncel ve arşiv Nöbet Listesi/Puantaj Excel indirmeleri rapor başlığıyla aynı adlandırılır: OCAK 2027 NÖBET LİSTESİ.xlsx ve ARALIK 2026 NÖBET PUANTAJI.xlsx. İçerik, PDF ve kayıtlar değişmez.
+
+### V1.0.196 — Arşiv Nöbet Listesi ekranı ortalandı
+- Görüntüle ekranında standart nöbet listesi daraltılıp ortalandı. Kıst/ek nöbetli raporlar ihtiyaca göre daha geniş gösterilir. Arşiv, Excel ve PDF çıktıları değişmez.
