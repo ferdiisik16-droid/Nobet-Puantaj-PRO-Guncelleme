@@ -1,12 +1,12 @@
 {
   "app_name": "Nöbet & Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.210",
+  "version": "1.0.211",
   "release_date": "2026-12-28",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.210.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.210.zip",
-  "sha256": "1825c5f38a70c92ae3c68806a08a9031687ba7dcf031420982b284b542d34e45",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.211.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.211.zip",
+  "sha256": "8b020cbd2f50c4345310f2730016c182f2dc8bb331985587adecdf4160ded81a",
   "notes": [
-    "Mesai Sınırı Uyarısı kutusuna mevcut Ad Soyad sütunlarındaki ile aynı ! bilgilendirme simgesi eklendi. Açılan pencerede seçili dönem, uyarı alan personellerin adları, fiilî/aylık mesai, fark ve her uyarının saatli açıklaması gösterilir. Uyarı yoksa bilgi verilir. Mevcut uyarı kuralları, hesaplamalar ve kayıtlar korunur."
+    "Otomatik Nöbet Oluştur, Otomatik Kıst Nöbet Oluştur ve Yeniden Dağıt işlemlerinde gerekli olduğunda fazla mesai istemeyen personel tek tek sorulur. Evet yalnız ilgili ayın denemesine izin verir; kesin saatler son Kaydet onayında gösterilir. Dış Nöbet Listesi Ekle normal ve kesinleşmiş aktarımda ilgili kişiler için ayrı onay ister; ret aktarımı durdurur. 130 saat ve daha düşük kişisel/genel sınırlar, mevcut tercihler ve diğer aylar korunur."
   ]
 }

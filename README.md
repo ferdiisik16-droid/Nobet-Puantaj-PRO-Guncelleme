@@ -381,3 +381,6 @@ Nöbet Listesi ve Puantajda arşiv uyarısı metin uzunluğuna göre genişleyen
 
 ## V1.0.210
 - Mesai Sınırı Uyarısı kutusuna mevcut ! simgesiyle aynı bilgi düğmesi eklendi; personel bazlı saatli açıklamalar, mevcut uyarı kurallarını değiştirmeden gösterilir.
+
+## V1.0.211
+- Üç otomatik nöbet işleminde gerektiğinde fazla mesai istemeyen personel bazında geçici onay; dış nöbet listesi aktarımında ayrı kişi onayı. 130 saat ve daha düşük kişisel/genel sınırlar, mevcut tercihler ve diğer aylar korunur.
