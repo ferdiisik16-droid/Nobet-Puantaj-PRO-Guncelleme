@@ -1,10 +1,10 @@
-# Nöbet ve Puantaj PRO — açık güncelleme kanalı
+# Nöbet & Puantaj PRO — açık güncelleme kanalı
 
 Bu depo yalnızca program dağıtım dosyalarıdır. Personel bilgileri, kurum kayıtları, puantaj, SQLite veya JSON yedekleri, erişim anahtarları yayınlanmaz.
 
 **V1.0.79 ve sonrası:** Programdaki Yenile düğmesi bu depodan anahtarsız güncelleme alır. Bir kez tam kurulum ZIP'ini indirip ayıklayın. KUTUPHANE_KUR.cmd gerekirse çalışma ortamını kurar; BASLAT.cmd programı açar. Mevcut kayıtlar Windows kullanıcı veri klasöründe korunur.
 
-- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.204.zip)
+- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.205.zip)
 - update.json ve LATEST.txt otomatik güncelleme bilgisidir.
 
 ## Sürüm yayınlama kuralı
@@ -366,3 +366,6 @@ Nöbet Listesi ve Puantajda arşiv uyarısı metin uzunluğuna göre genişleyen
 
 ### V1.0.204 — Nöbet Listesi Yazdır/PDF satır rengi
 - Normal günler beyaz, hafta sonu ve tatil günleri açık gri, isim yazıları siyah. Görüntüleme ekranındaki personel renkleri, Puantaj PDF, Excel ve arşiv verileri korunur.
+
+## V1.0.205
+- Program adı ve alt başlıkta Ve yerine & kullanıldı. Chromium arayüz ve güncelleme testi başarılı; veri ve işlevler korundu.

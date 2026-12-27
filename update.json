@@ -1,12 +1,12 @@
 {
-  "app_name": "Nobet ve Puantaj PRO",
+  "app_name": "Nöbet & Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.204",
-  "release_date": "2026-12-27",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.204.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.204.zip",
-  "sha256": "b3cb29519ee00be3db9f9a49b416a1ae5fb648265a03109a8ec0d00a04e51304",
+  "version": "1.0.205",
+  "release_date": "2026-12-28",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.205.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.205.zip",
+  "sha256": "691dd5e35b927345f2f064976cda96ffec6ee39c32b4bb290e6d225d0db3bcab",
   "notes": [
-    "Nöbet Listesi Yazdır / PDF çıktısında normal günlerin tüm hücreleri beyaz, hafta sonu ve tatil günleri açık gri görünür; isimler siyah yazılır. Ekrandaki personel renkleri aynen kalır. Güncel ve arşiv raporlarında tek sayfa düzeni, Excel çıktısı, Puantaj PDF renkleri ve mevcut kayıtlar korunur."
+    "Programın pencere başlığı, ana başlığı, altbilgisi ve sürüm bildirimi Nöbet & Puantaj PRO; alt başlığı Personel Çalışma Planı & Mesai Yönetimi olarak düzenlendi. Yeni oluşturulan masaüstü kısayolu da & kullanır. Mevcut kısayollar, veri klasörleri, kayıtlar ve tüm işlevler korunur."
   ]
 }
