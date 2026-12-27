@@ -1,12 +1,12 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.200",
+  "version": "1.0.201",
   "release_date": "2026-12-27",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.200.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.200.zip",
-  "sha256": "c212d63553ff031bf5d763cee030892571066ebd02560f917a71aa650e49cfc1",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.201.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.201.zip",
+  "sha256": "ebdd30be936d538b8026e6182903622f37c1ce57de8e086509246475d1e50083",
   "notes": [
-    "Excel’den Nöbet Listesi Ekle penceresine kesinleşmiş tam ay listesi seçeneği eklendi. Bu seçenek açıkça işaretlendiğinde dosyadaki iki nöbetçi sütunu korunur; şart çakışmaları önizlemede uyarı olur. Normal aktarımın kontrolleri değişmez. Manuel puantaj varsayılan olarak korunur. Raporun NOT ve imza bölümü personel olarak okunmaz; eksik, tekrarlı veya yanlış aylı tarihler reddedilir."
+    "Dosya okuma desteği bölümüne Desteği kontrol et düğmesi eklendi; PDF, resim, HEIC, Excel, RTF, OCR ve Türkçe dil desteği yerelde kontrol edilir. KUTUPHANE_KUR.cmd kullanıcı seçimiyle Tesseract ve doğrulanan Türkçe/İngilizce dil dosyalarını kurabilir. WinGet ve gerekirse Windows yetkisi kullanıcı kontrolündedir. Program verileri değiştirilmez."
   ]
 }
