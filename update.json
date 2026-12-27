@@ -1,12 +1,12 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.199",
+  "version": "1.0.200",
   "release_date": "2026-12-27",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.199.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.199.zip",
-  "sha256": "da9c3519ce61e2e201c4099b74f1257d26798056c7d0d16a1dcf729016feec49",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.200.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.200.zip",
+  "sha256": "c212d63553ff031bf5d763cee030892571066ebd02560f917a71aa650e49cfc1",
   "notes": [
-    "Renkli Excel ekran görüntülerindeki koyu ve açık hücreler ayrı kontrastla işlenir. Tarih ve haftanın günü tutarlı çok sayıda satırda doğrulanınca filtre simgeli veya okunamayan başlıklar güvenli biçimde tanınır. OCR okunamasa bile Görseli elle tamamlamak için boş ay tablosu aç seçeneği sunulur. Belirsiz isimler seçilmeden ve kullanıcı onayı olmadan kayıt değişmez."
+    "Excel’den Nöbet Listesi Ekle penceresine kesinleşmiş tam ay listesi seçeneği eklendi. Bu seçenek açıkça işaretlendiğinde dosyadaki iki nöbetçi sütunu korunur; şart çakışmaları önizlemede uyarı olur. Normal aktarımın kontrolleri değişmez. Manuel puantaj varsayılan olarak korunur. Raporun NOT ve imza bölümü personel olarak okunmaz; eksik, tekrarlı veya yanlış aylı tarihler reddedilir."
   ]
 }
