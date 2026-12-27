@@ -1,12 +1,12 @@
 {
   "app_name": "Nöbet & Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.207",
+  "version": "1.0.208",
   "release_date": "2026-12-28",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.207.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.207.zip",
-  "sha256": "8258f8d2b3edc03e6a79f7953ebbfc8fb49d2c1bbeb11214a2e449a090a95d71",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.208.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.208.zip",
+  "sha256": "56e50f5faa2e4810530ae27ce91d7b4c2e4b43084cde7afe1ea37d97107f96f8",
   "notes": [
-    "Nöbet Listesi sağ panelinde Fazla Mesai Dengesi (saat) başlığı Toplam Fazla Mesai Dengesi (Saat) olarak güncellendi. Fazla Mesai Özeti başlığındaki kişi ifadesi Kişi olarak yazılır. Hesaplamalar, dönem seçicisi, mevcut kayıtlar ve diğer işlevler aynen korunur."
+    "Nöbet Listesi sağ panelindeki Eksik Mesai – Gün Karşılığı başlığında kişi ifadesi Kişi olarak güncellendi. Personel sayısı dinamik olmaya devam eder. Hesaplamalar ve kayıtlar korunur."
   ]
 }
