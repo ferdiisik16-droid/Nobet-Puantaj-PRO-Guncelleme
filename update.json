@@ -1,12 +1,12 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.197",
+  "version": "1.0.198",
   "release_date": "2026-12-27",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.197.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.197.zip",
-  "sha256": "478dd0199cbc467f61c7366c352fd48ed551222777ecee2abf3c3a7f9c51078e",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.198.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.198.zip",
+  "sha256": "949d0a72eb6c8f4555accf4da75067b96b9ffb26ddc196b5abb637ea339647a9",
   "notes": [
-    "Fotoğraf aktarımında eğik çizgiler ve koyu zeminli nöbet hücreleri ayrı işlenir; Tarih/Günler/Sütun1/Sütun2 tabloları algılanır. Okunamayan isimler sarı kontrol hücreleriyle gösterilir, mevcut personelden seçim yapılabilir. Kaynak görsel büyütülebilir. Önizleme ve kullanıcı onayı olmadan nöbet/puantaj kaydı değişmez."
+    "Otomatik Nöbet Oluştur, Otomatik Kıst Nöbet Oluştur ve Yeniden Dağıt seçenek akışlarına Geri düğmesi eklendi. Önceki soru ve o sorudan önceki deneme sonucu geri yüklenir; sonraki cevaplar temizlenir. Son onay ve sonuç bulunamadı ekranlarından da geri dönülebilir. Kaydet onayı olmadan kayıtlar değişmez."
   ]
 }
