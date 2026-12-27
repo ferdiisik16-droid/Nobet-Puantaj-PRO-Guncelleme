@@ -1,12 +1,12 @@
 {
   "app_name": "Nöbet & Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.209",
+  "version": "1.0.210",
   "release_date": "2026-12-28",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.209.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.209.zip",
-  "sha256": "c702ecaf47269f21a85d41d5d418679c5532738433f2480fd96be654d24a2aad",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.210.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.210.zip",
+  "sha256": "1825c5f38a70c92ae3c68806a08a9031687ba7dcf031420982b284b542d34e45",
   "notes": [
-    "Nöbet Listesi işaretli metinleri büyük baş harflerle düzenlendi: Yerel Uygulama, GitHub Otomatik Güncelleme, Düzenleme Modu, Otomatik Nöbet Oluştur, Yeniden Dağıt, Sütunları Hizala, Deneme Verisi Ekle, Ayı Temizle. Düğme işlevleri ve mevcut kayıtlar korunur."
+    "Mesai Sınırı Uyarısı kutusuna mevcut Ad Soyad sütunlarındaki ile aynı ! bilgilendirme simgesi eklendi. Açılan pencerede seçili dönem, uyarı alan personellerin adları, fiilî/aylık mesai, fark ve her uyarının saatli açıklaması gösterilir. Uyarı yoksa bilgi verilir. Mevcut uyarı kuralları, hesaplamalar ve kayıtlar korunur."
   ]
 }

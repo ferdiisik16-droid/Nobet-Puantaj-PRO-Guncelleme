@@ -378,3 +378,6 @@ Nöbet Listesi ve Puantajda arşiv uyarısı metin uzunluğuna göre genişleyen
 
 ## V1.0.209
 - İşaretli Nöbet Listesi işlem düğmeleri ve durum metinleri büyük baş harflerle düzenlendi.
+
+## V1.0.210
+- Mesai Sınırı Uyarısı kutusuna mevcut ! simgesiyle aynı bilgi düğmesi eklendi; personel bazlı saatli açıklamalar, mevcut uyarı kurallarını değiştirmeden gösterilir.
