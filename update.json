@@ -1,12 +1,12 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.203",
+  "version": "1.0.204",
   "release_date": "2026-12-27",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.203.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.203.zip",
-  "sha256": "33f15bd92732b312446b105088532b270dfb9f88c7c777f61b6d12a9f54e136e",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.204.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.204.zip",
+  "sha256": "b3cb29519ee00be3db9f9a49b416a1ae5fb648265a03109a8ec0d00a04e51304",
   "notes": [
-    "Nöbet Listesi ve Puantaj Görüntüle / Yazdır-PDF çıktılarında personel isim hücreleri kayıtlı renkleriyle gösterilir. Koyu renklerde okunaklı beyaz yazı kullanılır. Eski nöbet arşivlerinde aynı ayın kayıtlı puantajındaki renkler kullanılır; arşiv verileri değiştirilmez. Renklendirme kapalıysa veya renk seçilmemişse normal görünüm korunur. Tarih, süre, not, Excel ve tek sayfa düzeni değişmez."
+    "Nöbet Listesi Yazdır / PDF çıktısında normal günlerin tüm hücreleri beyaz, hafta sonu ve tatil günleri açık gri görünür; isimler siyah yazılır. Ekrandaki personel renkleri aynen kalır. Güncel ve arşiv raporlarında tek sayfa düzeni, Excel çıktısı, Puantaj PDF renkleri ve mevcut kayıtlar korunur."
   ]
 }
