@@ -1,12 +1,12 @@
 {
   "app_name": "Nobet ve Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.201",
+  "version": "1.0.202",
   "release_date": "2026-12-27",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.201.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.201.zip",
-  "sha256": "ebdd30be936d538b8026e6182903622f37c1ce57de8e086509246475d1e50083",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.202.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.202.zip",
+  "sha256": "36401e13bb84515b5e7800f37e2e21495b8243f2d1d4189c967d9adafb30aff4",
   "notes": [
-    "Dosya okuma desteği bölümüne Desteği kontrol et düğmesi eklendi; PDF, resim, HEIC, Excel, RTF, OCR ve Türkçe dil desteği yerelde kontrol edilir. KUTUPHANE_KUR.cmd kullanıcı seçimiyle Tesseract ve doğrulanan Türkçe/İngilizce dil dosyalarını kurabilir. WinGet ve gerekirse Windows yetkisi kullanıcı kontrolündedir. Program verileri değiştirilmez."
+    "Görselin alt kenarındaki son satır için OCR sınırı düzeltildi. Dış Nöbet Listesi Ekle ve Dış Puantaj Ekle ekranlarına manuel satır ekleme, eksik tarih/personel kontrolü eklendi. Nöbet listesinde eksik tarihler açık onayla boş isimlerle eklenebilir; puantajda günlük saatler düzenlenebilir. Okunamayan veri tahmin edilmez, boş hücreler mevcut kayıtları korur ve aktarım için önizleme/onay gerekir."
   ]
 }
