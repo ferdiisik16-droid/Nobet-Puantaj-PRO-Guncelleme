@@ -1,12 +1,12 @@
 {
   "app_name": "Nöbet & Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.208",
+  "version": "1.0.209",
   "release_date": "2026-12-28",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.208.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.208.zip",
-  "sha256": "56e50f5faa2e4810530ae27ce91d7b4c2e4b43084cde7afe1ea37d97107f96f8",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.209.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.209.zip",
+  "sha256": "c702ecaf47269f21a85d41d5d418679c5532738433f2480fd96be654d24a2aad",
   "notes": [
-    "Nöbet Listesi sağ panelindeki Eksik Mesai – Gün Karşılığı başlığında kişi ifadesi Kişi olarak güncellendi. Personel sayısı dinamik olmaya devam eder. Hesaplamalar ve kayıtlar korunur."
+    "Nöbet Listesi işaretli metinleri büyük baş harflerle düzenlendi: Yerel Uygulama, GitHub Otomatik Güncelleme, Düzenleme Modu, Otomatik Nöbet Oluştur, Yeniden Dağıt, Sütunları Hizala, Deneme Verisi Ekle, Ayı Temizle. Düğme işlevleri ve mevcut kayıtlar korunur."
   ]
 }
