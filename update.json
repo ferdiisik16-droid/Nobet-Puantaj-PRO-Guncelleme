@@ -1,12 +1,12 @@
 {
   "app_name": "Nöbet & Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.211",
+  "version": "1.0.212",
   "release_date": "2026-12-28",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.211.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.211.zip",
-  "sha256": "8b020cbd2f50c4345310f2730016c182f2dc8bb331985587adecdf4160ded81a",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.212.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.212.zip",
+  "sha256": "75cef3c06c2334fcdeb88ef000d7d5e5b1d655c4d68723b5b8555ca738ade497",
   "notes": [
-    "Otomatik Nöbet Oluştur, Otomatik Kıst Nöbet Oluştur ve Yeniden Dağıt işlemlerinde gerekli olduğunda fazla mesai istemeyen personel tek tek sorulur. Evet yalnız ilgili ayın denemesine izin verir; kesin saatler son Kaydet onayında gösterilir. Dış Nöbet Listesi Ekle normal ve kesinleşmiş aktarımda ilgili kişiler için ayrı onay ister; ret aktarımı durdurur. 130 saat ve daha düşük kişisel/genel sınırlar, mevcut tercihler ve diğer aylar korunur."
+    "Puantaj üstüne Farklı Birim Çalışma Kayıtları tablosu eklendi: personel, birim, tarih, saat, düzenle ve sil. Henüz sayılmamış süre günlük puantaja ve fiilî mesaiye eklenir; açıklama ve PDF/Excel raporlarında yer alır. İstatistikte Farklı Birim Çalışma Süresi (Saat) sütunu ve çıktıları eklendi. Çifte sayım ve 24 saat üstü engellenir. Nöbet saatleri, mevcut manuel kayıtlar, arşivler ve onay kuralları korunur."
   ]
 }

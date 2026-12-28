@@ -384,3 +384,6 @@ Nöbet Listesi ve Puantajda arşiv uyarısı metin uzunluğuna göre genişleyen
 
 ## V1.0.211
 - Üç otomatik nöbet işleminde gerektiğinde fazla mesai istemeyen personel bazında geçici onay; dış nöbet listesi aktarımında ayrı kişi onayı. 130 saat ve daha düşük kişisel/genel sınırlar, mevcut tercihler ve diğer aylar korunur.
+
+## V1.0.212
+- Puantajda personel, birim, tarih ve süre ile farklı birim çalışma kayıtları; toplamlar ve açıklamalar, PDF/Excel; İstatistikte Farklı Birim Çalışma Süresi (Saat) sütunu. Çifte sayım önlenir, mevcut nöbet ve kayıtlar korunur.
