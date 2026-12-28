@@ -387,3 +387,6 @@ Nöbet Listesi ve Puantajda arşiv uyarısı metin uzunluğuna göre genişleyen
 
 ## V1.0.212
 - Puantajda personel, birim, tarih ve süre ile farklı birim çalışma kayıtları; toplamlar ve açıklamalar, PDF/Excel; İstatistikte Farklı Birim Çalışma Süresi (Saat) sütunu. Çifte sayım önlenir, mevcut nöbet ve kayıtlar korunur.
+
+## V1.0.213
+- Kendi biriminde yapılan ek çalışma farklı birim sütunundan ayrılır; ilgili nöbet saatleri ve takvim kategorilerine dahil edilir. Fiilî mesaiye yalnız bir kez dahil edilir; atama sayıları ve kayıtlar korunur.
