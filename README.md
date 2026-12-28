@@ -4,7 +4,7 @@ Bu depo yalnızca program dağıtım dosyalarıdır. Personel bilgileri, kurum k
 
 **V1.0.79 ve sonrası:** Programdaki Yenile düğmesi bu depodan anahtarsız güncelleme alır. Bir kez tam kurulum ZIP'ini indirip ayıklayın. KUTUPHANE_KUR.cmd gerekirse çalışma ortamını kurar; BASLAT.cmd programı açar. Mevcut kayıtlar Windows kullanıcı veri klasöründe korunur.
 
-- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.207.zip)
+- [En güncel tam paket](https://github.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/raw/refs/heads/main/Nobet_Puantaj_PRO_V1.0.214.zip)
 - update.json ve LATEST.txt otomatik güncelleme bilgisidir.
 
 ## Sürüm yayınlama kuralı
@@ -390,3 +390,6 @@ Nöbet Listesi ve Puantajda arşiv uyarısı metin uzunluğuna göre genişleyen
 
 ## V1.0.213
 - Kendi biriminde yapılan ek çalışma farklı birim sütunundan ayrılır; ilgili nöbet saatleri ve takvim kategorilerine dahil edilir. Fiilî mesaiye yalnız bir kez dahil edilir; atama sayıları ve kayıtlar korunur.
+
+### V1.0.214
+- Fazla mesai onayları ve önizlemelerde yalnızca gerçekleşecek saat gösterilir; üst sınır, sınır aşımı uyarıları ve onay akışı korunur. Chromium testi başarılı.

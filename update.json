@@ -1,12 +1,12 @@
 {
   "app_name": "Nöbet & Puantaj PRO",
   "channel": "stable",
-  "version": "1.0.213",
+  "version": "1.0.214",
   "release_date": "2026-12-28",
-  "zip_name": "Nobet_Puantaj_PRO_V1.0.213.zip",
-  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.213.zip",
-  "sha256": "19cedf32057674285cd2bb61241617f7094ceea60bc1a3dad187338ac8ac1699",
+  "zip_name": "Nobet_Puantaj_PRO_V1.0.214.zip",
+  "download_url": "https://raw.githubusercontent.com/ferdiisik16-droid/Nobet-Puantaj-PRO-Guncelleme/main/Nobet_Puantaj_PRO_V1.0.214.zip",
+  "sha256": "104247a5af98fa1c8d3b720aaf2360bff8a16a786d577c703c5e7311c9293359",
   "notes": [
-    "Puantajda çalıştığı birim aktif kendi birimiyle aynıysa (örn. NÖBETÇİ MEMURLUK), süre Farklı Birim Çalışma Süresi sütununa girmez. Nöbet Saati, Fiilî Nöbet Saati ve ilgili hafta içi/hafta sonu/tatil gün ve saat alanlarına eklenir; nöbet atama ve kıst nöbet adedi değişmez. Başka birimlerin süreleri ayrı kalır. Fiilî mesaiye bütün süreler yalnız bir kez dahil edilir. PDF, Excel ve CSV tutarlıdır; kayıtlar değişmez."
+    "Dış nöbet listesi aktarımındaki fazla mesai onayı, önizleme uyarıları, manuel ve otomatik plan son onaylarında yalnızca fazla mesai saati gösterilir (örn. 8 saat). Üst sınır denetimi, kişi bazında onay ve gerçek sınır aşımı uyarıları aynen korunur."
   ]
 }
